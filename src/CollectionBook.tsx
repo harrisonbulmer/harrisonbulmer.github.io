@@ -3,16 +3,21 @@ import type { Entry } from './schema';
 import { NumberField } from './NumberField';
 import { Icon } from './icons';
 import artwork from './data/collection-art.json';
+import { statueIndex } from './statue-index';
+import { TrackerArt, hasTrackerArt } from './components/TrackerArt';
 import './collection-book.css';
 
 const art:Record<string,string>=artwork;
-type Tier='Normal'|'Gold'|'Onyx';
+type Tier='Normal'|'Gold'|'Onyx'|'Zenith';
 const worlds=(e:Entry)=>[...new Set(e.locations?.map(l=>l.world)||[])].sort((a,b)=>a-b);
 const firstWorld=(e:Entry)=>worlds(e)[0]||e.world||0;
-export function CollectionSprite({entry,level}:{entry:Entry;level:number}){
+export function CollectionSprite({entry,level,tier='Normal'}:{entry:Entry;level:number;tier?:string}){
  const file=entry.id+'.png';
+ const ix=entry.kind==='statue'?statueIndex(entry.name):undefined;
+ const grade=({Gold:'G',Onyx:'O',Zenith:'Z'} as Record<string,string>)[tier];
+ const sprite=ix!==undefined&&grade?'statue-'+grade+'-'+(ix+1):'';
  return <span className={'collectionsprite'+(level===0?' unowned':'')}>
-  {art[file]?<img src={import.meta.env.BASE_URL+'collection/'+file} alt="" loading="lazy" draggable={false}/>:<Icon name={entry.kind==='stamp'?'stamp':'statue'} size={34}/>}
+  {sprite&&hasTrackerArt(sprite)?<TrackerArt name={sprite} size={60}/>:art[file]?<img src={import.meta.env.BASE_URL+'collection/'+file} alt="" loading="lazy" draggable={false}/>:<Icon name={entry.kind==='stamp'?'stamp':'statue'} size={34}/>}
  </span>;
 }
 export function CollectionBook({kind,entries,levels,tiers,onPick}:{kind:'stamp'|'statue';entries:Entry[];levels:Record<string,number>;tiers:Record<string,string>;onPick:(e:Entry)=>void}){
@@ -45,8 +50,8 @@ export function CollectionBook({kind,entries,levels,tiers,onPick}:{kind:'stamp'|
    {groups.map(g=><section className="collectionset" key={g}>
     <div className="collectionsethead"><h3>{g}</h3><small>{filtered.filter(e=>group(e)===g&&(levels[e.id]||0)>0).length} / {filtered.filter(e=>group(e)===g).length}</small></div>
     <div className="collectiontiles">{filtered.filter(e=>group(e)===g).map(e=><button className="collectiontile" key={e.id} onClick={()=>onPick(e)} aria-label={e.name+', '+((levels[e.id]||0)?'level '+levels[e.id]:'missing')+', edit and view sources'}>
-     <CollectionSprite entry={e} level={levels[e.id]||0}/><span>{e.name}</span>
-     <small>{levels[e.id]?'Lv. '+levels[e.id]+(kind==='statue'&&tiers[e.id]&&tiers[e.id]!=='Normal'?' · '+tiers[e.id]:''):'Missing'}</small>
+     <CollectionSprite entry={e} level={levels[e.id]||0} tier={tiers[e.id]}/><span>{e.name}</span>
+     <small>{levels[e.id]?'Lv. '+levels[e.id]:'Missing'}</small>
     </button>)}</div>
    </section>)}
   </section>
@@ -57,14 +62,14 @@ export function CollectionEditor({entry,level,tier,onLevel,onTier,onClose}:{entr
  useEffect(()=>{const d=ref.current;d?.showModal();return()=>{if(d?.open)d.close();};},[]);
  return <dialog className="collectioneditor" ref={ref} onCancel={e=>{e.preventDefault();onClose();}} onClick={e=>{if(e.target===e.currentTarget)onClose();}} aria-labelledby="collection-editor-title">
   <div className="collectioneditorbody">
-   <div className="collectioneditorhead"><CollectionSprite entry={entry} level={level||1}/>
+   <div className="collectioneditorhead"><CollectionSprite entry={entry} level={level||1} tier={tier}/>
     <div><div className="eyebrow">{entry.kind.toUpperCase()}</div><h2 id="collection-editor-title">{entry.name}</h2><p className="muted">{entry.category}</p></div>
     <button className="iconbutton" onClick={onClose} aria-label="Close"><Icon name="close"/></button>
    </div>
    {entry.facts?.bonus&&<p className="collectionbonus">{entry.facts.bonus}</p>}
    <div className="collectioneditfields">
     <label>Level <NumberField value={level} onValue={onLevel}/></label>
-    {entry.kind==='statue'&&<label>Tier <select value={tier||'Normal'} onChange={e=>onTier(e.target.value as Tier)}>{['Normal','Gold','Onyx'].map(t=><option key={t}>{t}</option>)}</select></label>}
+    {entry.kind==='statue'&&<label>Tier <select value={tier||'Normal'} onChange={e=>onTier(e.target.value as Tier)}>{['Normal','Gold','Onyx','Zenith'].map(t=><option key={t}>{t}</option>)}</select></label>}
    </div>
    <p className="muted">Level 0 means missing. Changes save automatically.</p>
    <h3>Where to get it</h3>

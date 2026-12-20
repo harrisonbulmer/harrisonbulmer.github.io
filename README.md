@@ -130,6 +130,12 @@ Location ingestion builds an index from world maps, the bestiary, quests and gat
 
 ## Project layout
 
+The application starts in `src/main.tsx`. `src/App.tsx` connects navigation, local storage and page state. `src/pages/` contains page layouts, and `src/components/` contains reusable views. Each planning tracker has its own file under `src/components/planning/`.
+
+Toolbox imports are organized under `src/import/`. The value reader handles JSON strings, arrays and Firebase objects with numbered keys. Character and collection imports use the bundled indexes in `src/data/`. Use the complete Toolbox export to include character names and companions. Raw game data alone may omit these fields. Imports are previewed before they replace matching progress.
+
+Tracker icons are bundled in `public/tracker-art/` from the public [Toolbox repository](https://github.com/Morta1/IdleonToolbox). To refresh them, run `npm run ingest:planning` followed by `npm run ingest:tracker-art -- --refresh-index`. The art script uses cached catalog files in `.wiki-cache/planning/` and records the source paths in `src/data/tracker-art.json`.
+
 ### Stamp and statue collections
 
 Stamps and Statues use locally bundled wiki sprites. Missing entries appear grey, and collected entries appear in colour. Select any entry to view its acquisition sources and edit its level. Statues also retain the Normal, Gold and Onyx tier selector. Changes save locally as you edit.

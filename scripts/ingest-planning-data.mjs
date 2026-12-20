@@ -22,7 +22,9 @@ for(const c of Object.values(crafts)){
  const marker=c.itemName?.match(/^Anvil_Tab_(\d+)$/);
  if(marker){tab=Number(marker[1]);continue;}
  if(!c.rawName||!Array.isArray(c.materials)||!c.materials.length)continue;
- recipes.push({id:c.rawName,name:title(c.itemName),tab,station:'Anvil',output:Math.max(1,Number(c.itemQuantity)||1),
+ // The four Amarok armour pieces belong to Anvil I in the game.
+ const recipeTab=/^Amarok_(Helmet|Bodyplate|Hinds|Paws)$/.test(c.itemName)?1:tab;
+ recipes.push({id:c.rawName,name:title(c.itemName),tab:recipeTab,station:'Anvil',output:Math.max(1,Number(c.itemQuantity)||1),
   materials:c.materials.map(m=>({id:m.rawName||m.itemName,name:title(m.itemName||itemName(m.rawName)),amount:Math.max(1,Number(m.itemQuantity)||1)}))});
 }
 const bars=new Map(Object.entries(items).filter(([,v])=>v.Type==='BAR').map(([id,v])=>[v.displayName,id]));

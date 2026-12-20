@@ -1,0 +1,8 @@
+export type Page='Overview'|'Next steps'|'Characters'|'Stamps'|'Statues'|'Cards'|'Alchemy'|'Construction'|'3D Printer'|'Toolbox import'|'Craft Planning'|'Upgrade Vault'|'Resource Fund'|'Armour Smithy'|'Pet Collection';
+export const navigation:{name:Page;icon:string}[]=[
+ {name:'Overview',icon:'home'},{name:'Next steps',icon:'flag'},{name:'Characters',icon:'users'},
+ {name:'Stamps',icon:'stamp'},{name:'Statues',icon:'statue'},{name:'Cards',icon:'cards'},
+ {name:'Craft Planning',icon:'box'},{name:'Alchemy',icon:'flask'},{name:'Construction',icon:'layers'},
+ {name:'3D Printer',icon:'box'},{name:'Upgrade Vault',icon:'chart'},{name:'Resource Fund',icon:'layers'},
+ {name:'Armour Smithy',icon:'statue'},{name:'Pet Collection',icon:'users'},{name:'Toolbox import',icon:'download'}
+];

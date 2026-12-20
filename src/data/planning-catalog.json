@@ -1,6 +1,6 @@
 {
  "source": "https://raw.githubusercontent.com/Morta1/IdleonToolbox/main/data/website-data/",
- "fetchedAt": "2026-12-20T08:01:57.683Z",
+ "fetchedAt": "2026-12-20T18:31:08.180Z",
  "recipes": [
   {
    "id": "EquipmentPunching1",
@@ -1257,7 +1257,7 @@
   {
    "id": "EquipmentHats22",
    "name": "Amarok Helmet",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1281,7 +1281,7 @@
   {
    "id": "EquipmentShirts18",
    "name": "Amarok Bodyplate",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1305,7 +1305,7 @@
   {
    "id": "EquipmentPants17",
    "name": "Amarok Hinds",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1329,7 +1329,7 @@
   {
    "id": "EquipmentShoes20",
    "name": "Amarok Paws",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [

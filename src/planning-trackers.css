@@ -20,3 +20,16 @@ html[data-theme=dark] .recipechoice.chosen{background:#354b3b}
 html[data-theme=dark] :is(.planningsearch,.planningrow input,.planningrow select,.petentry input,.planningtable input[type=number]){background:#19251e;border-color:#465c4b;color:#e1eadf}
 html[data-theme=dark] :is(.planningtable td,.planningtable th){border-color:#3b5042}
 html[data-theme=dark] :is(.recipechoice small,.petentry small,.planningtable small,.planningtable th){color:#a9bcae}
+.trackerart{object-fit:contain;image-rendering:pixelated;flex-shrink:0}
+.artrow,.recipechoice,.coinamount,.coinamount>span{display:flex;align-items:center;gap:8px}
+.recipechoice{min-height:48px}
+.coinamount{flex-wrap:wrap;gap:4px 10px;font-variant-numeric:tabular-nums}
+.coinamount>span{gap:3px;white-space:nowrap}
+.fundmatrix th[scope=row]{min-width:125px;font-size:14px}
+.fundmatrix td{min-width:155px}
+.fundcell{display:flex;align-items:flex-start;gap:7px;border:1px solid #cbd7c8;border-radius:8px;padding:8px;background:#f3f5ed;cursor:pointer;height:100%}
+.fundcell.purchased{background:#d9ebcf;border-color:#7eaa72;color:#254c29}
+.petfilters{flex-wrap:wrap}
+.petmissing .trackerart{filter:grayscale(1);opacity:.65}
+html[data-theme=dark] .fundcell{background:#293a30;border-color:#435b49;color:#dce8dc}
+html[data-theme=dark] .fundcell.purchased{background:#294d32;border-color:#719c6a;color:#e1f5dc}

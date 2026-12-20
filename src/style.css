@@ -40,3 +40,4 @@ footer{justify-content:space-between;gap:12px;border-top:1px solid #dde3d7;margi
 .cookiedialog{max-width:min(460px,calc(100vw - 32px));border:1px solid #d6ded8;border-radius:16px;padding:24px;background:#fff;color:#263c32;box-shadow:0 16px 60px #18291f38}
 .cookiedialog::backdrop{background:#17251e70}
 .cookiedialog .cookieactions{margin:18px 0 10px}
+.updatestatus{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && node scripts/build-service-worker.mjs",
     "preview": "vite preview",
     "package:portable": "npm run build && powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/package-portable.ps1",
     "package:pages": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/package-pages.ps1",

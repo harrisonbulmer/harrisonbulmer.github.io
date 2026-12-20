@@ -5,6 +5,7 @@ import rawSnapshot from './data/wiki.snapshot.json';
 import seed from './data/seed.json';
 import { NextSteps } from './NextSteps';
 import { AppSidebar } from './components/AppSidebar';
+import { UpdateStatus } from './components/UpdateStatus';
 import { EntryDrawer } from './components/EntryDrawer';
 import { entryIcon, entryWorldLabel } from './entry-display';
 import { CharacterEditor } from './components/CharacterEditor';
@@ -107,7 +108,7 @@ export function App(){
  {page==='Resource Fund'&&<ResourceFundTracker progress={progress} update={updateCollections}/>}
  {page==='Armour Smithy'&&<ArmourTracker progress={progress} update={updateCollections}/>}
  {page==='Pet Collection'&&<PetTracker progress={progress} update={updateCollections}/>}
- <footer><span><Icon name="book" size={15}/> Data from Idleon Wiki · {snapshot.fetchedAt?'Fetched '+new Date(snapshot.fetchedAt).toLocaleDateString():'Curated seed data'}</span><a href={snapshot.sourceUrl} target="_blank" rel="noreferrer">Visit wiki ↗</a></footer>
+ <footer><span><Icon name="book" size={15}/> Data from Idleon Wiki · {snapshot.fetchedAt?'Fetched '+new Date(snapshot.fetchedAt).toLocaleDateString():'Curated seed data'}</span><UpdateStatus/><a href={snapshot.sourceUrl} target="_blank" rel="noreferrer">Visit wiki ↗</a></footer>
  </div></main>
  {selected&&<EntryDrawer entry={selected} entries={entries} levels={progress.levels} onClose={()=>setSelected(null)} onSelect={setSelected} onCard={e=>{setCardEditing(e);setSelected(null);}} onCollection={e=>{setCollectionEditing(e);setSelected(null);}}/>}
  {current&&<CharacterEditor character={current} cards={entries.filter(e=>e.kind==='card')} onUpdate={patch=>updateChar(current.id,patch)} onClose={()=>setEditing(null)} onDelete={()=>{setProgress(p=>({...p,characters:p.characters.filter(c=>c.id!==current.id)}));setEditing(null);}}/>}

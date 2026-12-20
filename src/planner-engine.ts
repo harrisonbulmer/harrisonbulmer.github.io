@@ -274,15 +274,6 @@ export function accountTasks(p:Progress,entries:Entry[]):Task[]{
  }
  if(!chars.length)tasks.push({id:'roster',title:'Set up your character roster',reason:'Add your real characters and their world and skill levels to personalize suggestions.',destination:'Characters',priority:100});
  tasks.push(...collectionTasks(p,entries,Math.min(highest,7)));
- for(const def of games){
-  const requiredWorld:Record<string,number>={orion:1,poppy:2,bubba:3};
-  if(highest<(requiredWorld[def.id]||1))continue;
-  const g=plan.games[def.id];if(!g?.tracked)continue;
-  const next=gameAdvice(def,g,plan)[0];if(!next)continue;
-  tasks.push({id:'game-'+def.id+'-'+next.upgrade.id,title:def.name+': '+next.upgrade.name,
-   reason:next.affordable?'Your recorded balance covers the estimated next cost. '+next.reason:'Next candidate costs '+compact(next.cost)+'. '+next.reason,
-   destination:'Mini-games',gameId:def.id,priority:next.affordable?45:35});
- }
  return tasks.filter(t=>!plan.hidden.includes(t.id)).sort((a,b)=>b.priority-a.priority);
 }
 export function compact(n:number){return Number.isFinite(n)?new Intl.NumberFormat(undefined,{notation:'compact',maximumFractionDigits:2}).format(n):'—';}

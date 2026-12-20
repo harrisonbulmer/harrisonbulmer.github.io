@@ -9,6 +9,7 @@ import { enrichLocations, type LocationIndex } from './wiki-locations';
 import systemsCatalog from '../src/data/alchemy-construction.json';
 import { emptySystems, printSuggestions } from '../src/systems-engine';
 import { importToolbox } from '../src/toolbox-import';
+import { catalog, craftTotals, vaultRemaining, vaultCost } from '../src/planning-engine';
 
 const snapshot=snapshotSchema.parse(JSON.parse(await readFile('src/data/wiki.snapshot.json','utf8')));
 const profileArt=JSON.parse(await readFile('src/data/profile-art.json','utf8')) as string[];
@@ -38,6 +39,31 @@ assert.equal(imported.progress.systems?.buildings['building-3d-printer'],2);
 assert.equal(imported.progress.systems?.printerGrid?.rows[imported.progress.characters[0].id].printing[0].rate,250);
 assert.equal(imported.progress.notes,'Keep notes');
 assert.throws(()=>importToolbox({hello:'world'},imported.progress,snapshot.entries));
+const options:Array<number|string>=Array(380).fill(0);options[379]=',COPPER_SET';
+const expanded=importToolbox({playerNames:{0:'Real Name',1:'Second'},companion:{l:['0,1,0,0,0','0,0,0,0,0','2,1,0,0,0']},data:{
+ Lv0_0:[20],Lv0_1:[30],StampLv:[[14],[],[]],CauldronInfo:[[9],[],[],[],[4]],
+ CauldronP2W:[[2,3,4],[5,6],[7,8],[9,10]],UpgVault:[12,3],ResFund:[[1,0],[1]],OptionsListAccount:options
+}},progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:''}),snapshot.entries);
+assert.deepEqual(expanded.progress.characters.map(c=>c.name),['Real Name','Second']);
+assert.equal(expanded.progress.levels[snapshot.entries.find(e=>e.name==='Sword Stamp')!.id],14);
+assert.equal(expanded.progress.systems?.bubbles['bubble-orange-roid-ragin'],9);
+assert.equal(expanded.progress.systems?.vials['vial-copper-corona'],4);
+assert.equal(expanded.progress.collections?.vault['0'],12);
+assert.equal(expanded.progress.collections?.alchemyUpgrades['cauldron-0-1'],3);
+assert.equal(expanded.progress.collections?.alchemyUpgrades['vial-1'],8);
+assert.equal(expanded.progress.collections?.resourceFund['0-0'],true);
+assert.equal(expanded.progress.collections?.armorSets.COPPER_SET,true);
+assert.equal(expanded.progress.collections?.pets['0'],2);
+assert.ok(catalog.recipes.length>400&&catalog.vault.length>80);
+const helmet=catalog.recipes.find(r=>r.id==='EquipmentHats17')!;
+const rawCraft=craftTotals({[helmet.id]:2});
+assert.ok(rawCraft.raw.some(r=>r.id==='Copper'&&r.amount===40));
+const sharedCraft=craftTotals({'EquipmentHats17':2,'EquipmentHats20':1});
+assert.ok(sharedCraft.raw.some(r=>r.id==='Copper'&&r.amount===140));
+assert.ok(sharedCraft.raw.some(r=>r.id==='Iron'&&r.amount===60));
+assert.equal(sharedCraft.cycles.length,0);
+assert.equal(vaultRemaining(0,{},0)>vaultRemaining(0,{'0':1},0),true);
+assert.ok(vaultCost(0,1,{},0)>vaultCost(0,0,{},0));
 assert.ok(systemsCatalog.bubbles.length>100&&systemsCatalog.vials.length>70&&systemsCatalog.buildings.length>20);
 assert.equal(systemsCatalog.vialCosts.length,13);
 for(const list of [systemsCatalog.bubbles,systemsCatalog.vials,systemsCatalog.buildings]){

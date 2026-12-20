@@ -19,25 +19,20 @@ export function CardSprite({entry,rank,small=false}:{entry:Entry;rank:number;sma
 export function CardCollection({entries,levels,onPick}:{entries:Entry[];levels:Record<string,number>;onPick:(e:Entry)=>void}){
  const cards=useMemo(()=>entries.filter(e=>e.kind==='card'),[entries]);
  const names=useMemo(()=>[...new Set(cards.map(e=>groups[e.id]||'Other cards'))],[cards]);
- const [group,setGroup]=useState('Blunder Hills');
  const [status,setStatus]=useState<'All'|'Owned'|'Missing'>('All');
  const [query,setQuery]=useState('');
- const active=names.includes(group)?group:'All cards';
- const filtered=cards.filter(e=>(query.trim()||active==='All cards'||(groups[e.id]||'Other cards')===active)&&
+ const filtered=cards.filter(e=>
   (status==='All'||(status==='Owned'?(levels[e.id]||0)>0:!(levels[e.id]||0)))&&
   (e.name+' '+(e.facts?.bonus||e.description)).toLowerCase().includes(query.trim().toLowerCase()));
  const owned=cards.filter(e=>(levels[e.id]||0)>0).length;
- const sections=active==='All cards'||query.trim()?names.filter(n=>filtered.some(e=>(groups[e.id]||'Other cards')===n)):[active];
+ const sections=names.filter(n=>filtered.some(e=>(groups[e.id]||'Other cards')===n));
  return <>
   <div className="pagehead"><div className="eyebrow">COLLECTION</div><h1>Cards</h1><p>Select a card to set its star rank. Missing cards are greyed out.</p></div>
   <section className="cardbook panel">
    <div className="cardbookhead"><div><div className="eyebrow">CARD COLLECTION</div><h2>{owned} / {cards.length} collected</h2></div>
     <div className="progressbar"><i style={{width:(owned/Math.max(1,cards.length)*100)+'%'}}/></div></div>
-   <div className="cardgroupnav" aria-label="Card sets">
-    {['All cards',...names].map(n=><button key={n} className={active===n&&!query?'chosen':''} onClick={()=>{setGroup(n);setQuery('');}}>{n}</button>)}
-   </div>
    <div className="cardtools"><input className="listsearch" placeholder="Search all cards..." value={query} onChange={e=>setQuery(e.target.value)}/>
-    <div className="tabs">{(['All','Owned','Missing'] as const).map(s=><button key={s} className={status===s?'chosen':''} onClick={()=>setStatus(s)}>{s}</button>)}</div></div>
+    <select aria-label="Card ownership" value={status} onChange={e=>setStatus(e.target.value as typeof status)}><option value="All">All cards</option><option value="Owned">Owned</option><option value="Missing">Missing</option></select></div>
    {!filtered.length&&<p className="muted">No cards match these filters.</p>}
    {sections.map(n=>{
     const list=filtered.filter(e=>(groups[e.id]||'Other cards')===n);

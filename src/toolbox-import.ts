@@ -4,6 +4,8 @@ import index from './data/toolbox-index.json';
 import catalog from './data/alchemy-construction.json';
 import locations from './data/source-locations.json';
 import talentCatalog from './data/talent-catalog.json';
+import planning from './data/planning-catalog.json';
+import { emptyCollections } from './schema';
 
 const norm=(s:string)=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 function decoded(v:unknown):any{
@@ -26,10 +28,12 @@ export type ImportPreview={progress:Progress;summary:string[];warnings:string[]}
 export function importToolbox(input:unknown,current:Progress,entries:Entry[],now=new Date().toISOString()):ImportPreview{
  const envelope=record(input);
  const raw=record(envelope.data||envelope);
- const names=list(envelope.charNames||raw.PlayerNames);
+ const nameSource=[envelope.charNames,envelope.playerNames,envelope.playernames,envelope.PlayerNames,raw.PlayerNames,raw.playerNames,raw.playernames]
+  .map(decoded).find(v=>Array.isArray(v)&&v.length||v&&typeof v==='object'&&Object.keys(v).length);
+ const names:Record<number,unknown>=Array.isArray(nameSource)?nameSource:record(nameSource);
  const slots=Object.keys(raw).filter(k=>/^Lv0_\d+$/.test(k)).map(k=>Number(k.slice(4))).sort((a,b)=>a-b);
- const charSlots=slots.length?slots:names.map((_:unknown,i:number)=>i).filter((i:number)=>raw['Lv0_'+i]!==undefined);
- if(!charSlots.length&&!raw.CauldronInfo&&!raw.StampLv&&!raw.StampLevel&&!raw.Print)throw Error('This does not look like a supported Idleon save. Use Toolbox’s Raw Game JSON or Copy for Support export.');
+ const charSlots=slots.length?slots:Object.keys(names).map(Number).filter(i=>Number.isInteger(i)&&raw['Lv0_'+i]!==undefined);
+ if(!charSlots.length&&!raw.CauldronInfo&&!raw.StampLv&&!raw.StampLevel&&!raw.Print&&!raw.UpgVault&&!raw.ResFund)throw Error('This does not look like a supported Idleon save. Use Toolbox’s Raw Game JSON or Copy for Support export.');
  const warnings:string[]=[];
  const progress:Progress=structuredClone(current);
  const systems:SystemsProgress=structuredClone(current.systems||emptySystems());
@@ -44,8 +48,9 @@ export function importToolbox(input:unknown,current:Progress,entries:Entry[],now
  const characters:Character[]=[];
  for(const i of charSlots){
   const lv=list(raw['Lv0_'+i]);
-  const name=typeof names[i]==='string'?names[i]:'Character '+(i+1);
-  const old=progress.characters.find(c=>norm(c.name)===norm(name));
+  const rawName=names[i];
+  const name=typeof rawName==='string'&&rawName.trim()?rawName.trim():'Player '+(i+1);
+  const old=progress.characters.find(c=>norm(c.name)===norm(name))||progress.characters.find(c=>c.id.startsWith('toolbox-'+i+'-')&&/^(Player|Character) \d+$/i.test(c.name));
   const classId=Number(decoded(raw['CharacterClass_'+i]??raw['Class_'+i]));
   const mapId=String(decoded(raw['CurrentMap_'+i])??'');
   const map=index.maps[mapId as keyof typeof index.maps]||'';
@@ -160,6 +165,22 @@ export function importToolbox(input:unknown,current:Progress,entries:Entry[],now
   warnings.push('Imported printer rates are base sample rates. Game multipliers can change displayed output. Extra empty columns may need manual unlocking.');
  }
  progress.systems=systems;
- const summary=[charCount+' characters',stampCount+' stamps',statueCount+' statue levels',bubbleCount+' bubbles',vialCount+' vials',buildingCount+' buildings',cardCount+' cards',printCount+' active prints'].filter(s=>!s.startsWith('0 '));
+ const collections=structuredClone(progress.collections||emptyCollections());
+ const vault=list(raw.UpgVault); let vaultCount=0,upgradeCount=0,fundCount=0,setCount=0,petCount=0;
+ if(vault.length)for(const u of planning.vault)if(vault[u.index]!==undefined){collections.vault[u.index]=level(vault[u.index]);vaultCount++;}
+ const fund=list(raw.ResFund);
+ if(fund.length)for(const tab of planning.resourceFund){const row=list(fund[tab.tab]);if(!row.length)continue;
+  for(const u of tab.upgrades)if(row[u.index]!==undefined){collections.resourceFund[u.id]=level(row[u.index])===1;fundCount++;}}
+ const p2w=list(raw.CauldronP2W);
+ const upgradeRows=[...Array.from({length:4},(_,i)=>({key:'cauldron-'+i,row:list(p2w[0]),offset:i*3,count:3})),
+  ...Array.from({length:4},(_,i)=>({key:'liquid-'+i,row:list(p2w[1]),offset:i*2,count:2})),
+  {key:'vial',row:list(p2w[2]),offset:0,count:2},{key:'player',row:list(p2w[3]),offset:0,count:2}];
+ for(const row of upgradeRows)for(let j=0;j<row.count;j++)if(row.row[row.offset+j]!==undefined){collections.alchemyUpgrades[row.key+'-'+j]=level(row.row[row.offset+j]);upgradeCount++;}
+ const options=list(raw.OptionsListAccount||raw.AccountOptions);
+ if(options[379]!==undefined){const handed=new Set(String(options[379]).split(','));for(const set of planning.sets){collections.armorSets[set.id]=handed.has(set.id);setCount++;}}
+ const companion=record(envelope.companion||raw.Companions||raw.Companion);
+ if(Array.isArray(companion.l)){collections.pets={};for(const copy of companion.l){const ix=String(copy).split(',')[0];if(/^\d+$/.test(ix)){collections.pets[ix]=(collections.pets[ix]||0)+1;petCount++;}}}
+ progress.collections=collections;
+ const summary=[charCount+' characters',stampCount+' stamps',statueCount+' statue levels',bubbleCount+' bubbles',vialCount+' vials',upgradeCount+' alchemy upgrades',vaultCount+' vault levels',fundCount+' resource fund entries',setCount+' armour sets',petCount+' pets',buildingCount+' buildings',cardCount+' cards',printCount+' active prints'].filter(s=>!s.startsWith('0 '));
  return {progress,summary,warnings:[...new Set(warnings)]};
 }

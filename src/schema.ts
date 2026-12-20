@@ -21,6 +21,13 @@ export const characterSchema = z.object({
 });
 const amountSchema=z.number().finite().nonnegative();
 const levelMap=z.record(z.number().int().nonnegative());
+export const collectionProgressSchema=z.object({
+ crafts:levelMap.default({}),vault:levelMap.default({}),resourceFund:z.record(z.boolean()).default({}),
+ armorSets:z.record(z.boolean()).default({}),pets:levelMap.default({}),alchemyUpgrades:levelMap.default({}),
+ vaultDiscount:z.number().finite().min(0).max(100).default(0)
+});
+export type CollectionProgress=z.infer<typeof collectionProgressSchema>;
+export const emptyCollections=():CollectionProgress=>collectionProgressSchema.parse({});
 export const printerCellSchema=z.object({item:z.string(),rate:amountSchema});
 export const printerGridSchema=z.object({
  extraColumns:z.number().int().min(0).max(5).default(0),
@@ -48,7 +55,7 @@ export const goalSchema=z.object({id:z.string(),kind:z.enum(['combat','skill','w
 export const plannerSchema=z.object({
  focus:z.enum(['Balanced','Progression','Permanent bonuses']),includeResets:z.boolean(),hidden:z.array(z.string()),games:z.record(miniGameSchema),goals:z.array(goalSchema).default([])
 });
-export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional()});
+export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional()});
 export type Character = z.infer<typeof characterSchema>;
 export type Progress = z.infer<typeof progressSchema>;
 export type MiniGame = z.infer<typeof miniGameSchema>;

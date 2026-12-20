@@ -3,7 +3,9 @@ import type { Entry, Progress, SystemsProgress } from './schema';
 import { emptySystems, printSuggestions, materialLocations, type SystemEntry } from './systems-engine';
 import { NumberField } from './NumberField';
 import { Icon } from './icons';
-import { getPrinterGrid, PrinterGridView, type PrinterRequest } from './PrinterGrid';
+import { getPrinterGrid, PrinterGridView } from './PrinterGrid';
+import { AlchemyUpgradeTracker } from './PlanningTrackers';
+import type { CollectionProgress } from './schema';
 import data from './data/alchemy-construction.json';
 import './systems-workspace.css';
 
@@ -59,15 +61,15 @@ function SystemCollection({kind,entries,levels,setLevel,items}:{kind:string;entr
   {selected&&<EntryEditor entry={selected} kind={kind} level={levels[selected.id]||0} save={n=>setLevel(selected.id,n)} close={()=>setSelected(null)} items={items}/>}
  </section>;
 }
-export function AlchemyWorkspace({progress,update,items}:Props){
+export function AlchemyWorkspace({progress,update,items,updateCollections}:Props&{updateCollections:(fn:(c:CollectionProgress)=>CollectionProgress)=>void}){
  const s=progress.systems||emptySystems();
- const [tab,setTab]=useState<'Bubbles'|'Vials'>('Bubbles');
+ const [tab,setTab]=useState<'Bubbles'|'Vials'|'Upgrades'>('Bubbles');
  const key=tab==='Bubbles'?'bubbles':'vials';
  return <><div className="pagehead"><div className="eyebrow">WORLD 2</div><h1>Alchemy</h1><p>Track cauldron bubbles and vials, and see the materials needed to unlock them.</p></div>
-  <div className="tabs systemtabs">{(['Bubbles','Vials'] as const).map(t=><button key={t} className={tab===t?'chosen':''} onClick={()=>setTab(t)}>{t}</button>)}</div>
+  <div className="tabs systemtabs">{(['Bubbles','Vials','Upgrades'] as const).map(t=><button key={t} className={tab===t?'chosen':''} onClick={()=>setTab(t)}>{t}</button>)}</div>
   {tab==='Bubbles'&&<p className="muted">Bubbles unlock in cauldron order. Materials shown are for upgrading the bubble.</p>}
   {tab==='Vials'&&<p className="muted">Select a vial to see its unlock material and liquid. Vial tiles show the associated material.</p>}
-  <SystemCollection key={key} kind={tab} entries={catalog[key]} levels={s[key]} items={items} setLevel={(id,n)=>update(p=>({...p,[key]:{...p[key],[id]:n}}))}/>
+  {tab==='Upgrades'?<AlchemyUpgradeTracker progress={progress} update={updateCollections}/>:<SystemCollection key={key} kind={tab} entries={catalog[key]} levels={s[key]} items={items} setLevel={(id,n)=>update(p=>({...p,[key]:{...p[key],[id]:n}}))}/>}
  </>;
 }
 export function ConstructionWorkspace({progress,update,items}:Props){
@@ -85,25 +87,14 @@ export function PrinterWorkspace({progress,items,update}:Props){
  const s=progress.systems||emptySystems();
  const suggestions=useMemo(()=>printSuggestions(progress,items,catalog.bubbles,catalog.vials,catalog.buildings),[progress,items]);
  const grid=getPrinterGrid(s,progress.characters);
- const [request,setRequest]=useState<PrinterRequest|null>(null);
- const [notice,setNotice]=useState('');
- const plan=(item:string,characterId:string)=>{
-  const id=characterId||progress.characters[0]?.id;
-  if(!id){setNotice('Add a character first.');return;}
-  const held=grid.rows[id]?.held||[];
-  const slot=Array.from({length:5+grid.extraColumns},(_,i)=>i).find(i=>!held[i]?.item);
-  if(slot===undefined){setNotice('All held slots are full for this character. Select a slot to replace it.');return;}
-  setNotice('');setRequest({characterId:id,type:'held',slot,preset:item});
- };
  return <><div className="pagehead"><div className="eyebrow">WORLD 3</div><h1>3D Printer</h1><p>Record your current prints and plan your next samples.</p></div>
   <PrinterGridView grid={grid} characters={progress.characters} onChange={printerGrid=>update(p=>({...p,printerGrid}))}
-   request={request} onRequestHandled={()=>setRequest(null)}/>
+   request={null} onRequestHandled={()=>{}}/>
   <section className="panel systemsettings"><div className="eyebrow">NEXT SAMPLES</div><h2>Suggested materials</h2>
    <p className="muted">Based on your recorded world, alchemy materials and selected construction project. Check that the sample is available in game before printing.</p>
    {suggestions.map(r=><div className="printsuggestion" key={r.item}><div><b>{r.item}</b><small>{r.reason} · {r.source} (World {r.world})</small>
     {r.characterId&&<small>Suggested character · {progress.characters.find(c=>c.id===r.characterId)?.name} (highest relevant skill)</small>}</div>
-    <button className="secondary" onClick={()=>plan(r.item,r.characterId)}>Plan sample</button></div>)}
-   {notice&&<p role="status" className="muted">{notice}</p>}
+    </div>)}
    {!suggestions.length&&<p className="muted">No matching suggestions yet. Record World 3 progress and check your collection levels or construction project.</p>}
   </section>
  </>;

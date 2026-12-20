@@ -16,6 +16,7 @@
     "ingest:collection-art": "tsx scripts/ingest-collection-art.ts",
     "ingest:alchemy-construction": "tsx scripts/ingest-alchemy-construction.ts",
     "ingest:toolbox-index": "tsx scripts/ingest-toolbox-index.ts",
+    "ingest:planning": "node scripts/ingest-planning-data.mjs",
     "ingest:talents": "tsx scripts/ingest-talent-catalog.ts",
     "ingest:profile-art": "tsx scripts/ingest-profile-art.ts",
     "ingest:locations": "tsx scripts/ingest-locations.ts",

@@ -84,11 +84,15 @@ export function ArmourTracker({progress,update}:Props){
 }
 
 export function PetTracker({progress,update}:Props){
- const c=progress.collections||emptyCollections();const groups=[...new Set(catalog.pets.map(p=>p.group))];
- return <>{heading('Pet Collection','Track companion copies and their perks by Toolbox collection group.')}
-  <p className="muted">Pets without a listed rotation are grouped under Other pets.</p>
-  {groups.map(g=><section className="panel planningpanel" key={g}><h2>{g}</h2><div className="petgrid">{catalog.pets.filter(p=>p.group===g).map(p=><div className="petentry" key={p.index}>
-   <b>{p.name}</b>{p.bundle&&<small>Bundle · {p.bundle}</small>}<small>{p.effect}</small><label>Copies <NumberField value={c.pets[p.index]||0} onValue={n=>update(x=>({...x,pets:{...x.pets,[p.index]:n}}))}/></label>
+ const c=progress.collections||emptyCollections();
+ const groupOf=(p:typeof catalog.pets[number])=>p.bundle?'Bundle · '+p.bundle:p.group;
+ const groups=[...new Set(catalog.pets.map(groupOf))];
+ const [filter,setFilter]=useState('All');
+ return <>{heading('Pet Collection','Track companion copies and their perks by bundle and collection group.')}
+  <label className="planningrow">Collection <select value={filter} onChange={e=>setFilter(e.target.value)}><option>All</option>{groups.map(g=><option key={g}>{g}</option>)}</select></label>
+  <p className="muted">Bundle names are shown where available. Other pets use their listed collection group.</p>
+  {groups.filter(g=>filter==='All'||filter===g).map(g=><section className="panel planningpanel" key={g}><h2>{g}</h2><div className="petgrid">{catalog.pets.filter(p=>groupOf(p)===g).map(p=><div className="petentry" key={p.index}>
+   <b>{p.name}</b><small>{p.effect}</small><label>Copies <NumberField value={c.pets[p.index]||0} onValue={n=>update(x=>({...x,pets:{...x.pets,[p.index]:n}}))}/></label>
   </div>)}</div></section>)}
  </>;
 }

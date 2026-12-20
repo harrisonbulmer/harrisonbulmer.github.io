@@ -8,6 +8,7 @@
 .recipechoice small,.petentry small,.planningtable small{display:block;font-size:12px;color:#657669}
 .planningrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .planningrow>b{flex:1}.planningrow label,.petentry label{display:flex;align-items:center;gap:8px;font-size:13px}
+.planningrow select{border:1px solid #d5ded1;border-radius:8px;padding:7px 10px;background:#fff}
 .planningrow input,.petentry input,.planningtable input[type=number]{width:90px;border:1px solid #d5ded1;border-radius:7px;padding:6px;background:#fff}
 .chosenrecipe{margin:10px 0}.recipetree{margin:6px 0;font-size:13px}.recipetree summary{cursor:pointer}.recipetree ul{padding-left:22px}
 .planningtablewrap{overflow-x:auto}.planningtable{border-collapse:collapse;width:100%;text-align:left;font-size:14px}
@@ -16,6 +17,6 @@
 .petentry{display:flex;flex-direction:column;gap:6px}.petentry label{margin-top:auto;justify-content:space-between}
 html[data-theme=dark] :is(.recipechoice,.petentry,.chosenrecipe){background:#293a30;border-color:#435b49;color:#dce8dc}
 html[data-theme=dark] .recipechoice.chosen{background:#354b3b}
-html[data-theme=dark] :is(.planningsearch,.planningrow input,.petentry input,.planningtable input[type=number]){background:#19251e;border-color:#465c4b;color:#e1eadf}
+html[data-theme=dark] :is(.planningsearch,.planningrow input,.planningrow select,.petentry input,.planningtable input[type=number]){background:#19251e;border-color:#465c4b;color:#e1eadf}
 html[data-theme=dark] :is(.planningtable td,.planningtable th){border-color:#3b5042}
 html[data-theme=dark] :is(.recipechoice small,.petentry small,.planningtable small,.planningtable th){color:#a9bcae}

@@ -3,6 +3,16 @@ import type { Entry, Progress } from './schema';
 import { importToolbox, type ImportPreview } from './toolbox-import';
 import { Icon } from './icons';
 
+const sharedSite = import.meta.env.VITE_GITHUB_PAGES === 'true';
+function profileName(value:string) {
+ const trimmed=value.trim();
+ try {
+  const url=new URL(trimmed);
+  if(url.hostname==='idleontoolbox.com'||url.hostname==='www.idleontoolbox.com') return (url.searchParams.get('profile')||'').trim();
+ } catch { /* A plain character name is also accepted. */ }
+ return trimmed;
+}
+
 export function ToolboxImport({progress,entries,apply}:{progress:Progress;entries:Entry[];apply:(p:Progress)=>void}){
  const [name,setName]=useState(''),[json,setJson]=useState(''),[preview,setPreview]=useState<ImportPreview|null>(null);
  const [message,setMessage]=useState(''),[busy,setBusy]=useState(false);
@@ -12,22 +22,30 @@ export function ToolboxImport({progress,entries,apply}:{progress:Progress;entrie
   catch(e){setPreview(null);setMessage(e instanceof Error?e.message:'Could not read this export.');}
  };
  const fetchProfile=async()=>{
-  if(!name.trim())return;
+  const player=profileName(name);
+  if(!/^[a-zA-Z0-9 _.-]{1,40}$/.test(player)){setMessage('Enter a valid public character name or Toolbox profile link.');return;}
   setBusy(true);setPreview(null);setMessage('');
   try{
-   const r=await fetch(new URL('./api/toolbox-profile?name='+encodeURIComponent(name.trim()),document.baseURI),{signal:AbortSignal.timeout(30000)});
-   if(!r.ok)throw Error('The public profile could not be loaded. Check its name and public sharing setting, or import a JSON export.');
-   inspect(await r.json());
-  }catch(e){setMessage(e instanceof Error?e.message:'Could not reach Toolbox.');}
+   const url=sharedSite ? new URL('https://profiles.idleontoolbox.workers.dev/api/profiles/') : new URL('./api/toolbox-profile',document.baseURI);
+   url.searchParams.set(sharedSite?'profile':'name',player);
+   const r=await fetch(url,{signal:AbortSignal.timeout(30000),credentials:'omit'});
+   if(!r.ok)throw Error('Toolbox could not return this profile. Check that it is public, or paste its JSON below.');
+   const data:unknown=await r.json();
+   if(!data)throw Error('Profile not found or not public. Check the name or import JSON below.');
+   inspect(data);
+  }catch(e){setMessage(e instanceof TypeError?'Toolbox did not allow this website to load the profile, or the connection failed. Open your Toolbox profile and paste its JSON below.':e instanceof Error?e.message:'Could not reach Toolbox. Import JSON below.');}
   finally{setBusy(false);}
  };
  return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Bring your Idleon progress into this local workspace.</p></div>
-  {import.meta.env.VITE_GITHUB_PAGES === 'true' ? <section className="panel systemsettings"><h2>Public Toolbox profiles</h2><p className="muted">This shared website runs entirely in your browser. Use the JSON import below to bring in your Toolbox data.</p></section> : <section className="panel systemsettings"><h2>Public Toolbox profile</h2>
-   <p className="muted">Use the first character name from your public Idleon Toolbox profile. The app requests that profile when you click Load.</p>
-   <div className="toolbar"><input value={name} onChange={e=>setName(e.target.value)} placeholder="Public profile name" maxLength={40}/>
-    <button className="primary" disabled={busy||!name.trim()} onClick={()=>void fetchProfile()}>{busy?'Loading…':'Load profile'}</button></div>
-   <p className="muted">The profile must be shared publicly in Toolbox. This requires an internet connection and the local app launcher or development server.</p>
-  </section>}
+  <section className="panel systemsettings"><h2>Public Toolbox profile</h2>
+   <p className="muted">Enter your first character name or paste a public Toolbox profile link.</p>
+   <form className="toolbar" onSubmit={e=>{e.preventDefault();void fetchProfile();}}>
+    <input aria-label="Public Toolbox profile name or link" value={name} onChange={e=>setName(e.target.value)} placeholder="Public profile name or link" maxLength={200}/>
+    <button className="primary" type="submit" disabled={busy||!name.trim()}>{busy?'Loading…':'Load profile'}</button>
+    <a className="secondary" href={'https://idleontoolbox.com/?profile='+encodeURIComponent(profileName(name))} target="_blank" rel="noreferrer">Open in Toolbox ↗</a>
+   </form>
+   <p className="muted">Your profile must be public. {sharedSite?'Toolbox may prevent direct loading from this shared website. If loading fails, copy the data from Toolbox and paste it below.':'Loading requires an internet connection.'}</p>
+  </section>
   <section className="panel systemsettings"><h2>Import JSON locally</h2>
    <p className="muted">In Toolbox, open Data and copy the Raw Game JSON or Copy for Support export. Paste it below or select a JSON file. The data stays on this device.</p>
    <textarea className="toolboxjson" value={json} onChange={e=>setJson(e.target.value)} placeholder="Paste Toolbox JSON here"/>

@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react';
 const paths:Record<string,string> = {
+ moon:'M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z',
  compass:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20ZM16.5 7.5l-3 6-6 3 3-6 6-3Z',
  home:'M3 10 12 3l9 7v10H15v-7H9v7H3Z',
  users:'M16 21v-2a5 5 0 0 0-5-5H8a5 5 0 0 0-5 5v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm7-6a4 4 0 0 1 0 8m4 8v-2a5 5 0 0 0-3-4.6',

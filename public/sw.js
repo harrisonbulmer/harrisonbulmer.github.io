@@ -1,4 +1,4 @@
-const CACHE = 'idleon-compass-v7';
+const CACHE = 'idleon-compass-v8';
 self.addEventListener('install', event => { event.waitUntil((async () => {
  const cache = await caches.open(CACHE);
  const root = new URL('./', self.location.href);

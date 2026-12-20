@@ -19,13 +19,6 @@ try {
   }
   try { Write-Host "$path $([int]$response.StatusCode) $($response.ContentType)" } finally { $response.Close() }
  }
- $invalid = [System.Net.HttpWebRequest]::Create('http://127.0.0.1:4179/api/toolbox-profile?name=')
- $invalid.Proxy = $null
- try { $invalid.GetResponse().Close(); throw 'Expected a 400 response for an empty name.' }
- catch {
-  if (!$_.Exception.InnerException.Response -or [int]$_.Exception.InnerException.Response.StatusCode -ne 400) { throw }
-  Write-Host 'Toolbox import route returned expected 400 for an empty name.'
- }
 } finally {
  if (!$process.HasExited) { $process.Kill(); $process.WaitForExit() }
 }

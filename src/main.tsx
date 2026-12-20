@@ -22,9 +22,11 @@ import type { SystemsProgress } from './schema';
 import { ToolboxImport } from './ToolboxImport';
 import { CharacterProfile } from './CharacterProfile';
 import { CookieControls } from './CookieControls';
+import { readTheme, saveTheme, type Theme } from './theme';
 import { rememberPage, savedPage } from './preferences';
 import { loadProgress, saveProgress, download, characterCSV } from './storage';
 import './style.css';
+import './dark-mode.css';
 
 let snapshot: import('./schema').Snapshot;
 try { snapshot = snapshotSchema.parse(rawSnapshot); } catch { snapshot = snapshotSchema.parse(seed); }
@@ -40,6 +42,8 @@ const nav:{name:Page,icon:string}[] = [{name:'Overview',icon:'home'},{name:'Next
 function uid(){return globalThis.crypto?.randomUUID?.() || String(Date.now()) + Math.random();}
 function number(v:string){return Math.max(0,Math.floor(Number(v)||0));}
 function App(){
+ const [theme,setTheme]=useState<Theme>(readTheme);
+ React.useLayoutEffect(()=>{document.documentElement.dataset.theme=theme;saveTheme(theme);},[theme]);
  const [progress,setProgress] = useState<Progress>(initial);
  const [loaded,setLoaded] = useState(false);
  const [page,setPage] = useState<Page>(()=>nav.find(n=>n.name===savedPage())?.name || 'Overview');
@@ -98,6 +102,7 @@ function App(){
  const profileCharacter=progress.characters.find(c=>c.id===profileId);
  return <div className="app">
  <aside className="sidebar">
+  <button className="themetoggle" type="button" aria-pressed={theme==='dark'} onClick={()=>setTheme(t=>t==='dark'?'light':'dark')}><Icon name={theme==='dark'?'sun':'moon'} size={17}/> {theme==='dark'?'Light mode':'Dark mode'}</button>
   <div className="brand"><div className="brandmark"><Icon name="compass" size={31}/></div><div><strong>Idleon Compass</strong><small>FIELD GUIDE</small></div></div>
   <div className="navlabel">WORKSPACE</div>
   <nav>{nav.map(n=><button key={n.name} className={'navitem '+(page===n.name?'active':'')} onClick={()=>go(n.name)}><Icon name={n.icon}/><span>{n.name}</span>{page===n.name&&<i/>}</button>)}</nav>

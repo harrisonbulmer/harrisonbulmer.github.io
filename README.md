@@ -6,7 +6,7 @@ A local-first field guide and progress tracker for Legends of Idleon. The app ru
 
 The included GitHub Actions workflow builds and publishes the site whenever you push to `main`. Create a GitHub repository and push this project’s source files, including `.github/workflows/pages.yml` and `package-lock.json`. In the repository’s **Settings → Pages**, select **GitHub Actions** as the source. Run the workflow from **Actions** if it has not started already. GitHub displays the shareable URL in the deployment and Pages settings, usually `https://YOUR-NAME.github.io/REPOSITORY/`.
 
-The site is static. Each visitor has their own progress in their browser. Toolbox public-profile loading requires the local server, so the shared site offers JSON import instead. Export a backup before switching browsers or devices.
+The site is static. Each visitor has their own progress in their browser. Toolbox import accepts JSON on both the shared site and local app. Export a backup before switching browsers or devices.
 
 Cookie preferences are available in the sidebar. If enabled, a first-party cookie remembers the last page for up to one year. Declining removes that cookie. Progress stays in IndexedDB or its localStorage fallback. The app does not use analytics cookies. The cookie choice is saved in local browser storage.
 
@@ -60,9 +60,9 @@ The printer board shows five standard held samples, two active prints and up to 
 
 ### Toolbox account import
 
-Open **Toolbox import** to load a publicly shared profile by its first character name, or paste/select the Raw Game JSON or Copy for Support export from [Idleon Toolbox](https://idleontoolbox.com/). Review the preview before applying. Matching character levels, stamps, statues, cards, bubbles, vials, buildings and printer samples are imported where their fields are recognized. Existing unrelated characters and notes remain.
+Open **Toolbox import** and paste or select the Raw Game JSON or Copy for Support export from [Idleon Toolbox](https://idleontoolbox.com/). Review the preview before applying. Matching character levels, stamps, statues, cards, bubbles, vials, buildings and printer samples are imported where their fields are recognized. Existing unrelated characters and notes remain.
 
-Public profile loading uses Toolbox's public profile service through the included local launcher or Vite server. It needs internet access and a public profile. If the service is unavailable, use the local JSON import. The app does not sign in to Toolbox or continuously sync. Printer rates imported from the save are base sample rates and can differ from boosted in-game output. Some special card bonuses and Zenith statue grades require manual review.
+The app does not sign in to Toolbox or continuously sync. Printer rates imported from the save are base sample rates and can differ from boosted in-game output. Some special card bonuses and Zenith statue grades require manual review.
 
 The catalog mappings and printer sprites are derived from the published [Idleon Toolbox source](https://github.com/Morta1/IdleonToolbox). Refresh them with `npm run ingest:toolbox-index`. Profile data is processed locally and is excluded from the offline cache.
 

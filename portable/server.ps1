@@ -46,23 +46,7 @@ try {
    $contentType = 'application/octet-stream'
    $body = $null
    $targetParts = $parts[1].Split([char]'?')
-   if ($targetParts[0] -eq '/api/toolbox-profile' -and $parts[0] -eq 'GET') {
-    $contentType = 'application/json'
-    try {
-     $query = if ($targetParts.Length -gt 1) { $targetParts[1] } else { '' }
-     $name = [System.Uri]::UnescapeDataString((($query -replace '^name=', '') -split '&')[0].Replace('+',' '))
-     if ($name -notmatch '^[a-zA-Z0-9 _.-]{1,40}$') {
-      $status = '400 Bad Request'; $body = [System.Text.Encoding]::UTF8.GetBytes('{"error":"Invalid profile name"}')
-     } else {
-      $url = 'https://profiles.idleontoolbox.workers.dev/api/profiles/?profile=' + [System.Uri]::EscapeDataString($name)
-      $result = Invoke-WebRequest -UseBasicParsing -Uri $url -TimeoutSec 20
-      $body = [System.Text.Encoding]::UTF8.GetBytes([string]$result.Content)
-     }
-    } catch {
-     $status = '502 Bad Gateway'
-     $body = [System.Text.Encoding]::UTF8.GetBytes('{"error":"Toolbox profile unavailable"}')
-    }
-   } elseif ($parts[0] -notin @('GET','HEAD')) {
+    if ($parts[0] -notin @('GET','HEAD')) {
     $status = '405 Method Not Allowed'
    } else {
     try {

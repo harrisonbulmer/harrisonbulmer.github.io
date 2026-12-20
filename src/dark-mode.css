@@ -1,0 +1,24 @@
+.themetoggle{display:flex;align-items:center;gap:8px;align-self:flex-start;padding:7px 10px;margin:0 0 15px;border:1px solid #496052;border-radius:9px;color:#e2e9dd;background:#263c31;font-size:12px;font-weight:650}
+.themetoggle:hover{background:#344b3b}
+@media(max-width:760px){.themetoggle{margin:0 0 8px}.sidebar .brand{min-height:38px}}
+
+html[data-theme="dark"]{color-scheme:dark;background:#121a17;color:#dce7de}
+html[data-theme="dark"] :is(.topbar){background:#1b2822;border-color:#35473c}
+html[data-theme="dark"] :is(.panel,.metric,.drawer,.searchresults,.cardpicker,.collectioneditor,.cookiedialog){background:#202e27;color:#e0e9df;border-color:#3b5042;box-shadow:0 2px 8px #0003}
+html[data-theme="dark"] :is(.pagehead h1,.metric strong,.breadcrumb b,.grouphead,.extraform summary){color:#e3ecdf}
+html[data-theme="dark"] :is(.muted,.pagehead p,.entrycard p,.drawer p,.metriclabel,.metric small,.rowname small,.entrymain small,.charhead small,.breadcrumb,.eyebrow,.inlinelevel small,.taskbody p,.minipanel p,.taskbody small,.statlist small,.statdetail p,.calcfields label,.pickerhead p,.collectionsource small,.profilehero p,.profilefacts small,.profiletalent small,.printlabels,.printchar small,.printertotal span,.printsuggestion small,.upgrade summary small,footer){color:#a9bcae}
+html[data-theme="dark"] :is(.charcard label,.formstack label,.accountpanel>label:not(.checkrow),.inlinelevel,.checkrow,.guidancelist,.textbutton,footer a,.collectionlocations a,.collectionsource a,.pickerbonus,.collectionbonus){color:#b6d4b8}
+html[data-theme="dark"] :is(.searchwrap,.searchwrap kbd,.secondary,.tabs button,.cardgroupnav button,.rankbutton,.rankoption,.cardtile,.collectiontile,.upgrade,.sourcebox,.formula,.collectionlocations,.collectionsource,.profilefacts>div,.profilegear,.profiletalent,.profilecard,.cardset,.collectionset,.pickerart,.collectioneditorhead>.collectionsprite,.collectioneditorhead>.systemsprite,.printchar,.cookiebanner){background:#293a30;color:#dce8dc;border-color:#435b49}
+html[data-theme="dark"] :is(.toolbar input,.toolbar select,.formstack input,.formstack select,.formstack textarea,.accountpanel textarea,.charcard input,.inlinelevel input,.accountlevel,.inlinelevel select,.planfield select,.minipanel .calcfields select,.filterfields select,.calcfields input,.toolboxjson,.collectioneditfields input,.collectioneditfields select,.profilecard select){background:#19251e;color:#e1eadf;border-color:#465c4b}
+html[data-theme="dark"] .searchwrap input{color:#e1eadf;background:transparent}
+html[data-theme="dark"] :is(.searchresults button:hover,.quicklist button:hover,.rosterrow:hover,.iconbutton:hover,.statlist button:hover,.statlist .selectedstat,.cardtile:hover,.collectiontile:hover,.rankoption:hover){background:#354b3b;color:#e6f0df}
+html[data-theme="dark"] :is(.cardtile>span:last-child,.collectiontile,.collectiontile small,.cardsettitle,.collectionsethead,.useline,.taskmeta span,.levelpill,.snapshot,.collectionsummary,.calcresult,.printertotal){color:#c8ddc5}
+html[data-theme="dark"] :is(.levelpill,.snapshot,.collectionsummary,.calcresult,.printertotal,.taskmeta span,.miniicon,.detailicon,.tasknumber,.statlist .selectedstat,.rankoption.selectedrank){background:#304638;border-color:#49614b}
+html[data-theme="dark"] :is(.profilehero){background:linear-gradient(120deg,#304638,#26352b)}
+html[data-theme="dark"] :is(.rosterrow,.quicklist button,.taskrow,.profilegroup,.useline,.loadout,.printerslot,.printsuggestion,footer){border-color:#3b5042}
+html[data-theme="dark"] :is(.quickicon,.metricicon){filter:brightness(.85)}
+html[data-theme="dark"] :is(.primary,.tabs .chosen,.cardgroupnav button.chosen){background:#426b4c;color:#fff;border-color:#547b59}
+html[data-theme="dark"] :is(.cardtile,.collectiontile){color:#dce8dc}
+html[data-theme="dark"] .upgrade .resetnote{background:#493b29;color:#efd1a3}
+html[data-theme="dark"] .progressbar{background:#3d5141}
+html[data-theme="dark"] .cookiedialog{color:#e0e9df}

@@ -1,0 +1,5323 @@
+{
+  "place blunder hills": [
+    {
+      "label": "Visit Blunder Hills",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place spore meadows": [
+    {
+      "label": "Visit Spore Meadows",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place froggy fields": [
+    {
+      "label": "Visit Froggy Fields",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place firespark gulch": [
+    {
+      "label": "Visit Firespark Gulch",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place tunnels entrance": [
+    {
+      "label": "Visit Tunnels Entrance",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place freefall caverns": [
+    {
+      "label": "Visit Freefall Caverns",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place ploppy sewers": [
+    {
+      "label": "Visit Ploppy Sewers",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the office": [
+    {
+      "label": "Visit The Office",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the ol straightaway": [
+    {
+      "label": "Visit The Ol Straightaway",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place echoing egress": [
+    {
+      "label": "Visit Echoing Egress",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place slip slidy ledges": [
+    {
+      "label": "Visit Slip Slidy Ledges",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the base of the bark": [
+    {
+      "label": "Visit The Base Of The Bark",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place valley of the beans": [
+    {
+      "label": "Visit Valley Of The Beans",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place rats nest": [
+    {
+      "label": "Visit Rats Nest",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place jungle perimeter": [
+    {
+      "label": "Visit Jungle Perimeter",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place birch enclave": [
+    {
+      "label": "Visit Birch Enclave",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place hollowed trunk": [
+    {
+      "label": "Visit Hollowed Trunk",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place winding willows": [
+    {
+      "label": "Visit Winding Willows",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place vegetable patch": [
+    {
+      "label": "Visit Vegetable Patch",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place astronomer passageway": [
+    {
+      "label": "Visit Astronomer Passageway",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place forest outskirts": [
+    {
+      "label": "Visit Forest Outskirts",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place encroaching forest villas": [
+    {
+      "label": "Visit Encroaching Forest Villas",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place tucked away": [
+    {
+      "label": "Visit Tucked Away",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place amarok arena": [
+    {
+      "label": "Visit Amarok Arena",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the roots": [
+    {
+      "label": "Visit The Roots",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place where the branches end": [
+    {
+      "label": "Visit Where The Branches End",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place motherlode pit": [
+    {
+      "label": "Visit Motherlode Pit",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place dwarven upper village": [
+    {
+      "label": "Visit Dwarven Upper Village",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place dwarven lower village": [
+    {
+      "label": "Visit Dwarven Lower Village",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place crimsondrop cave": [
+    {
+      "label": "Visit Crimsondrop Cave",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place dewdrop colosseum": [
+    {
+      "label": "Visit Dewdrop Colosseum",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place spike surprise": [
+    {
+      "label": "Visit Spike Surprise",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place meels crypt": [
+    {
+      "label": "Visit Meels Crypt",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place grandfrogs backyard": [
+    {
+      "label": "Visit Grandfrogs Backyard",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place grandfrogs gazebo": [
+    {
+      "label": "Visit Grandfrogs Gazebo",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place pet park": [
+    {
+      "label": "Visit Pet Park",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place grand owl perch": [
+    {
+      "label": "Visit Grand Owl Perch",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the royal castle": [
+    {
+      "label": "Visit The Royal Castle",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place glistening gallows": [
+    {
+      "label": "Visit Glistening Gallows",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place blunder mountain core": [
+    {
+      "label": "Visit Blunder Mountain Core",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place yumyum grotto": [
+    {
+      "label": "Visit Yumyum Grotto",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place jar bridge": [
+    {
+      "label": "Visit Jar Bridge",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the mimic hole": [
+    {
+      "label": "Visit The Mimic Hole",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place dessert dunes": [
+    {
+      "label": "Visit Dessert Dunes",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place salty shores": [
+    {
+      "label": "Visit Salty Shores",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place faraway piers": [
+    {
+      "label": "Visit Faraway Piers",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the grandioso canyon": [
+    {
+      "label": "Visit The Grandioso Canyon",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place shifty sandbox": [
+    {
+      "label": "Visit Shifty Sandbox",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place pincer plateau": [
+    {
+      "label": "Visit Pincer Plateau",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place slamabam straightaway": [
+    {
+      "label": "Visit Slamabam Straightaway",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place deepwater docks": [
+    {
+      "label": "Visit Deepwater Docks",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the ring": [
+    {
+      "label": "Visit The Ring",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place up up down down": [
+    {
+      "label": "Visit Up Up Down Down",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place sands of time": [
+    {
+      "label": "Visit Sands Of Time",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place djonnuttown": [
+    {
+      "label": "Visit Djonnuttown",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place efaunts tomb": [
+    {
+      "label": "Visit Efaunts Tomb",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place bandit bobs hideout": [
+    {
+      "label": "Visit Bandit Bobs Hideout",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place sandstone colosseum": [
+    {
+      "label": "Visit Sandstone Colosseum",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place mummy memorial": [
+    {
+      "label": "Visit Mummy Memorial",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place heaty hole": [
+    {
+      "label": "Visit Heaty Hole",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place gravel tomb": [
+    {
+      "label": "Visit Gravel Tomb",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place yumyum islands": [
+    {
+      "label": "Visit Yumyum Islands",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the oasis": [
+    {
+      "label": "Visit The Oasis",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place frostbite towndra": [
+    {
+      "label": "Visit Frostbite Towndra",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place steep sheep ledge": [
+    {
+      "label": "Visit Steep Sheep Ledge",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place trappers folley": [
+    {
+      "label": "Visit Trappers Folley",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place snowfield outskirts": [
+    {
+      "label": "Visit Snowfield Outskirts",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the stache split": [
+    {
+      "label": "Visit The Stache Split",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place refrigeration station": [
+    {
+      "label": "Visit Refrigeration Station",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place mamooooth mountain": [
+    {
+      "label": "Visit Mamooooth Mountain",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place rollin tundra": [
+    {
+      "label": "Visit Rollin Tundra",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place signature slopes": [
+    {
+      "label": "Visit Signature Slopes",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place thermonuclear climb": [
+    {
+      "label": "Visit Thermonuclear Climb",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place waterlogged entrance": [
+    {
+      "label": "Visit Waterlogged Entrance",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place cryo catacombs": [
+    {
+      "label": "Visit Cryo Catacombs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place overpass of sound": [
+    {
+      "label": "Visit Overpass Of Sound",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place crystal basecamp": [
+    {
+      "label": "Visit Crystal Basecamp",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place chizoars cavern": [
+    {
+      "label": "Visit Chizoars Cavern",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place chillsnap colosseum": [
+    {
+      "label": "Visit Chillsnap Colosseum",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place wam wonderland": [
+    {
+      "label": "Visit Wam Wonderland",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place hell hath frozen over": [
+    {
+      "label": "Visit Hell Hath Frozen Over",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place inside the igloo": [
+    {
+      "label": "Visit Inside The Igloo",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place igloos basement": [
+    {
+      "label": "Visit Igloos Basement",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place equinox valley": [
+    {
+      "label": "Visit Equinox Valley",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place outer world town": [
+    {
+      "label": "Visit Outer World Town",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place spaceway raceway": [
+    {
+      "label": "Visit Spaceway Raceway",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place tv outpost": [
+    {
+      "label": "Visit Tv Outpost",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place donut drive in": [
+    {
+      "label": "Visit Donut Drive In",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place outskirts of fallstar isle": [
+    {
+      "label": "Visit Outskirts Of Fallstar Isle",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place mountainous deugh": [
+    {
+      "label": "Visit Mountainous Deugh",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place wurm highway": [
+    {
+      "label": "Visit Wurm Highway",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place jelly cube bridge": [
+    {
+      "label": "Visit Jelly Cube Bridge",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place cocoa tunnel": [
+    {
+      "label": "Visit Cocoa Tunnel",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place standstill plains": [
+    {
+      "label": "Visit Standstill Plains",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place shelled shores": [
+    {
+      "label": "Visit Shelled Shores",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the untraveled octopath": [
+    {
+      "label": "Visit The Untraveled Octopath",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place flamboyant bayou": [
+    {
+      "label": "Visit Flamboyant Bayou",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place enclave of eyes": [
+    {
+      "label": "Visit Enclave Of Eyes",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place astro colosseum": [
+    {
+      "label": "Visit Astro Colosseum",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place enclave a la troll": [
+    {
+      "label": "Visit Enclave A La Troll",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the rift": [
+    {
+      "label": "Visit The Rift",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place magma rivertown": [
+    {
+      "label": "Visit Magma Rivertown",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place naut sake perimeter": [
+    {
+      "label": "Visit Naut Sake Perimeter",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place niagrilled falls": [
+    {
+      "label": "Visit Niagrilled Falls",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the killer roundabout": [
+    {
+      "label": "Visit The Killer Roundabout",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place cracker jack lake": [
+    {
+      "label": "Visit Cracker Jack Lake",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the great molehill": [
+    {
+      "label": "Visit The Great Molehill",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place erruption river": [
+    {
+      "label": "Visit Erruption River",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place mount doomish": [
+    {
+      "label": "Visit Mount Doomish",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place oj bay": [
+    {
+      "label": "Visit Oj Bay",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place lampar lake": [
+    {
+      "label": "Visit Lampar Lake",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place spitfire river": [
+    {
+      "label": "Visit Spitfire River",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place miner mole outskirts": [
+    {
+      "label": "Visit Miner Mole Outskirts",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place crawly catacombs": [
+    {
+      "label": "Visit Crawly Catacombs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the worm nest": [
+    {
+      "label": "Visit The Worm Nest",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place kattlekruks volcano": [
+    {
+      "label": "Visit Kattlekruks Volcano",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place molten colosseum": [
+    {
+      "label": "Visit Molten Colosseum",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the hole": [
+    {
+      "label": "Visit The Hole",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place spirit village": [
+    {
+      "label": "Visit Spirit Village",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place gooble goop creek": [
+    {
+      "label": "Visit Gooble Goop Creek",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place picnic bridgeways": [
+    {
+      "label": "Visit Picnic Bridgeways",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place irrigation station": [
+    {
+      "label": "Visit Irrigation Station",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place troll playground": [
+    {
+      "label": "Visit Troll Playground",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place edge of the valley": [
+    {
+      "label": "Visit Edge Of The Valley",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place bamboo laboredge": [
+    {
+      "label": "Visit Bamboo Laboredge",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place lightway path": [
+    {
+      "label": "Visit Lightway Path",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place troll broodnest": [
+    {
+      "label": "Visit Troll Broodnest",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place above the clouds": [
+    {
+      "label": "Visit Above The Clouds",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place sleepy skyline": [
+    {
+      "label": "Visit Sleepy Skyline",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place dozey dogpark": [
+    {
+      "label": "Visit Dozey Dogpark",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place yolkrock basin": [
+    {
+      "label": "Visit Yolkrock Basin",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place chieftain stairway": [
+    {
+      "label": "Visit Chieftain Stairway",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place emperors castle doorstep": [
+    {
+      "label": "Visit Emperors Castle Doorstep",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place whimsical colosseum": [
+    {
+      "label": "Visit Whimsical Colosseum",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place castle interior": [
+    {
+      "label": "Visit Castle Interior",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place shimmerfin grove": [
+    {
+      "label": "Visit Shimmerfin Grove",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place refraction bend": [
+    {
+      "label": "Visit Refraction Bend",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place doodle reef": [
+    {
+      "label": "Visit Doodle Reef",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place seaweed street": [
+    {
+      "label": "Visit Seaweed Street",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place barnacle curb": [
+    {
+      "label": "Visit Barnacle Curb",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place balloon bay": [
+    {
+      "label": "Visit Balloon Bay",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the clamworks": [
+    {
+      "label": "Visit The Clamworks",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place plastic basin": [
+    {
+      "label": "Visit Plastic Basin",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place puffpuff overpass": [
+    {
+      "label": "Visit Puffpuff Overpass",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place pinpoint summit": [
+    {
+      "label": "Visit Pinpoint Summit",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place middle of nowhere": [
+    {
+      "label": "Visit Middle Of Nowhere",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place coralcave outskirts": [
+    {
+      "label": "Visit Coralcave Outskirts",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place coralcave perimeter": [
+    {
+      "label": "Visit Coralcave Perimeter",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place deep end of the koipond": [
+    {
+      "label": "Visit Deep End Of The Koipond",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place minefield": [
+    {
+      "label": "Visit Minefield",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place pirate upper deck": [
+    {
+      "label": "Visit Pirate Upper Deck",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place sushi perimeter": [
+    {
+      "label": "Visit Sushi Perimeter",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place jellofish fields": [
+    {
+      "label": "Visit Jellofish Fields",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place where the kelp meets trench": [
+    {
+      "label": "Visit Where The Kelp Meets Trench",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place trench precipice": [
+    {
+      "label": "Visit Trench Precipice",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place the glowing underbelly": [
+    {
+      "label": "Visit The Glowing Underbelly",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place ancient fissure": [
+    {
+      "label": "Visit Ancient Fissure",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place molten edge": [
+    {
+      "label": "Visit Molten Edge",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place pirate mess hall": [
+    {
+      "label": "Visit Pirate Mess Hall",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place dreadnaught chamber": [
+    {
+      "label": "Visit Dreadnaught Chamber",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place yum yum desert": [
+    {
+      "label": "Visit Yum Yum Desert",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place frostbite tundra": [
+    {
+      "label": "Visit Frostbite Tundra",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place hyperion nebula": [
+    {
+      "label": "Visit Hyperion Nebula",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place smolderin plateau": [
+    {
+      "label": "Visit Smolderin Plateau",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place spirited valley": [
+    {
+      "label": "Visit Spirited Valley",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "place shimmerfin deep": [
+    {
+      "label": "Visit Shimmerfin Deep",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worlds"
+    }
+  ],
+  "green mushroom": [
+    {
+      "label": "Defeating Green Mushroom",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Green_Mushroom"
+    }
+  ],
+  "red mushroom": [
+    {
+      "label": "Defeating Red Mushroom",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Red_Mushroom"
+    }
+  ],
+  "frog": [
+    {
+      "label": "Defeating Frog",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Frog"
+    }
+  ],
+  "bored bean": [
+    {
+      "label": "Defeating Bored Bean",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Bored_Bean"
+    }
+  ],
+  "slime": [
+    {
+      "label": "Defeating Slime",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Slime"
+    }
+  ],
+  "baby boa": [
+    {
+      "label": "Defeating Baby Boa",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Baby_Boa"
+    }
+  ],
+  "carrotman": [
+    {
+      "label": "Defeating Carrotman",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Carrotman"
+    }
+  ],
+  "glublin": [
+    {
+      "label": "Defeating Glublin",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Glublin"
+    }
+  ],
+  "wode board": [
+    {
+      "label": "Defeating Wode Board",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Wode_Board"
+    }
+  ],
+  "gigafrog": [
+    {
+      "label": "Defeating Gigafrog",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Gigafrog"
+    }
+  ],
+  "poop": [
+    {
+      "label": "Defeating Poop",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Poop"
+    }
+  ],
+  "rat": [
+    {
+      "label": "Defeating Rat",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Rat"
+    }
+  ],
+  "walking stick": [
+    {
+      "label": "Defeating Walking Stick",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Walking_Stick"
+    }
+  ],
+  "nutto": [
+    {
+      "label": "Defeating Nutto",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Nutto"
+    }
+  ],
+  "crystal carrot": [
+    {
+      "label": "Defeating Crystal Carrot",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Crystal_Carrot"
+    }
+  ],
+  "wood mushroom": [
+    {
+      "label": "Defeating Wood Mushroom",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Wood_Mushroom"
+    }
+  ],
+  "sandy pot": [
+    {
+      "label": "Defeating Sandy Pot",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Sandy_Pot"
+    }
+  ],
+  "mimic": [
+    {
+      "label": "Defeating Mimic",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Mimic"
+    }
+  ],
+  "crabcake": [
+    {
+      "label": "Defeating Crabcake",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Crabcake"
+    }
+  ],
+  "mafioso": [
+    {
+      "label": "Defeating Mafioso",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Mafioso"
+    }
+  ],
+  "sand castle": [
+    {
+      "label": "Defeating Sand Castle",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Sand_Castle"
+    }
+  ],
+  "pincermin": [
+    {
+      "label": "Defeating Pincermin",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Pincermin"
+    }
+  ],
+  "mashed potato": [
+    {
+      "label": "Defeating Mashed Potato",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Mashed_Potato"
+    }
+  ],
+  "tyson": [
+    {
+      "label": "Defeating Tyson",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Tyson"
+    }
+  ],
+  "moonmoon": [
+    {
+      "label": "Defeating Moonmoon",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Moonmoon"
+    }
+  ],
+  "sand giant": [
+    {
+      "label": "Defeating Sand Giant",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Sand_Giant"
+    }
+  ],
+  "snelbie": [
+    {
+      "label": "Defeating Snelbie",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Snelbie"
+    }
+  ],
+  "dig doug": [
+    {
+      "label": "Defeating Dig Doug",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Dig_Doug"
+    }
+  ],
+  "crystal crabal": [
+    {
+      "label": "Defeating Crystal Crabal",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Crystal_Crabal"
+    }
+  ],
+  "sheepie": [
+    {
+      "label": "Defeating Sheepie",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Sheepie"
+    }
+  ],
+  "frost flake": [
+    {
+      "label": "Defeating Frost Flake",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Frost_Flake"
+    }
+  ],
+  "sir stache": [
+    {
+      "label": "Defeating Sir Stache",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Sir_Stache"
+    }
+  ],
+  "bloque": [
+    {
+      "label": "Defeating Bloque",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Bloque"
+    }
+  ],
+  "mamooth": [
+    {
+      "label": "Defeating Mamooth",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mamooth"
+    }
+  ],
+  "snowman": [
+    {
+      "label": "Defeating Snowman",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Snowman"
+    }
+  ],
+  "penguin": [
+    {
+      "label": "Defeating Penguin",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Penguin"
+    }
+  ],
+  "thermister": [
+    {
+      "label": "Defeating Thermister",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Thermister"
+    }
+  ],
+  "quenchie": [
+    {
+      "label": "Defeating Quenchie",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quenchie"
+    }
+  ],
+  "cryosnake": [
+    {
+      "label": "Defeating Cryosnake",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Cryosnake"
+    }
+  ],
+  "bop box": [
+    {
+      "label": "Defeating Bop Box",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Bop_Box"
+    }
+  ],
+  "neyeptune": [
+    {
+      "label": "Defeating Neyeptune",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Neyeptune"
+    }
+  ],
+  "dedotated ram": [
+    {
+      "label": "Defeating Dedotated Ram",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Dedotated_Ram"
+    }
+  ],
+  "xylobone": [
+    {
+      "label": "Defeating Xylobone",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Xylobone"
+    }
+  ],
+  "bloodbone": [
+    {
+      "label": "Defeating Bloodbone",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Bloodbone"
+    }
+  ],
+  "crystal cattle": [
+    {
+      "label": "Defeating Crystal Cattle",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Crystal_Cattle"
+    }
+  ],
+  "purp mushroom": [
+    {
+      "label": "Defeating Purp Mushroom",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Purp_Mushroom"
+    }
+  ],
+  "tv": [
+    {
+      "label": "Defeating TV",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/TV"
+    }
+  ],
+  "donut": [
+    {
+      "label": "Defeating Donut",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Donut"
+    }
+  ],
+  "demon genie": [
+    {
+      "label": "Defeating Demon Genie",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Demon_Genie"
+    }
+  ],
+  "soda can": [
+    {
+      "label": "Defeating Soda Can",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Soda_Can"
+    }
+  ],
+  "flying worm": [
+    {
+      "label": "Defeating Flying Worm",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Flying_Worm"
+    }
+  ],
+  "gelatinous cuboid": [
+    {
+      "label": "Defeating Gelatinous Cuboid",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Gelatinous_Cuboid"
+    }
+  ],
+  "choccie": [
+    {
+      "label": "Defeating Choccie",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choccie"
+    }
+  ],
+  "biggole wurm": [
+    {
+      "label": "Defeating Biggole Wurm",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Biggole_Wurm"
+    }
+  ],
+  "clammie": [
+    {
+      "label": "Defeating Clammie",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Clammie"
+    }
+  ],
+  "octodar": [
+    {
+      "label": "Defeating Octodar",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Octodar"
+    }
+  ],
+  "flombeige": [
+    {
+      "label": "Defeating Flombeige",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Flombeige"
+    }
+  ],
+  "stilted seeker": [
+    {
+      "label": "Defeating Stilted Seeker",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Stilted_Seeker"
+    }
+  ],
+  "crystal custard": [
+    {
+      "label": "Defeating Crystal Custard",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Crystal_Custard"
+    }
+  ],
+  "suggma": [
+    {
+      "label": "Defeating Suggma",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Suggma"
+    }
+  ],
+  "maccie": [
+    {
+      "label": "Defeating Maccie",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Maccie"
+    }
+  ],
+  "mister brightside": [
+    {
+      "label": "Defeating Mister Brightside",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Mister_Brightside"
+    }
+  ],
+  "cheese nub": [
+    {
+      "label": "Defeating Cheese Nub",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Cheese_Nub"
+    }
+  ],
+  "stiltmole": [
+    {
+      "label": "Defeating Stiltmole",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Stiltmole"
+    }
+  ],
+  "molti": [
+    {
+      "label": "Defeating Molti",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Molti"
+    }
+  ],
+  "purgatory stalker": [
+    {
+      "label": "Defeating Purgatory Stalker",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Purgatory_Stalker"
+    }
+  ],
+  "citringe": [
+    {
+      "label": "Defeating Citringe",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Citringe"
+    }
+  ],
+  "lampar": [
+    {
+      "label": "Defeating Lampar",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Lampar"
+    }
+  ],
+  "fire spirit": [
+    {
+      "label": "Defeating Fire Spirit",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Fire_Spirit"
+    }
+  ],
+  "biggole mole": [
+    {
+      "label": "Defeating Biggole Mole",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Biggole_Mole"
+    }
+  ],
+  "crawler": [
+    {
+      "label": "Defeating Crawler",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Crawler"
+    }
+  ],
+  "tremor wurm": [
+    {
+      "label": "Defeating Tremor Wurm",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Tremor_Wurm"
+    }
+  ],
+  "gloomie mushroom": [
+    {
+      "label": "Defeating Gloomie Mushroom",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Gloomie_Mushroom"
+    }
+  ],
+  "ancient golem": [
+    {
+      "label": "Defeating Ancient Golem",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Ancient_Golem"
+    }
+  ],
+  "crystal glunko": [
+    {
+      "label": "Defeating Crystal Glunko",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Crystal_Glunko"
+    }
+  ],
+  "crystal capybara": [
+    {
+      "label": "Defeating Crystal Capybara",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Crystal_Capybara"
+    }
+  ],
+  "sprout spirit": [
+    {
+      "label": "Defeating Sprout Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Sprout_Spirit"
+    }
+  ],
+  "ricecake": [
+    {
+      "label": "Defeating Ricecake",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Ricecake"
+    }
+  ],
+  "river spirit": [
+    {
+      "label": "Defeating River Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/River_Spirit"
+    }
+  ],
+  "baby troll": [
+    {
+      "label": "Defeating Baby Troll",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Baby_Troll"
+    }
+  ],
+  "woodlin spirit": [
+    {
+      "label": "Defeating Woodlin Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Woodlin_Spirit"
+    }
+  ],
+  "bamboo spirit": [
+    {
+      "label": "Defeating Bamboo Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Bamboo_Spirit"
+    }
+  ],
+  "lantern spirit": [
+    {
+      "label": "Defeating Lantern Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Lantern_Spirit"
+    }
+  ],
+  "mama troll": [
+    {
+      "label": "Defeating Mama Troll",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Mama_Troll"
+    }
+  ],
+  "leek spirit": [
+    {
+      "label": "Defeating Leek Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Leek_Spirit"
+    }
+  ],
+  "ceramic spirit": [
+    {
+      "label": "Defeating Ceramic Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Ceramic_Spirit"
+    }
+  ],
+  "skydoggie spirit": [
+    {
+      "label": "Defeating Skydoggie Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Skydoggie_Spirit"
+    }
+  ],
+  "royal egg": [
+    {
+      "label": "Defeating Royal Egg",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Royal_Egg"
+    }
+  ],
+  "minichief spirit": [
+    {
+      "label": "Defeating Minichief Spirit",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Minichief_Spirit"
+    }
+  ],
+  "samurai guardian": [
+    {
+      "label": "Defeating Samurai Guardian",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Samurai_Guardian"
+    }
+  ],
+  "crystal candalight": [
+    {
+      "label": "Defeating Crystal Candalight",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Crystal_Candalight"
+    }
+  ],
+  "equinox broadbass": [
+    {
+      "label": "Defeating Equinox Broadbass",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Equinox_Broadbass"
+    }
+  ],
+  "doodlefish": [
+    {
+      "label": "Defeating Doodlefish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Doodlefish"
+    }
+  ],
+  "eamsy earl": [
+    {
+      "label": "Defeating Eamsy Earl",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Eamsy_Earl"
+    }
+  ],
+  "shellslug": [
+    {
+      "label": "Defeating Shellslug",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Shellslug"
+    }
+  ],
+  "balloonfish": [
+    {
+      "label": "Defeating Balloonfish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Balloonfish"
+    }
+  ],
+  "noble clam": [
+    {
+      "label": "Defeating Noble Clam",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Noble_Clam"
+    }
+  ],
+  "litterfish": [
+    {
+      "label": "Defeating Litterfish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Litterfish"
+    }
+  ],
+  "pufferblob": [
+    {
+      "label": "Defeating Pufferblob",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Pufferblob"
+    }
+  ],
+  "demonblub": [
+    {
+      "label": "Defeating Demonblub",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Demonblub"
+    }
+  ],
+  "spearfish": [
+    {
+      "label": "Defeating Spearfish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Spearfish"
+    }
+  ],
+  "coralcave crab": [
+    {
+      "label": "Defeating Coralcave Crab",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Coralcave_Crab"
+    }
+  ],
+  "coralcave guardian": [
+    {
+      "label": "Defeating Coralcave Guardian",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Coralcave_Guardian"
+    }
+  ],
+  "trench fish": [
+    {
+      "label": "Fishing Trench fish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "boomy mine": [
+    {
+      "label": "Defeating Boomy Mine",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Boomy_Mine"
+    }
+  ],
+  "pirate underling": [
+    {
+      "label": "Defeating Pirate Underling",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Pirate_Underling"
+    }
+  ],
+  "eggroll": [
+    {
+      "label": "Defeating Eggroll",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Eggroll"
+    }
+  ],
+  "jellofish": [
+    {
+      "label": "Defeating Jellofish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Jellofish"
+    }
+  ],
+  "kelpfish": [
+    {
+      "label": "Defeating Kelpfish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Kelpfish"
+    }
+  ],
+  "mantaray": [
+    {
+      "label": "Defeating Mantaray",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Mantaray"
+    }
+  ],
+  "glowfish": [
+    {
+      "label": "Defeating Glowfish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Glowfish"
+    }
+  ],
+  "ancientfish": [
+    {
+      "label": "Defeating Ancientfish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Ancientfish"
+    }
+  ],
+  "magni pufferfin": [
+    {
+      "label": "Defeating Magni Pufferfin",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Magni_Pufferfin"
+    }
+  ],
+  "pirate deckhand": [
+    {
+      "label": "Defeating Pirate Deckhand",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Pirate_Deckhand"
+    }
+  ],
+  "dreadnaught captain": [
+    {
+      "label": "Defeating Dreadnaught Captain",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Dreadnaught_Captain"
+    }
+  ],
+  "crystal cuttlefish": [
+    {
+      "label": "Defeating Crystal Cuttlefish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Crystal_Cuttlefish"
+    }
+  ],
+  "bubbulyte": [
+    {
+      "label": "Quest from Bubbulyte",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "builder bird": [
+    {
+      "label": "Quest from Builder Bird",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "coastiolyte": [
+    {
+      "label": "Quest from Coastiolyte",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "egggulyte": [
+    {
+      "label": "Quest from Egggulyte",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "falloween pumpkin": [
+    {
+      "label": "Quest from Falloween Pumpkin",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "giftmas blobulyte": [
+    {
+      "label": "Quest from Giftmas Blobulyte",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "loveulyte": [
+    {
+      "label": "Quest from Loveulyte",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "mr pigibank": [
+    {
+      "label": "Quest from Mr Pigibank",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "scripticus": [
+    {
+      "label": "Quest from Scripticus",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "town marble": [
+    {
+      "label": "Quest from Town Marble",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "woodsman": [
+    {
+      "label": "Quest from Woodsman",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "hamish": [
+    {
+      "label": "Quest from Hamish",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "picnic stowaway": [
+    {
+      "label": "Quest from Picnic Stowaway",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "rocklyte": [
+    {
+      "label": "Quest from Rocklyte",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "typhoon": [
+    {
+      "label": "Quest from Typhoon",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "glumlee": [
+    {
+      "label": "Quest from Glumlee",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "krunk": [
+    {
+      "label": "Quest from Krunk",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "mutton": [
+    {
+      "label": "Quest from Mutton",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "sprout": [
+    {
+      "label": "Quest from Sprout",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "promotheus": [
+    {
+      "label": "Quest from Promotheus",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "tp pete": [
+    {
+      "label": "Quest from TP Pete",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "stiltzcho": [
+    {
+      "label": "Quest from Stiltzcho",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "dazey": [
+    {
+      "label": "Quest from Dazey",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "funguy": [
+    {
+      "label": "Quest from Funguy",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "bushlyte": [
+    {
+      "label": "Quest from Bushlyte",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "dog bone": [
+    {
+      "label": "Quest from Dog Bone",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "tiki chief": [
+    {
+      "label": "Quest from Tiki Chief",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "papua piggea": [
+    {
+      "label": "Quest from Papua Piggea",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "telescope": [
+    {
+      "label": "Quest from Telescope",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "meel": [
+    {
+      "label": "Quest from Meel",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "toadstall": [
+    {
+      "label": "Quest from Toadstall",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "secretkeeper": [
+    {
+      "label": "Quest from Secretkeeper",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Quests/Blunder_Hills"
+    }
+  ],
+  "constructor crow": [
+    {
+      "label": "Quest from Constructor Crow",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "cowbo jones": [
+    {
+      "label": "Quest from Cowbo Jones",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "desert davey": [
+    {
+      "label": "Quest from Desert Davey",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "obol altar": [
+    {
+      "label": "Quest from Obol Altar",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "postboy pablob": [
+    {
+      "label": "Quest from Postboy Pablob",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "walupiggy": [
+    {
+      "label": "Quest from Walupiggy",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "centurion": [
+    {
+      "label": "Quest from Centurion",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "snake jar": [
+    {
+      "label": "Quest from Snake Jar",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "speccius": [
+    {
+      "label": "Quest from Speccius",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "whattso": [
+    {
+      "label": "Quest from Whattso",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "fishpaste97": [
+    {
+      "label": "Quest from Fishpaste97",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "scubidew": [
+    {
+      "label": "Quest from Scubidew",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "xxx cattleprod xxx": [
+    {
+      "label": "Quest from XxX Cattleprod XxX",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "goldric": [
+    {
+      "label": "Quest from Goldric",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "carpetiem": [
+    {
+      "label": "Quest from Carpetiem",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "omar da ogar": [
+    {
+      "label": "Quest from Omar Da Ogar",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "loominadi": [
+    {
+      "label": "Quest from Loominadi",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "wellington": [
+    {
+      "label": "Quest from Wellington",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "cactolyte": [
+    {
+      "label": "Quest from Cactolyte",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "djonnut": [
+    {
+      "label": "Quest from Djonnut",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "bandit bob": [
+    {
+      "label": "Quest from Bandit Bob",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "gangster gus": [
+    {
+      "label": "Quest from Gangster Gus",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Quests/Yum_Yum_Desert"
+    }
+  ],
+  "carpenter cardinal": [
+    {
+      "label": "Quest from Carpenter Cardinal",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "hoggindaz": [
+    {
+      "label": "Quest from Hoggindaz",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "iceland irwin": [
+    {
+      "label": "Quest from Iceland Irwin",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "lord of the hunt": [
+    {
+      "label": "Quest from Lord of the Hunt",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "lonely hunter": [
+    {
+      "label": "Quest from Lonely Hunter",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "snouts": [
+    {
+      "label": "Quest from Snouts",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "shuvelle": [
+    {
+      "label": "Quest from Shuvelle",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "yondergreen": [
+    {
+      "label": "Quest from Yondergreen",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "crystalswine": [
+    {
+      "label": "Quest from Crystalswine",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "bill brr": [
+    {
+      "label": "Quest from Bill Brr",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "bellows": [
+    {
+      "label": "Quest from Bellows",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "worldo": [
+    {
+      "label": "Quest from Worldo",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Quests/Frostbite_Tundra"
+    }
+  ],
+  "gobo": [
+    {
+      "label": "Quest from Gobo",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "nebula neddy": [
+    {
+      "label": "Quest from Nebula Neddy",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "nebulyte": [
+    {
+      "label": "Quest from Nebulyte",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "oinkin": [
+    {
+      "label": "Quest from Oinkin",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "eliteus": [
+    {
+      "label": "Quest from Eliteus",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "royal worm": [
+    {
+      "label": "Quest from Royal Worm",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "capital p": [
+    {
+      "label": "Quest from Capital P",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "blobbo": [
+    {
+      "label": "Quest from Blobbo",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "rift ripper": [
+    {
+      "label": "Quest from Rift Ripper",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "monolith": [
+    {
+      "label": "Quest from Monolith",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Quests/Hyperion_Nebula"
+    }
+  ],
+  "lava larry": [
+    {
+      "label": "Quest from Lava Larry",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Quests/Smolderin'_Plateau"
+    }
+  ],
+  "muhmuguh": [
+    {
+      "label": "Quest from Muhmuguh",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Quests/Smolderin'_Plateau"
+    }
+  ],
+  "slargon": [
+    {
+      "label": "Quest from Slargon",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Quests/Smolderin'_Plateau"
+    }
+  ],
+  "pirate porkchop": [
+    {
+      "label": "Quest from Pirate Porkchop",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Quests/Smolderin'_Plateau"
+    }
+  ],
+  "poigu": [
+    {
+      "label": "Quest from Poigu",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Quests/Smolderin'_Plateau"
+    }
+  ],
+  "tired mole": [
+    {
+      "label": "Quest from Tired Mole",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Quests/Smolderin'_Plateau"
+    }
+  ],
+  "lafu shi": [
+    {
+      "label": "Quest from Lafu Shi",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Quests/Spirited_Valley"
+    }
+  ],
+  "spirit sungmin": [
+    {
+      "label": "Quest from Spirit Sungmin",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Quests/Spirited_Valley"
+    }
+  ],
+  "hoov": [
+    {
+      "label": "Quest from Hoov",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Quests/Spirited_Valley"
+    }
+  ],
+  "masterius": [
+    {
+      "label": "Quest from Masterius",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Quests/Spirited_Valley"
+    }
+  ],
+  "woodlin elder": [
+    {
+      "label": "Quest from Woodlin Elder",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Quests/Spirited_Valley"
+    }
+  ],
+  "sussy gene": [
+    {
+      "label": "Quest from Sussy Gene",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Quests/Spirited_Valley"
+    }
+  ],
+  "potti": [
+    {
+      "label": "Quest from Potti",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Quests/Spirited_Valley"
+    }
+  ],
+  "toobus goobus": [
+    {
+      "label": "Quest from Toobus Goobus",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Quests/Shimmerfin_Deep"
+    }
+  ],
+  "wavey wayne": [
+    {
+      "label": "Quest from Wavey Wayne",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Quests/Shimmerfin_Deep"
+    }
+  ],
+  "zenelith": [
+    {
+      "label": "Quest from Zenelith",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Quests/Shimmerfin_Deep"
+    }
+  ],
+  "snootie": [
+    {
+      "label": "Quest from Snootie",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Quests/Shimmerfin_Deep"
+    }
+  ],
+  "sad urie": [
+    {
+      "label": "Quest from Sad Urie",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Quests/Shimmerfin_Deep"
+    }
+  ],
+  "bloo radley": [
+    {
+      "label": "Quest from Bloo Radley",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Quests/Shimmerfin_Deep"
+    }
+  ],
+  "mining copper ore": [
+    {
+      "label": "Mining Copper Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "copper ore": [
+    {
+      "label": "Mining Copper Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining copper vein": [
+    {
+      "label": "Mining Copper Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining copper": [
+    {
+      "label": "Mining Copper Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining copper ores": [
+    {
+      "label": "Mining Copper Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining iron ore": [
+    {
+      "label": "Mining Iron Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "iron ore": [
+    {
+      "label": "Mining Iron Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining iron vein": [
+    {
+      "label": "Mining Iron Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining iron": [
+    {
+      "label": "Mining Iron Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining iron ores": [
+    {
+      "label": "Mining Iron Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gold ore": [
+    {
+      "label": "Mining Gold Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "gold ore": [
+    {
+      "label": "Mining Gold Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gold vein": [
+    {
+      "label": "Mining Gold Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gold": [
+    {
+      "label": "Mining Gold Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gold ores": [
+    {
+      "label": "Mining Gold Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining platinum ore": [
+    {
+      "label": "Mining Platinum Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    },
+    {
+      "label": "Mining Platinum Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "platinum ore": [
+    {
+      "label": "Mining Platinum Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    },
+    {
+      "label": "Mining Platinum Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining platinum vein": [
+    {
+      "label": "Mining Platinum Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    },
+    {
+      "label": "Mining Platinum Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining platinum": [
+    {
+      "label": "Mining Platinum Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    },
+    {
+      "label": "Mining Platinum Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining platinum ores": [
+    {
+      "label": "Mining Platinum Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    },
+    {
+      "label": "Mining Platinum Ores",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dementia ore": [
+    {
+      "label": "Mining Dementia Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "dementia ore": [
+    {
+      "label": "Mining Dementia Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dementia vein": [
+    {
+      "label": "Mining Dementia Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dementia": [
+    {
+      "label": "Mining Dementia Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dementia ores": [
+    {
+      "label": "Mining Dementia Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining void ore": [
+    {
+      "label": "Mining Void Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "void ore": [
+    {
+      "label": "Mining Void Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining void vein": [
+    {
+      "label": "Mining Void Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining void": [
+    {
+      "label": "Mining Void Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining void ores": [
+    {
+      "label": "Mining Void Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lustre ore": [
+    {
+      "label": "Mining Lustre Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "lustre ore": [
+    {
+      "label": "Mining Lustre Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lustre vein": [
+    {
+      "label": "Mining Lustre Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lustre": [
+    {
+      "label": "Mining Lustre Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lustre ores": [
+    {
+      "label": "Mining Lustre Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining starfire ore": [
+    {
+      "label": "Mining Starfire Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "starfire ore": [
+    {
+      "label": "Mining Starfire Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining starfire vein": [
+    {
+      "label": "Mining Starfire Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining starfire": [
+    {
+      "label": "Mining Starfire Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining starfire ores": [
+    {
+      "label": "Mining Starfire Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dreadlo ore": [
+    {
+      "label": "Mining Dreadlo Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "dreadlo ore": [
+    {
+      "label": "Mining Dreadlo Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dreadlo vein": [
+    {
+      "label": "Mining Dreadlo Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dreadlo": [
+    {
+      "label": "Mining Dreadlo Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining dreadlo ores": [
+    {
+      "label": "Mining Dreadlo Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining godshard ore": [
+    {
+      "label": "Mining Godshard Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "godshard ore": [
+    {
+      "label": "Mining Godshard Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining godshard vein": [
+    {
+      "label": "Mining Godshard Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining godshard": [
+    {
+      "label": "Mining Godshard Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining godshard ores": [
+    {
+      "label": "Mining Godshard Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining prehistrium ore": [
+    {
+      "label": "Mining Prehistrium Ore",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "prehistrium ore": [
+    {
+      "label": "Mining Prehistrium Ore",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining prehistrium vein": [
+    {
+      "label": "Mining Prehistrium Ore",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining prehistrium": [
+    {
+      "label": "Mining Prehistrium Ore",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining prehistrium ores": [
+    {
+      "label": "Mining Prehistrium Ores",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining sparkie ore": [
+    {
+      "label": "Mining Sparkie Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "sparkie ore": [
+    {
+      "label": "Mining Sparkie Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining sparkie vein": [
+    {
+      "label": "Mining Sparkie Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining sparkie": [
+    {
+      "label": "Mining Sparkie Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining sparkie ores": [
+    {
+      "label": "Mining Sparkie Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining flintil ore": [
+    {
+      "label": "Mining Flintil Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "flintil ore": [
+    {
+      "label": "Mining Flintil Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining flintil vein": [
+    {
+      "label": "Mining Flintil Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining flintil": [
+    {
+      "label": "Mining Flintil Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining flintil ores": [
+    {
+      "label": "Mining Flintil Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lunarite ore": [
+    {
+      "label": "Mining Lunarite Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "lunarite ore": [
+    {
+      "label": "Mining Lunarite Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lunarite vein": [
+    {
+      "label": "Mining Lunarite Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lunarite": [
+    {
+      "label": "Mining Lunarite Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining lunarite ores": [
+    {
+      "label": "Mining Lunarite Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining celestium ore": [
+    {
+      "label": "Mining Celestium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "celestium ore": [
+    {
+      "label": "Mining Celestium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining celestium vein": [
+    {
+      "label": "Mining Celestium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining celestium": [
+    {
+      "label": "Mining Celestium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining celestium ores": [
+    {
+      "label": "Mining Celestium Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining faberge ore": [
+    {
+      "label": "Mining Faberge Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "faberge ore": [
+    {
+      "label": "Mining Faberge Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining faberge vein": [
+    {
+      "label": "Mining Faberge Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining faberge": [
+    {
+      "label": "Mining Faberge Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining faberge ores": [
+    {
+      "label": "Mining Faberge Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining vampirium ore": [
+    {
+      "label": "Mining Vampirium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "vampirium ore": [
+    {
+      "label": "Mining Vampirium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining vampirium vein": [
+    {
+      "label": "Mining Vampirium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining vampirium": [
+    {
+      "label": "Mining Vampirium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining vampirium ores": [
+    {
+      "label": "Mining Vampirium Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining glausse ore": [
+    {
+      "label": "Mining Glausse Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "glausse ore": [
+    {
+      "label": "Mining Glausse Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining glausse vein": [
+    {
+      "label": "Mining Glausse Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining glausse": [
+    {
+      "label": "Mining Glausse Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining glausse ores": [
+    {
+      "label": "Mining Glausse Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining evermere ore": [
+    {
+      "label": "Mining Evermere Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "evermere ore": [
+    {
+      "label": "Mining Evermere Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining evermere vein": [
+    {
+      "label": "Mining Evermere Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining evermere": [
+    {
+      "label": "Mining Evermere Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining evermere ores": [
+    {
+      "label": "Mining Evermere Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining molt ore": [
+    {
+      "label": "Mining Molt Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "molt ore": [
+    {
+      "label": "Mining Molt Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining molt vein": [
+    {
+      "label": "Mining Molt Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining molt": [
+    {
+      "label": "Mining Molt Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining molt ores": [
+    {
+      "label": "Mining Molt Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining bauble ore": [
+    {
+      "label": "Mining Bauble Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "bauble ore": [
+    {
+      "label": "Mining Bauble Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining bauble vein": [
+    {
+      "label": "Mining Bauble Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining bauble": [
+    {
+      "label": "Mining Bauble Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining bauble ores": [
+    {
+      "label": "Mining Bauble Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gemerald ore": [
+    {
+      "label": "Mining Gemerald Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "gemerald ore": [
+    {
+      "label": "Mining Gemerald Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gemerald vein": [
+    {
+      "label": "Mining Gemerald Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gemerald": [
+    {
+      "label": "Mining Gemerald Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining gemerald ores": [
+    {
+      "label": "Mining Gemerald Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining topazium ore": [
+    {
+      "label": "Mining Topazium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "topazium ore": [
+    {
+      "label": "Mining Topazium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining topazium vein": [
+    {
+      "label": "Mining Topazium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining topazium": [
+    {
+      "label": "Mining Topazium Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining topazium ores": [
+    {
+      "label": "Mining Topazium Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining quartz ore": [
+    {
+      "label": "Mining Quartz Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "quartz ore": [
+    {
+      "label": "Mining Quartz Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining quartz vein": [
+    {
+      "label": "Mining Quartz Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining quartz": [
+    {
+      "label": "Mining Quartz Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining quartz ores": [
+    {
+      "label": "Mining Quartz Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining behemoure ore": [
+    {
+      "label": "Mining Behemoure Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "behemoure ore": [
+    {
+      "label": "Mining Behemoure Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining behemoure vein": [
+    {
+      "label": "Mining Behemoure Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining behemoure": [
+    {
+      "label": "Mining Behemoure Ore",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining behemoure ores": [
+    {
+      "label": "Mining Behemoure Ores",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining marble ore": [
+    {
+      "label": "Mining Marble Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "marble ore": [
+    {
+      "label": "Mining Marble Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining marble vein": [
+    {
+      "label": "Mining Marble Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining marble": [
+    {
+      "label": "Mining Marble Ore",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining marble ores": [
+    {
+      "label": "Mining Marble Ores",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining motherlode ore": [
+    {
+      "label": "Mining Motherlode Ore",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "motherlode ore": [
+    {
+      "label": "Mining Motherlode Ore",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining motherlode": [
+    {
+      "label": "Mining Motherlode Ore",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "mining motherlode ores": [
+    {
+      "label": "Mining Motherlode Ores",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Mining"
+    }
+  ],
+  "chopping oak logs": [
+    {
+      "label": "Chopping Oak Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "oak logs": [
+    {
+      "label": "Chopping Oak Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping oak tree": [
+    {
+      "label": "Chopping Oak Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin oak tree": [
+    {
+      "label": "Chopping Oak Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping oak logss": [
+    {
+      "label": "Chopping Oak Logss",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping bleach logs": [
+    {
+      "label": "Chopping Bleach Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "bleach logs": [
+    {
+      "label": "Chopping Bleach Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping birch tree": [
+    {
+      "label": "Chopping Bleach Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin birch tree": [
+    {
+      "label": "Chopping Bleach Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping bleach logss": [
+    {
+      "label": "Chopping Bleach Logss",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping jungle logs": [
+    {
+      "label": "Chopping Jungle Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "jungle logs": [
+    {
+      "label": "Chopping Jungle Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping jungle tree": [
+    {
+      "label": "Chopping Jungle Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin jungle tree": [
+    {
+      "label": "Chopping Jungle Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping jungle logss": [
+    {
+      "label": "Chopping Jungle Logss",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping forest fibres": [
+    {
+      "label": "Chopping Forest Fibres",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "forest fibres": [
+    {
+      "label": "Chopping Forest Fibres",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping forest tree": [
+    {
+      "label": "Chopping Forest Fibres",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin forest tree": [
+    {
+      "label": "Chopping Forest Fibres",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping forest fibress": [
+    {
+      "label": "Chopping Forest Fibress",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping tropilogs": [
+    {
+      "label": "Chopping Tropilogs",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "tropilogs": [
+    {
+      "label": "Chopping Tropilogs",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping palm tree": [
+    {
+      "label": "Chopping Tropilogs",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin palm tree": [
+    {
+      "label": "Chopping Tropilogs",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping tropilogss": [
+    {
+      "label": "Chopping Tropilogss",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping potty rolls": [
+    {
+      "label": "Chopping Potty Rolls",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "potty rolls": [
+    {
+      "label": "Chopping Potty Rolls",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping toilet tree": [
+    {
+      "label": "Chopping Potty Rolls",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin toilet tree": [
+    {
+      "label": "Chopping Potty Rolls",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping potty rollss": [
+    {
+      "label": "Chopping Potty Rollss",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping veiny logs": [
+    {
+      "label": "Chopping Veiny Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "veiny logs": [
+    {
+      "label": "Chopping Veiny Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping stump tree": [
+    {
+      "label": "Chopping Veiny Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin stump tree": [
+    {
+      "label": "Chopping Veiny Logs",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping veiny logss": [
+    {
+      "label": "Chopping Veiny Logss",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping tundra logs": [
+    {
+      "label": "Chopping Tundra Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "tundra logs": [
+    {
+      "label": "Chopping Tundra Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping saharan foal": [
+    {
+      "label": "Chopping Tundra Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin saharan foal": [
+    {
+      "label": "Chopping Tundra Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping tundra logss": [
+    {
+      "label": "Chopping Tundra Logss",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping wispy lumber": [
+    {
+      "label": "Chopping Wispy Lumber",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "wispy lumber": [
+    {
+      "label": "Chopping Wispy Lumber",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping wispy tree": [
+    {
+      "label": "Chopping Wispy Lumber",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin wispy tree": [
+    {
+      "label": "Chopping Wispy Lumber",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping wispy lumbers": [
+    {
+      "label": "Chopping Wispy Lumbers",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping alien hive chunk": [
+    {
+      "label": "Chopping Alien Hive Chunk",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "alien hive chunk": [
+    {
+      "label": "Chopping Alien Hive Chunk",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping alien tree": [
+    {
+      "label": "Chopping Alien Hive Chunk",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin alien tree": [
+    {
+      "label": "Chopping Alien Hive Chunk",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping alien hive chunks": [
+    {
+      "label": "Chopping Alien Hive Chunks",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping cubed logs": [
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    },
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "cubed logs": [
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    },
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping cubed tree": [
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    },
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin cubed tree": [
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    },
+    {
+      "label": "Chopping Cubed Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping cubed logss": [
+    {
+      "label": "Chopping Cubed Logss",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    },
+    {
+      "label": "Chopping Cubed Logss",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping maple logs": [
+    {
+      "label": "Chopping Maple Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "maple logs": [
+    {
+      "label": "Chopping Maple Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping maple tree": [
+    {
+      "label": "Chopping Maple Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin maple tree": [
+    {
+      "label": "Chopping Maple Logs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping maple logss": [
+    {
+      "label": "Chopping Maple Logss",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping dandielogs": [
+    {
+      "label": "Chopping Dandielogs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "dandielogs": [
+    {
+      "label": "Chopping Dandielogs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping dandelioli tree": [
+    {
+      "label": "Chopping Dandielogs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin dandelioli tree": [
+    {
+      "label": "Chopping Dandielogs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping dandielogss": [
+    {
+      "label": "Chopping Dandielogss",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping willow logs": [
+    {
+      "label": "Chopping Willow Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "willow logs": [
+    {
+      "label": "Chopping Willow Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping equinox willow tree": [
+    {
+      "label": "Chopping Willow Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin equinox willow tree": [
+    {
+      "label": "Chopping Willow Logs",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping willow logss": [
+    {
+      "label": "Chopping Willow Logss",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping bamboo logs": [
+    {
+      "label": "Chopping Bamboo Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "bamboo logs": [
+    {
+      "label": "Chopping Bamboo Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping bamboo tree": [
+    {
+      "label": "Chopping Bamboo Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin bamboo tree": [
+    {
+      "label": "Chopping Bamboo Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping bamboo logss": [
+    {
+      "label": "Chopping Bamboo Logss",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping effervescent logs": [
+    {
+      "label": "Chopping Effervescent Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "effervescent logs": [
+    {
+      "label": "Chopping Effervescent Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping effervescent eucalyptus tree": [
+    {
+      "label": "Chopping Effervescent Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin effervescent eucalyptus tree": [
+    {
+      "label": "Chopping Effervescent Logs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping effervescent logss": [
+    {
+      "label": "Chopping Effervescent Logss",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping seaweed logs": [
+    {
+      "label": "Chopping Seaweed Logs",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "seaweed logs": [
+    {
+      "label": "Chopping Seaweed Logs",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping ancient seaweed tree": [
+    {
+      "label": "Chopping Seaweed Logs",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin ancient seaweed tree": [
+    {
+      "label": "Chopping Seaweed Logs",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping seaweed logss": [
+    {
+      "label": "Chopping Seaweed Logss",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping everlog": [
+    {
+      "label": "Chopping Everlog",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "everlog": [
+    {
+      "label": "Chopping Everlog",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping evertree": [
+    {
+      "label": "Chopping Everlog",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "choppin evertree": [
+    {
+      "label": "Chopping Everlog",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "chopping everlogs": [
+    {
+      "label": "Chopping Everlogs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Choppin"
+    }
+  ],
+  "catching fly": [
+    {
+      "label": "Catching Fly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "fly": [
+    {
+      "label": "Catching Fly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fly nest": [
+    {
+      "label": "Catching Fly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching flies": [
+    {
+      "label": "Catching Flies",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching butterfly": [
+    {
+      "label": "Catching Butterfly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "butterfly": [
+    {
+      "label": "Catching Butterfly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching butterfly bar": [
+    {
+      "label": "Catching Butterfly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching butterflies": [
+    {
+      "label": "Catching Butterflies",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching sentient cereal": [
+    {
+      "label": "Catching Sentient Cereal",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "sentient cereal": [
+    {
+      "label": "Catching Sentient Cereal",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching sentient bowl": [
+    {
+      "label": "Catching Sentient Cereal",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching sentient cereals": [
+    {
+      "label": "Catching Sentient Cereals",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fruitfly": [
+    {
+      "label": "Catching Fruitfly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "fruitfly": [
+    {
+      "label": "Catching Fruitfly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching grocery bag": [
+    {
+      "label": "Catching Fruitfly",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fruitflies": [
+    {
+      "label": "Catching Fruitflies",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching mosquisnow": [
+    {
+      "label": "Catching Mosquisnow",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "mosquisnow": [
+    {
+      "label": "Catching Mosquisnow",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching snowden": [
+    {
+      "label": "Catching Mosquisnow",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching mosquisnows": [
+    {
+      "label": "Catching Mosquisnows",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching flycicle": [
+    {
+      "label": "Catching Flycicle",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "flycicle": [
+    {
+      "label": "Catching Flycicle",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching icicle nest": [
+    {
+      "label": "Catching Flycicle",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching flycicles": [
+    {
+      "label": "Catching Flycicles",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching worker bee": [
+    {
+      "label": "Catching Worker Bee",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "worker bee": [
+    {
+      "label": "Catching Worker Bee",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching bee hive": [
+    {
+      "label": "Catching Worker Bee",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching worker bees": [
+    {
+      "label": "Catching Worker Bees",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fairy": [
+    {
+      "label": "Catching Fairy",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "fairy": [
+    {
+      "label": "Catching Fairy",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fairy hovel": [
+    {
+      "label": "Catching Fairy",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fairies": [
+    {
+      "label": "Catching Fairies",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching scarab": [
+    {
+      "label": "Catching Scarab",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "scarab": [
+    {
+      "label": "Catching Scarab",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching scarab nest": [
+    {
+      "label": "Catching Scarab",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching scarabs": [
+    {
+      "label": "Catching Scarabs",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching dust mote": [
+    {
+      "label": "Catching Dust Mote",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "dust mote": [
+    {
+      "label": "Catching Dust Mote",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching mote hovel": [
+    {
+      "label": "Catching Dust Mote",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching dust motes": [
+    {
+      "label": "Catching Dust Motes",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching dream particulate": [
+    {
+      "label": "Catching Dream Particulate",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "dream particulate": [
+    {
+      "label": "Catching Dream Particulate",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching equinox nest": [
+    {
+      "label": "Catching Dream Particulate",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching dream particulates": [
+    {
+      "label": "Catching Dream Particulates",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching ladybug": [
+    {
+      "label": "Catching Ladybug",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "ladybug": [
+    {
+      "label": "Catching Ladybug",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching ladybug nest": [
+    {
+      "label": "Catching Ladybug",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching ladybugs": [
+    {
+      "label": "Catching Ladybugs",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching firefly": [
+    {
+      "label": "Catching Firefly",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "firefly": [
+    {
+      "label": "Catching Firefly",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching firefly nest": [
+    {
+      "label": "Catching Firefly",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fireflies": [
+    {
+      "label": "Catching Fireflies",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching litterbug": [
+    {
+      "label": "Catching Litterbug",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "litterbug": [
+    {
+      "label": "Catching Litterbug",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching litter nest": [
+    {
+      "label": "Catching Litterbug",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching litterbugs": [
+    {
+      "label": "Catching Litterbugs",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fractal fly": [
+    {
+      "label": "Catching Fractal Fly",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "fractal fly": [
+    {
+      "label": "Catching Fractal Fly",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fractal nest": [
+    {
+      "label": "Catching Fractal Fly",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "catching fractal flies": [
+    {
+      "label": "Catching Fractal Flies",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Catching"
+    }
+  ],
+  "trapping froge": [
+    {
+      "label": "Trapping Froge",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "froge": [
+    {
+      "label": "Trapping Froge",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping froges": [
+    {
+      "label": "Trapping Froges",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping crabbo": [
+    {
+      "label": "Trapping Crabbo",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "crabbo": [
+    {
+      "label": "Trapping Crabbo",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping crabbos": [
+    {
+      "label": "Trapping Crabbos",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping scorpie": [
+    {
+      "label": "Trapping Scorpie",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "scorpie": [
+    {
+      "label": "Trapping Scorpie",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping scorpies": [
+    {
+      "label": "Trapping Scorpies",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping mousey": [
+    {
+      "label": "Trapping Mousey",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "mousey": [
+    {
+      "label": "Trapping Mousey",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping mouseys": [
+    {
+      "label": "Trapping Mouseys",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping owlio": [
+    {
+      "label": "Trapping Owlio",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "owlio": [
+    {
+      "label": "Trapping Owlio",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping owlios": [
+    {
+      "label": "Trapping Owlios",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping pingy": [
+    {
+      "label": "Trapping Pingy",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "pingy": [
+    {
+      "label": "Trapping Pingy",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping pingies": [
+    {
+      "label": "Trapping Pingies",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping bunny": [
+    {
+      "label": "Trapping Bunny",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "bunny": [
+    {
+      "label": "Trapping Bunny",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping bunnies": [
+    {
+      "label": "Trapping Bunnies",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping dung beat": [
+    {
+      "label": "Trapping Dung Beat",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "dung beat": [
+    {
+      "label": "Trapping Dung Beat",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping dung beats": [
+    {
+      "label": "Trapping Dung Beats",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping honker": [
+    {
+      "label": "Trapping Honker",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "honker": [
+    {
+      "label": "Trapping Honker",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping honkers": [
+    {
+      "label": "Trapping Honkers",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping blobfish": [
+    {
+      "label": "Trapping Blobfish",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "blobfish": [
+    {
+      "label": "Trapping Blobfish",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping blobfishs": [
+    {
+      "label": "Trapping Blobfishs",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping tuttle": [
+    {
+      "label": "Trapping Tuttle",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "tuttle": [
+    {
+      "label": "Trapping Tuttle",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "trapping tuttles": [
+    {
+      "label": "Trapping Tuttles",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Trapping"
+    }
+  ],
+  "worship forest soul": [
+    {
+      "label": "Worship Forest Soul",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "forest soul": [
+    {
+      "label": "Worship Forest Soul",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship goblin gorefest": [
+    {
+      "label": "Worship Forest Soul",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship forest souls": [
+    {
+      "label": "Worship Forest Souls",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship dune soul": [
+    {
+      "label": "Worship Dune Soul",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "dune soul": [
+    {
+      "label": "Worship Dune Soul",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship wakawaka war": [
+    {
+      "label": "Worship Dune Soul",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship dune souls": [
+    {
+      "label": "Worship Dune Souls",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship rooted soul": [
+    {
+      "label": "Worship Rooted Soul",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "rooted soul": [
+    {
+      "label": "Worship Rooted Soul",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship acorn assault": [
+    {
+      "label": "Worship Rooted Soul",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship rooted souls": [
+    {
+      "label": "Worship Rooted Souls",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship frigid soul": [
+    {
+      "label": "Worship Frigid Soul",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "frigid soul": [
+    {
+      "label": "Worship Frigid Soul",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship frosty firefight": [
+    {
+      "label": "Worship Frigid Soul",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship frigid souls": [
+    {
+      "label": "Worship Frigid Souls",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship squishy soul": [
+    {
+      "label": "Worship Squishy Soul",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "squishy soul": [
+    {
+      "label": "Worship Squishy Soul",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship clash of cans": [
+    {
+      "label": "Worship Squishy Soul",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship squishy souls": [
+    {
+      "label": "Worship Squishy Souls",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship oozie soul": [
+    {
+      "label": "Worship Oozie Soul",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "oozie soul": [
+    {
+      "label": "Worship Oozie Soul",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship citric conflict": [
+    {
+      "label": "Worship Oozie Soul",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship oozie souls": [
+    {
+      "label": "Worship Oozie Souls",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship breezy soul": [
+    {
+      "label": "Worship Breezy Soul",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "breezy soul": [
+    {
+      "label": "Worship Breezy Soul",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship breezy battle": [
+    {
+      "label": "Worship Breezy Soul",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship breezy souls": [
+    {
+      "label": "Worship Breezy Souls",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship deepsea soul": [
+    {
+      "label": "Worship Deepsea Soul",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "deepsea soul": [
+    {
+      "label": "Worship Deepsea Soul",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship pufferblob brawl": [
+    {
+      "label": "Worship Deepsea Soul",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "worship deepsea souls": [
+    {
+      "label": "Worship Deepsea Souls",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Worship"
+    }
+  ],
+  "goldfish": [
+    {
+      "label": "Fishing Goldfish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing goldfish": [
+    {
+      "label": "Fishing Goldfish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "hermit can": [
+    {
+      "label": "Fishing Hermit Can",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing hermit can": [
+    {
+      "label": "Fishing Hermit Can",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "jellyfish": [
+    {
+      "label": "Fishing Jellyfish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing jellyfish": [
+    {
+      "label": "Fishing Jellyfish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "bloach": [
+    {
+      "label": "Fishing Bloach",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing bloach": [
+    {
+      "label": "Fishing Bloach",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "skelefish": [
+    {
+      "label": "Fishing Skelefish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing skelefish": [
+    {
+      "label": "Fishing Skelefish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "sand shark": [
+    {
+      "label": "Fishing Sand Shark",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing sand shark": [
+    {
+      "label": "Fishing Sand Shark",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "manta ray": [
+    {
+      "label": "Fishing Manta Ray",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing manta ray": [
+    {
+      "label": "Fishing Manta Ray",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "kraken": [
+    {
+      "label": "Fishing Kraken",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing kraken": [
+    {
+      "label": "Fishing Kraken",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "icefish": [
+    {
+      "label": "Fishing Icefish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing icefish": [
+    {
+      "label": "Fishing Icefish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "shellfish": [
+    {
+      "label": "Fishing Shellfish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing shellfish": [
+    {
+      "label": "Fishing Shellfish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "jumbo shrimp": [
+    {
+      "label": "Fishing Jumbo Shrimp",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing jumbo shrimp": [
+    {
+      "label": "Fishing Jumbo Shrimp",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "caulifish": [
+    {
+      "label": "Fishing Caulifish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing caulifish": [
+    {
+      "label": "Fishing Caulifish",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "equinox fish": [
+    {
+      "label": "Fishing Equinox Fish",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing equinox fish": [
+    {
+      "label": "Fishing Equinox Fish",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ],
+  "fishing trench fish": [
+    {
+      "label": "Fishing Trench fish",
+      "world": 7,
+      "ref": "https://idleon.wiki/wiki/Fishing"
+    }
+  ]
+}

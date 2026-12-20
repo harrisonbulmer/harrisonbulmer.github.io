@@ -1,0 +1,26 @@
+{
+  "skillWorlds": {
+    "Smithing": 1,
+    "Alchemy": 2,
+    "Construction": 3,
+    "Refinery": 3,
+    "Cooking": 4,
+    "Breeding": 4,
+    "Laboratory": 4,
+    "Sailing": 5,
+    "Gaming": 5,
+    "Divinity": 5,
+    "Farming": 6,
+    "Sneaking": 6,
+    "Summoning": 6,
+    "Spelunking": 7
+  },
+  "namedSources": {
+    "Fishing Small Fish": [{"label":"Fishing Small Fish","world":2,"ref":"https://idleon.wiki/wiki/Fishing"}],
+    "Fishing Medium Fish": [{"label":"Fishing Medium Fish","world":2,"ref":"https://idleon.wiki/wiki/Fishing"}],
+    "Fishing Large Fish": [{"label":"Fishing Large Fish","world":2,"ref":"https://idleon.wiki/wiki/Fishing"}],
+    "Fishing Equinox Fish": [{"label":"Fishing Equinox Fish","world":3,"ref":"https://idleon.wiki/wiki/Fishing"}],
+    "Fishing Trench Fish": [{"label":"Fishing Trench Fish","world":7,"ref":"https://idleon.wiki/wiki/Fishing"}]
+  },
+  "miningAliases": {"Plat":"Platinum","Lustre":"Lustre","Dreadlo":"Dreadlo","Prehistrium":"Prehistrium"}
+}

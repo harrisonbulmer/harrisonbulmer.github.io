@@ -1,0 +1,29 @@
+.nextpanel,.minipanel{padding:18px 20px;margin-top:18px}
+.nextpage>.panelhead h2,.nextpanel h2,.minipanel h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.7px;font-size:26px;line-height:1.2}
+.nextpage>.panelhead{margin:4px 0 14px}.nextpage>.panelhead h2{font-size:38px}
+.tasklist{display:flex;flex-direction:column}.taskrow{display:flex;align-items:flex-start;gap:12px;border-top:1px solid #e1e7db;padding:12px 2px}
+.tasknumber{display:grid;place-items:center;flex-shrink:0;width:29px;height:29px;border-radius:9px;background:#e3ecda;color:#476347;font-weight:700;font-size:13px}
+.taskbody{flex:1;min-width:0}.taskbody b{font-size:15px}.taskbody p,.minipanel p{font-size:13px;color:#657669;margin:3px 0}.taskbody small{color:#718173;font-size:11px}
+.taskactions{display:flex;align-items:center;gap:9px}.planfield{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:650}
+.planfield select{border:1px solid #d5ded1;background:#fff;border-radius:8px;padding:7px 10px;color:#293b2e}
+.minifields{margin:13px 0}.minipanel .secondary{margin-top:7px}.upgradelist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:12px;align-items:start}
+.upgrade{border:1px solid #dbe3d5;border-radius:10px;background:#f7f9f2;padding:10px 12px;min-width:0}
+.upgrade summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:8px;list-style:none;font-size:13px}
+.upgrade summary:before{content:"›";color:#68815f;font-size:19px;line-height:1}.upgrade[open] summary:before{content:"⌄"}
+.upgrade summary span:first-of-type{flex:1}.upgrade summary b,.upgrade summary small{display:block}.upgrade summary small{font-size:11px;color:#718173}
+.upgrade[open] summary{margin-bottom:10px}.upgrade .calcfields{margin:10px 0}.upgrade code{display:block;overflow-wrap:anywhere;font-size:11px;margin-top:4px}
+.upgrade .resetnote{color:#88582e;background:#f8ecd7;border-radius:7px;padding:8px}
+.upgrade button:disabled{opacity:.5;cursor:not-allowed}
+.guidancelist{margin:8px 0;padding-left:20px;color:#526655;font-size:14px}.guidancelist li{margin:6px 0}
+.taskbody .progressbar{width:100%;margin:6px 0 0}
+.minipanel .calcfields select{border:1px solid #d5ded1;background:#fff;border-radius:8px;padding:8px;color:#293b2e;min-width:0;max-width:100%}
+.plannerfilters{padding:16px 20px;margin:16px 0}
+.plannerfilters h2,.collectionresultshead h2{font-family:Georgia,serif;font-weight:500;font-size:24px}
+.filterfields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}
+.filterfields label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:650}
+.filterfields select{border:1px solid #d5ded1;background:#fff;border-radius:8px;padding:8px 10px;color:#293b2e;min-width:0}
+.taskmeta{display:flex;gap:6px;flex-wrap:wrap;margin:5px 0}
+.taskmeta span{background:#e8efdf;color:#49654b;border-radius:12px;padding:2px 8px;font-size:11px}
+.collectionresultshead{margin:18px 0 8px}
+@media(max-width:760px){.upgradelist{grid-template-columns:1fr}.taskactions{flex-direction:column;align-items:flex-end}.nextpanel,.minipanel{padding:14px}}
+@media(max-width:600px){.filterfields{grid-template-columns:1fr}.plannerfilters{padding:14px}}

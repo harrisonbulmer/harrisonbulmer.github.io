@@ -1,0 +1,545 @@
+[
+  {
+    "id": "orion",
+    "name": "Orion",
+    "source": "https://idleon.wiki/wiki/Orion_the_Great_Horned_Owl's_Feather_Enterprise",
+    "upgrades": [
+      {
+        "id": "feather-generation",
+        "name": "Feather Generation",
+        "effect": "Generates {1 per level} feather per second",
+        "formula": "5 * L * pow(1.1, L)",
+        "group": "main",
+        "unlock": 0,
+        "max": null
+      },
+      {
+        "id": "bonuses-of-orion",
+        "name": "Bonuses of Orion",
+        "effect": "Gain a permanent bonus in the real game! This upgrade never resets.",
+        "formula": "350 * pow(25, L)",
+        "group": "main",
+        "unlock": 1000,
+        "max": null
+      },
+      {
+        "id": "feather-multiplier",
+        "name": "Feather Multiplier",
+        "effect": "Boosts feather generation by +{5 per level}%",
+        "formula": "500 * pow(1.11, L)",
+        "group": "main",
+        "unlock": 2500,
+        "max": null
+      },
+      {
+        "id": "feather-cheapener",
+        "name": "Feather Cheapener",
+        "effect": "All feather upgrades are% cheaper",
+        "formula": "1 / (1 + 10 * L / 100) * 3000 * pow(1.16, L)",
+        "group": "main",
+        "unlock": 30000,
+        "max": null
+      },
+      {
+        "id": "feather-restart",
+        "name": "Feather Restart",
+        "effect": "Reset almost all Upgrades and Feathers. Generate {3^(resets + 1)}x Feathers",
+        "formula": "1000000 * pow(14, L)",
+        "group": "main",
+        "unlock": 750000,
+        "max": null
+      },
+      {
+        "id": "super-feather-production",
+        "name": "Super Feather Production",
+        "effect": "Generates +{5 per level} more feathers per second",
+        "formula": "2000000 * pow(1.12, L)",
+        "group": "main",
+        "unlock": 10000000,
+        "max": null
+      },
+      {
+        "id": "shiny-feathers",
+        "name": "Shiny Feathers",
+        "effect": "Rare chance for a Shiny Feather, each one gives +{1 per level}% feather generation",
+        "formula": "5000000 * pow(1.4, L)",
+        "group": "main",
+        "unlock": 250000000,
+        "max": null
+      },
+      {
+        "id": "super-feather-cheapener",
+        "name": "Super Feather Cheapener",
+        "effect": "All feather upgrades are {20 per level}% cheaper",
+        "formula": "1 / (1 + 20 * L / 100) * 50000000 * pow(1.27, L)",
+        "group": "main",
+        "unlock": 5000000000,
+        "max": null
+      },
+      {
+        "id": "the-great-mega-reset",
+        "name": "The Great Mega Reset",
+        "effect": "Reset almost everything. Gain a permanent Megafeather",
+        "formula": "250000000000 * pow(20, L)",
+        "group": "main",
+        "unlock": 100000000000,
+        "max": null
+      }
+    ]
+  },
+  {
+    "id": "poppy",
+    "name": "Poppy",
+    "source": "https://idleon.wiki/wiki/Poppy_the_Kangaroo_Mouse's_Fish_Pond",
+    "unlockSource": "https://idleontoolbox.com/wiki/kangaroo/upgrades",
+    "upgrades": [
+      {
+        "id": "tasty-fishbait",
+        "name": "Tasty Fishbait",
+        "effect": "Catch {10 per level} Fish every 30 seconds",
+        "formula": "(1 + L) * 4 * pow(1.06, L)",
+        "group": "main",
+        "unlock": 0,
+        "max": null
+      },
+      {
+        "id": "quick-reeling",
+        "name": "Quick Reeling",
+        "effect": "Bluefin fishing speed is (1 + {0.05 per level})x Faster",
+        "formula": "150 * pow(1.2, L)",
+        "group": "main",
+        "unlock": 500,
+        "max": null
+      },
+      {
+        "id": "shiny-lure",
+        "name": "Shiny Lure",
+        "effect": "Catch Shiny Fish at a rate of {50 per level}%/hr",
+        "formula": "500 * pow(3.5, L)",
+        "group": "main",
+        "unlock": 2500,
+        "max": null
+      },
+      {
+        "id": "bonuses-from-poppy",
+        "name": "Bonuses from Poppy",
+        "effect": "Gain a permanent bonus in the real game!",
+        "formula": "10000 * pow(3, L)",
+        "group": "main",
+        "unlock": 30000,
+        "max": null
+      },
+      {
+        "id": "fishy-discount",
+        "name": "Fishy Discount",
+        "effect": "All fish upgrades are 100 × (1 − 1 ÷ (1 + {10 per level} ÷ 100))% cheaper",
+        "formula": "1 / (1 + 10 * L / 100) * 30000 * pow(1.13, L)",
+        "group": "main",
+        "unlock": 250000,
+        "max": null
+      },
+      {
+        "id": "juicy-worm",
+        "name": "Juicy Worm",
+        "effect": "Catch +{50 per level} more Bluefin Fish each time",
+        "formula": "150000 * pow(1.07, L)",
+        "group": "main",
+        "unlock": 3000000,
+        "max": null
+      },
+      {
+        "id": "fisheroo-reset",
+        "name": "Fisheroo Reset",
+        "effect": "Reset all upgrades and fish for bonuses!",
+        "formula": "40000000 * pow(20, L)",
+        "group": "main",
+        "unlock": 25000000,
+        "max": null
+      },
+      {
+        "id": "fishing-buddy",
+        "name": "Fishing Buddy",
+        "effect": "Recruit a new Bluefin fisherman!",
+        "formula": "1200000000 * pow(7.5, L)",
+        "group": "main",
+        "unlock": 600000000,
+        "max": null
+      },
+      {
+        "id": "lightning-quickness",
+        "name": "Lightning Quickness",
+        "effect": "Shiny fishing speed is (1 + {0.05 per level})x faster",
+        "formula": "600000000 * pow(1.12, L)",
+        "group": "main",
+        "unlock": 4000000000,
+        "max": null
+      },
+      {
+        "id": "fisheroo-investing",
+        "name": "Fisheroo Investing",
+        "effect": "Next Fisheroo Reset gives +{1 per level} more pts!",
+        "formula": "7500000000 * pow(1.7, L)",
+        "group": "main",
+        "unlock": 14000000000,
+        "max": null
+      },
+      {
+        "id": "multihook-fishing",
+        "name": "Multihook Fishing",
+        "effect": "Catch +{200 per level} more Bluefin Fish each time",
+        "formula": "20000000000 * pow(1.12, L)",
+        "group": "main",
+        "unlock": 80000000000,
+        "max": null
+      },
+      {
+        "id": "greatest-catch",
+        "name": "Greatest Catch",
+        "effect": "Reset it all. Gain a permanent Megafish",
+        "formula": "1500000000000 * pow(15, L)",
+        "group": "main",
+        "unlock": 400000000000,
+        "max": null
+      },
+      {
+        "id": "super-yummy-bait",
+        "name": "Super Yummy bait",
+        "effect": "Catch +{100 per level} more Bluefin Fish each time",
+        "formula": "L + pow(1.15, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 1,
+        "max": null
+      },
+      {
+        "id": "bonus-catching",
+        "name": "Bonus Catching",
+        "effect": "+?% chance for extra shiny catches",
+        "formula": "L + pow(1.1, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 1,
+        "max": null
+      },
+      {
+        "id": "bluefin-frenzy",
+        "name": "Bluefin Frenzy",
+        "effect": "Boosts the amount of Bluefin Fish caught by +{8 per level}%",
+        "formula": "L + pow(1.2, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 1,
+        "max": null
+      },
+      {
+        "id": "fishy-reductions",
+        "name": "Fishy Reductions",
+        "effect": "All bluefin fish upgrades are 100 × (1 − 1 ÷ (1 + {15 per level} ÷ 100))% cheaper",
+        "formula": "L + 4 * pow(1.15, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 2,
+        "max": null
+      },
+      {
+        "id": "super-tarbait",
+        "name": "Super Tarbait",
+        "effect": "Catch Tartar Fish (1 + {0.05 per level})x faster",
+        "formula": "L + 2 * pow(1.15, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 2,
+        "max": null
+      },
+      {
+        "id": "tarrific-resets",
+        "name": "Tarrific Resets",
+        "effect": "Next Fisheroo Reset gives +{1 per level} more pts to spend!",
+        "formula": "L + 3 * pow(2, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 2,
+        "max": null
+      },
+      {
+        "id": "mongo-multipliers",
+        "name": "Mongo Multipliers",
+        "effect": "Multipliers in Shiny Fishing show up ?% more often!",
+        "formula": "L + 2 * pow(1.1, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 3,
+        "max": null
+      },
+      {
+        "id": "king-worm",
+        "name": "King Worm",
+        "effect": "Catch +{1000 per level} more Bluefin Fish every 100 seconds",
+        "formula": "L + 5 * pow(1.2, L)",
+        "group": "secondary",
+        "unlock": null,
+        "unlockMega": 3,
+        "max": null
+      }
+    ]
+  },
+  {
+    "id": "bubba",
+    "name": "Bubba",
+    "source": "https://idleon.wiki/wiki/Bubba_the_Chonky_Seal's_Arctic_Market_of_Meats",
+    "upgrades": [
+      {
+        "id": "1st-slice",
+        "name": "1st Slice",
+        "effect": "Produce +{1 per level} Meat Slices per second.",
+        "formula": "L + pow(1.07, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "happi-boi",
+        "name": "Happi Boi",
+        "effect": "Unlocks the Happiness Meter, multiplying Meat Slice production!You can pat Bubba {log₂(level) + min(level, 3), rounded up} times per hour, giving +{1 per level} Happiness each time.",
+        "formula": "4 * L + 2.6739726027397257 * pow(1.3, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "good-meat",
+        "name": "Good Meat",
+        "effect": "Boosts Meat Slice production by +{2 per level}%",
+        "formula": "(9 * L + 8.690380934509289 * pow(1.07, L)) * 0.6",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "bubba-boon",
+        "name": "Bubba Boon",
+        "effect": "Gain a permanent bonus for the rest of IdleOn!This upgrade never resets, so those bonuses at the bottom are permanent!",
+        "formula": "16 * L + 33.44593734464047 * pow(10, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "bargain",
+        "name": "Bargain",
+        "effect": "All upgrades are 100 × (1 − 1 ÷ (1 + {1 per level} ÷ 100))% cheaper",
+        "formula": "25 * L + 149.35894582913073 * pow(1.12, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "buyer-grin",
+        "name": "Buyer Grin",
+        "effect": "Bubba gains +{min(1, {1 per level}) + 2 × {1 per level} ÷ (200 + {1 per level})} Happiness for every upgrade you purchase!",
+        "formula": "(36 * L + 761.4262539857202 * pow(1.5, L)) * 1.3",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "charisma",
+        "name": "Charisma",
+        "effect": "Unlocks the Charisma Chart, boosting stats as you level up attributes!Click the (?) Icon to get started!This upgrade boosts attribute Lv Up speed by +{5 per level}%",
+        "formula": "49 * L + 4372.813530748662 * pow(1.1, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "2nd-slice",
+        "name": "2nd Slice",
+        "effect": "Produce an extra +{6 per level} Meat Slices per second",
+        "formula": "64 * L + 27979.724947539413 * pow(1.1, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "megaflesh",
+        "name": "Megaflesh",
+        "effect": "Reset it all. Get a permanent Megaflesh.",
+        "formula": "(81 * L + 197628.32905367782 * pow(125, L)) * 1.6",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "fun-gifts",
+        "name": "Fun Gifts",
+        "effect": "Start each run with a new gift. You can choose from {1 per level} different options!",
+        "formula": "(100 * L + 1528800.699912951 * pow(3000, L)) * 0.4",
+        "group": "main",
+        "unlock": null,
+        "max": 6
+      },
+      {
+        "id": "open-gift",
+        "name": "Open Gift",
+        "effect": "Trigger the effect of your gifts! Remember, each one has a unique effect!",
+        "formula": "121 * L + 12864700.971201003 * pow(3, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "great-meat",
+        "name": "Great Meat",
+        "effect": "Boosts Meat Slice production by +{8 per level}%",
+        "formula": "144 * L + 117067092.89797588 * pow(1.1, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "dice-roll",
+        "name": "Dice Roll",
+        "effect": "Unlocks the Frozen Dice, which boost Meat Slice production by the sum of their rolls. Each upgrade here rerolls dice.",
+        "formula": "169 * L + 1146077051.8379583 * pow(25, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "super-chart",
+        "name": "Super Chart",
+        "effect": "All Attributes from Bubba's Charisma Chart give a (1 + {0.01 per level})x higher bonus!",
+        "formula": "196 * L + 12015956443.824306 * pow(1.8, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "more-dice",
+        "name": "More Dice",
+        "effect": "Increase the number of Dice you roll by +{1 per level}",
+        "formula": "225 * L + 134372842957.77211 * pow(75000, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 6
+      },
+      {
+        "id": "smoker",
+        "name": "Smoker",
+        "effect": "Unlock the Smoker, making Smoked Meats that multiply Meat Slice production!Each upgrade makes a Smoked Meat based on how long you wait!",
+        "formula": "256 * L + 1596995078595.3477 * pow(1.2, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "more-sides",
+        "name": "More Sides",
+        "effect": "Increase the number of sides of each Dice by +{1 per level}, so your highest possible dice roll is now higher!",
+        "formula": "",
+        "group": "main",
+        "unlock": null,
+        "max": null
+      },
+      {
+        "id": "uber-gifts",
+        "name": "Uber Gifts",
+        "effect": "The passive bonus of your gifts is (1 + {0.01 per level})x higher!",
+        "formula": "324 * L + 267362751451787.66 * pow(1.6, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "cost-saver",
+        "name": "Cost Saver",
+        "effect": "All upgrades are 100 × (1 − 1 ÷ (1 + {2 per level} ÷ 100))% cheaper",
+        "formula": "361 * L + 3745229223864731 * pow(1.23, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "best-meat",
+        "name": "Best Meat",
+        "effect": "Boosts Meat Slice production by +{25 per level}%",
+        "formula": "400 * L + 55132203332538240 * pow(1.12, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "real-love",
+        "name": "Real Love",
+        "effect": "All happiness gained for Bubba from all sources is now (1 + {0.01 per level})x higher!",
+        "formula": "441 * L + 850981943405377152 * pow(1.5, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "spare-coins",
+        "name": "Spare Coins",
+        "effect": "{1 per level}% chance to find a random coin when upgrading, each one multiplying Meat Slice production. Better coins are rarer...",
+        "formula": "484 * L + 13744891336174530560 * pow(1.8, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "loaded-dice",
+        "name": "Loaded Dice",
+        "effect": "Your dice are all {1 per level}% luckier. This will make low rolls rarer, and big rolls more common!",
+        "formula": "529 * L + 231876249274546388992 * pow(1.3, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "3rd-slice",
+        "name": "3rd Slice",
+        "effect": "Produce and extra +{50 per level} Meat Slices per second",
+        "formula": "576 * L + 4078640936678182092800 * pow(1.22, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "crossover",
+        "name": "Crossover",
+        "effect": "+{5 per level}% Meat Slice production per POW 10 fish you own over at Poppy's Fish Pond!",
+        "formula": "625 * L + 74683504203935166496768 * pow(1.75, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "2x-smoke",
+        "name": "2X Smoke",
+        "effect": "You now get double Smoked Meat when curing! Not every time, but {2 per level}% of the time!",
+        "formula": "676 * L + 1421475364719928878825472 * pow(1.12, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "perma-sale",
+        "name": "Perma Sale",
+        "effect": "All upgrades are 100 × (1 − 1 ÷ (1 + {4 per level} ÷ 100))% cheaper",
+        "formula": "729 * L + 28084033753069785026920448 * pow(1.3, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      },
+      {
+        "id": "big-ol-coin",
+        "name": "Big Ol Coin",
+        "effect": "{2 per level}% chance to find two coins instead of one when finding Spare Coins!",
+        "formula": "784 * L + 575208682669684299755683840 * pow(1.5, L)",
+        "group": "main",
+        "unlock": null,
+        "max": 999
+      }
+    ]
+  }
+]

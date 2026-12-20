@@ -1,0 +1,258 @@
+{
+    "fetchedAt":  null,
+    "sourceUrl":  "https://idleon.wiki/",
+    "entries":  [
+                    {
+                        "id":  "copper-ore",
+                        "name":  "Copper Ore",
+                        "kind":  "item",
+                        "world":  1,
+                        "category":  "Materials",
+                        "description":  "Mined from Copper Ore veins.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Copper_Ore",
+                        "sources":  [
+                                        {
+                                            "label":  "Copper Ore veins",
+                                            "note":  "Mining in the early worlds."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Copper Bar"
+                                 ]
+                    },
+                    {
+                        "id":  "green-mushroom",
+                        "name":  "Green Mushroom",
+                        "kind":  "monster",
+                        "world":  1,
+                        "category":  "Monsters",
+                        "description":  "A common World 1 monster.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Green_Mushroom",
+                        "sources":  [
+                                        {
+                                            "label":  "World 1, Blunder Hills",
+                                            "note":  "Check the monster page for its drop table."
+                                        }
+                                    ],
+                        "uses":  [
+
+                                 ]
+                    },
+                    {
+                        "id":  "spore-cap",
+                        "name":  "Spore Cap",
+                        "kind":  "item",
+                        "world":  1,
+                        "category":  "Materials",
+                        "description":  "A monster drop from Green Mushrooms.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Spore_Cap",
+                        "sources":  [
+                                        {
+                                            "label":  "Green Mushroom",
+                                            "note":  "Defeat Green Mushrooms."
+                                        }
+                                    ],
+                        "uses":  [
+
+                                 ]
+                    },
+                    {
+                        "id":  "copper-bar",
+                        "name":  "Copper Bar",
+                        "kind":  "item",
+                        "world":  1,
+                        "category":  "Bars",
+                        "description":  "A material made at the Forge.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Copper_Bar",
+                        "sources":  [
+                                        {
+                                            "label":  "Forge",
+                                            "note":  "Smelt Copper Ore at the Forge."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Crafting"
+                                 ]
+                    },
+                    {
+                        "id":  "pickaxe-stamp",
+                        "name":  "Pickaxe Stamp",
+                        "kind":  "stamp",
+                        "world":  1,
+                        "category":  "Skills",
+                        "description":  "Increases base mining efficiency.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Pickaxe_Stamp",
+                        "sources":  [
+                                        {
+                                            "label":  "Mr Pigibank",
+                                            "note":  "A starting stamp from Mr Pigibank."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Mining"
+                                 ]
+                    },
+                    {
+                        "id":  "heart-stamp",
+                        "name":  "Heart Stamp",
+                        "kind":  "stamp",
+                        "world":  1,
+                        "category":  "Combat",
+                        "description":  "Increases base maximum health.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Heart_Stamp",
+                        "sources":  [
+                                        {
+                                            "label":  "World 1",
+                                            "note":  "See the wiki for the unlock source."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Health"
+                                 ]
+                    },
+                    {
+                        "id":  "power-statue",
+                        "name":  "Power Statue",
+                        "kind":  "statue",
+                        "world":  1,
+                        "category":  "Combat",
+                        "description":  "A statue associated with weapon power.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Power_Statue",
+                        "sources":  [
+                                        {
+                                            "label":  "Statue drops",
+                                            "note":  "Collect statues and turn them in at the World 1 statue NPC."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Weapon power"
+                                 ]
+                    },
+                    {
+                        "id":  "speed-statue",
+                        "name":  "Speed Statue",
+                        "kind":  "statue",
+                        "world":  1,
+                        "category":  "Combat",
+                        "description":  "A statue associated with movement speed.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Speed_Statue",
+                        "sources":  [
+                                        {
+                                            "label":  "Statue drops",
+                                            "note":  "Check monster drop tables for farming options."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Movement speed"
+                                 ]
+                    },
+                    {
+                        "id":  "mining-statue",
+                        "name":  "Mining Statue",
+                        "kind":  "statue",
+                        "world":  1,
+                        "category":  "Skills",
+                        "description":  "A statue associated with mining.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Mining_Statue",
+                        "sources":  [
+                                        {
+                                            "label":  "Mining sources",
+                                            "note":  "Check the wiki for current drop locations."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Mining"
+                                 ]
+                    },
+                    {
+                        "id":  "scripticus",
+                        "name":  "Scripticus",
+                        "kind":  "npc",
+                        "world":  1,
+                        "category":  "NPCs",
+                        "description":  "A World 1 quest NPC.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Scripticus",
+                        "sources":  [
+                                        {
+                                            "label":  "Town",
+                                            "note":  "Find Scripticus in World 1 town."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Quests"
+                                 ]
+                    },
+                    {
+                        "id":  "shop",
+                        "name":  "Shop",
+                        "kind":  "vendor",
+                        "world":  1,
+                        "category":  "Shops",
+                        "description":  "Town shops sell supplies and materials.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Shop",
+                        "sources":  [
+                                        {
+                                            "note":  "Visit the shop in town to view its stock.",
+                                            "label":  "Town shops"
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Shopping"
+                                 ]
+                    },
+                    {
+                        "id":  "copper-pickaxe",
+                        "name":  "Copper Pickaxe",
+                        "kind":  "recipe",
+                        "world":  1,
+                        "category":  "Crafting",
+                        "description":  "A basic mining tool recipe.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Copper_Pickaxe",
+                        "sources":  [
+                                        {
+                                            "label":  "Anvil",
+                                            "note":  "Craft using the anvil. Check the wiki for ingredients."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Mining"
+                                 ]
+                    },
+                    {
+                        "id":  "slime",
+                        "name":  "Slime",
+                        "kind":  "monster",
+                        "world":  1,
+                        "category":  "Monsters",
+                        "description":  "A World 1 monster.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Slime",
+                        "sources":  [
+                                        {
+                                            "label":  "World 1",
+                                            "note":  "Check the wiki for its drop table."
+                                        }
+                                    ],
+                        "uses":  [
+
+                                 ]
+                    },
+                    {
+                        "id":  "mana-stamp",
+                        "name":  "Mana Stamp",
+                        "kind":  "stamp",
+                        "world":  1,
+                        "category":  "Combat",
+                        "description":  "Increases base maximum mana.",
+                        "sourceUrl":  "https://idleon.wiki/wiki/Mana_Stamp",
+                        "sources":  [
+                                        {
+                                            "label":  "Blunder Hills Vendor",
+                                            "note":  "Check the vendor and wiki for purchase details."
+                                        }
+                                    ],
+                        "uses":  [
+                                     "Mana"
+                                 ]
+                    }
+                ]
+}

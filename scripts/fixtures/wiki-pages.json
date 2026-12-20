@@ -1,0 +1,14 @@
+{
+  "Copper Ore": {
+    "parse": {
+      "title": "Copper Ore",
+      "text": "<table class=\"wikitable\"><tr><th>Source</th><th>Type</th><th>Chance</th><th>Quantity</th></tr><tr><td><a href=\"/wiki/Copper\">Copper</a></td><td>Mining</td><td>—</td><td>—</td></tr></table><table class=\"wikitable\"><tr><th>Name</th><th>Quantity</th><th>Type</th></tr><tr><td>Copper Pickaxe</td><td>8</td><td>Smithing</td></tr></table>"
+    }
+  },
+  "Pickaxe Stamp": {
+    "parse": {
+      "title": "Pickaxe Stamp",
+      "text": "<div class=\"pi-data\"><h3 class=\"pi-data-label\">Bonus</h3><div class=\"pi-data-value\">+ Base Mining Efficiency</div></div><table class=\"wikitable\"><tr><th>Source</th><th>Type</th><th>Chance</th><th>Quantity</th></tr><tr><td>Mr Pigibank</td><td>NPC</td><td>—</td><td>—</td></tr></table>"
+    }
+  }
+}

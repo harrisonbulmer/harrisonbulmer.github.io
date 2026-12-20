@@ -1,0 +1,19 @@
+.printerpanel{padding:18px;margin-top:16px}
+.printergridscroll{overflow-x:auto;padding:4px 0 10px}
+.printerboard{min-width:850px;display:flex;flex-direction:column;gap:4px}
+.printrow{display:grid;grid-template-columns:120px repeat(5,minmax(40px,1fr)) repeat(2,minmax(66px,1.35fr)) repeat(5,minmax(40px,1fr));gap:4px;align-items:stretch}
+.printlabels{font-size:11px;color:#60705b;text-align:center;align-items:center;padding:3px 0}
+.printchar{display:flex;flex-direction:column;justify-content:center;padding:8px;background:#e5ebd9;border:1px solid #cbd5bf;border-radius:6px;overflow:hidden}
+.printchar b,.printchar small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.printchar small{font-size:11px;color:#62735b}
+.printcell{min-width:0;min-height:65px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;border:1px solid #7294aa;border-radius:5px;background:linear-gradient(135deg,#c5dbea,#a8c7db);color:#29495b;padding:3px;overflow:hidden}
+.printcell:hover{border-color:#426d88;filter:brightness(1.04)}
+.printcell.liveprint{background:linear-gradient(135deg,#b9d6e9,#82b0cc);border:2px solid #628ca5;min-height:76px}
+.printcell small{font-size:10px;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.printcellname{font-size:9px;line-height:1.1;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.printeritemart{width:32px;height:32px;object-fit:contain;image-rendering:pixelated}
+.liveprint .printeritemart{width:40px;height:40px}
+.printeritemfallback,.printempty{display:grid;place-items:center;height:30px;color:#54758a}
+.lockedprint{background:#233c58;color:#9db4ca;border-color:#354f6b;font-size:18px}
+.columnchoices{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.columnchoices .chosen{background:#345740;color:white}

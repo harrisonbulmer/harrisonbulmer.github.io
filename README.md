@@ -1,0 +1,140 @@
+# Idleon Compass
+
+A local-first field guide and progress tracker for Legends of Idleon. The app runs entirely in the browser. No account or server is required.
+
+## Share on GitHub Pages
+
+The included GitHub Actions workflow builds and publishes the site whenever you push to `main`. Create a GitHub repository and push this project’s source files, including `.github/workflows/pages.yml` and `package-lock.json`. In the repository’s **Settings → Pages**, select **GitHub Actions** as the source. Run the workflow from **Actions** if it has not started already. GitHub displays the shareable URL in the deployment and Pages settings, usually `https://YOUR-NAME.github.io/REPOSITORY/`.
+
+The site is static. Each visitor has their own progress in their browser. Toolbox public-profile loading requires the local server, so the shared site offers JSON import instead. Export a backup before switching browsers or devices.
+
+Cookie preferences are available in the sidebar. If enabled, a first-party cookie remembers the last page for up to one year. Declining removes that cookie. Progress stays in IndexedDB or its localStorage fallback. The app does not use analytics cookies. The cookie choice is saved in local browser storage.
+
+## Run locally
+
+### Transfer between Windows computers
+
+Run `npm run package:portable` to create `release/Idleon-Compass-Windows.zip`. Extract the entire ZIP on either computer and double-click **Start Idleon Compass.cmd**. The portable copy uses Windows PowerShell and opens the app in your browser without requiring Node.js.
+
+Use **Export backup** in the app on the computer with your latest progress. Transfer the resulting JSON file alongside the ZIP and use **Import backup** on the other computer. Repeat the export and import when switching devices. The ZIP contains the app only, and browser progress does not sync automatically. Imports replace the receiving browser's progress after confirmation.
+
+Install Node.js 22 or newer, then run
+
+```sh
+npm install
+npm run dev
+```
+
+Open the URL printed by Vite. The overview includes three editable sample characters. Remove or rename them in Characters to start your own roster.
+
+## Build and host
+
+```sh
+npm run build
+npm run preview
+```
+
+The static output is in `dist/`. Serve that directory with any static web server. Use localhost or HTTPS to enable the service worker and installation features. Open the production app once while connected to cache its assets for offline use. The development server does not register the service worker.
+
+Progress is stored in IndexedDB with localStorage as a fallback. Use Export backup and Import backup in the sidebar to move or restore your data. Characters also offers CSV export. Imports replace the current local state after confirmation. Browser data can be cleared by the browser or operating system, so keep a JSON backup.
+
+## Using the guide
+
+Search from anywhere with `/`, Ctrl+K or Cmd+K. Select a result to see source hints, usage notes and its wiki page. The item index filters by type and world. Stamps and Statues track levels and support missing and collected filters. Cards shows effects, tier requirements and drop chances, with a local tier tracker.
+
+Character cards support inline level editing and a detail drawer for class, map, skills, preset, notes, recorded stats and card loadouts. The class field offers the known classes and accepts custom names. Account milestones and notes are on the Characters page. JSON and CSV exports include the additional character data.
+
+Select **View profile** on a character to open Overview, Skills, Stats, Equipment, Talents and Cards tabs. Switch between characters from the profile header. Values and presets save locally as you edit. Toolbox imports populate available equipment, primary stats, talent levels and card loadouts. Other stats can be recorded manually.
+
+Equipment sprites and talent names are bundled for offline use. Refresh them with `npm run ingest:profile-art` and `npm run ingest:talents` after updating the Toolbox catalog. Imported stat values cover the available primary stats; other displayed game totals can be entered manually.
+
+Number fields support typing and the browser’s increment arrows. Collection cards show a source and its world when a location is known. Open an entry to see the other known sources. World filters include entries obtainable in the selected world, even when an earlier source exists elsewhere. Unverified locations remain marked as such.
+
+The **Cards** page uses locally bundled Idleon Wiki sprites, grouped by card set. Select a card to mark it missing, base rank, or a star rank. Missing cards are greyed out. The picker supports up to six stars. Rank 0 in the picker means the owned base card. Backups retain the existing internal rank values.
+
+The wiki does not provide a Burned Tunnel card image. Its tile uses the wiki’s tunnel artwork as a substitute.
+
+### Alchemy, Construction and the 3D Printer
+
+The printer board shows five standard held samples, two active prints and up to five extra held-sample columns per character. Use **Unlock columns** or select a dark column to match the game's unlocked columns. Select a sample to edit its rate or assign it to either active print. Older printer entries migrate when the board is edited.
+
+### Toolbox account import
+
+Open **Toolbox import** to load a publicly shared profile by its first character name, or paste/select the Raw Game JSON or Copy for Support export from [Idleon Toolbox](https://idleontoolbox.com/). Review the preview before applying. Matching character levels, stamps, statues, cards, bubbles, vials, buildings and printer samples are imported where their fields are recognized. Existing unrelated characters and notes remain.
+
+Public profile loading uses Toolbox's public profile service through the included local launcher or Vite server. It needs internet access and a public profile. If the service is unavailable, use the local JSON import. The app does not sign in to Toolbox or continuously sync. Printer rates imported from the save are base sample rates and can differ from boosted in-game output. Some special card bonuses and Zenith statue grades require manual review.
+
+The catalog mappings and printer sprites are derived from the published [Idleon Toolbox source](https://github.com/Morta1/IdleonToolbox). Refresh them with `npm run ingest:toolbox-index`. Profile data is processed locally and is excluded from the offline cache.
+
+Alchemy includes separate bubble and vial collections with level editing, material requirements and local artwork. Vial tiles use the associated material sprite. Open a vial to see its unlock material, liquid and the next level's cost from the wiki table. Bubble materials are upgrade materials, and bubbles unlock in cauldron order.
+
+Construction tracks buildings, towers and shrines, with a current project and notes. The 3D Printer page records each character's sample, hourly rate and active status. Enter the rates shown in the game. Suggested samples use your recorded world, skills, alchemy materials and selected construction project where a known gathering source exists. Some construction materials come from the refinery and cannot be suggested as direct prints.
+
+All new progress is included in JSON backups. Refresh the bundled catalog and artwork with `npm run ingest:alchemy-construction`, or use `-- --refresh` to fetch fresh wiki data. Vial quantities are displayed as rounded in the wiki table.
+
+Stats provides searchable primary, combat and skilling references. Calculators are included where a usable formula is available. The wiki’s combat formulas can describe older game versions and omit some modifiers. A few primary-stat scaling estimates use the linked community formula reference. The reference labels these estimates and shows when no exact formula is available.
+
+### Next steps and mini-games
+
+Open **Next steps** for missing stamps and cards with known sources in your highest recorded world and earlier. The planner uses character worlds and checked account unlock milestones. It skips difficult bosses and special activities in automatic collection suggestions. Some quests and skills still have prerequisites within a world. Suggestions update as you mark entries collected or hide them. Edit the sample characters or add your own to personalize the world range.
+
+The collection filters on **Next steps** show all matching missing stamps, cards and basic statues. Choose a world and an activity such as Combat, Woodcutting or Catching. Results use the world of each source, so an entry can appear under multiple worlds or activities. Bosses and special activities can be included or excluded. Open a result to review its sources and record progress.
+
+Personal goals remain available in the planner. Goals for collections outside the recorded world range and future world unlocks stay in the goals list until relevant. Automatic suggestions do not include world pushes or statue Onyx upgrades.
+
+Open **Mini-games** to track Orion, Poppy and Bubba. Enter your current balances, production rates per second, discounts, reset counts and upgrade levels. Adjust unlocks or override a next-upgrade price when the game differs from the estimate. Recommendations use the recorded values and available wiki cost formulas. Production gains and waiting times are estimates, and the ranking is a heuristic. Reset suggestions are off by default. Review reset consequences in the game before resetting the tracker. Progress is entered manually and saved with your local JSON backup.
+
+The upgrade data links to the [Idleon Wiki](https://idleon.wiki/wiki/Minigames). Poppy unlock thresholds also use the [Idleon Toolbox upgrade reference](https://idleontoolbox.com/wiki/kangaroo/upgrades). Bubba’s visible upgrades can be selected manually as they appear.
+
+The Systems directory is defined in `src/data/systems.ts`. Add entries there to extend the directory. Daily and weekly checklists can be reset manually.
+
+## Wiki snapshots
+
+The bundled snapshot contains 1,552 entries, including 1,104 items, 122 stamps, 32 statues and 289 cards. Counts can change as the wiki changes. The snapshot badge shows the oldest fetch time used in the snapshot. The seed is the fallback if the snapshot fails schema validation.
+
+The importer uses the MediaWiki parse API at `https://idleon.wiki/api.php`. It reads the Stamps, Statues and Cards tables plus resource, equipment, food and quest-item tables. It also enriches the curated entries in `src/data/seed.json` with individual source, recipe and usage tables. Wiki markup changes can affect coverage. Entries whose world is not known are marked as unspecified. Stamp worlds refer to the first recognized source.
+
+The stat reference and class suggestions live in `src/data/stats.ts` and `src/data/classes.ts`. Update these files as mechanics and class names change. The importer validates the result using `src/schema.ts`.
+
+```sh
+npm run ingest:fixture
+npm run ingest -- --fixture --dry-run
+npm run ingest -- --dry-run
+npm run ingest
+npm run ingest -- --refresh
+npm run ingest:locations
+npm run ingest:collection-sources
+npm run ingest:special-locations
+npm run ingest:minigames
+npm run ingest:card-art
+npm run ingest:collection-art
+npm run ingest:alchemy-construction
+npm run ingest:card-art -- --refresh
+npm run ingest:minigames -- --refresh
+npm test
+```
+
+Fixture mode reads a small local API-shaped example and makes no network requests. Use it with `--dry-run` to preserve the full snapshot. Dry-run prints the validated snapshot without replacing the app snapshot. Live requests are spaced at least 1.5 seconds apart and successful API responses are cached in `.wiki-cache/`. Use `--refresh` to bypass cached responses. Live ingestion needs network access and a reachable wiki API. If the wiki blocks access or changes its API, the existing snapshot is retained. Review changes to source hints manually when expanding the seed.
+
+Location ingestion builds an index from world maps, the bestiary, quests and gathering tables. Collection source ingestion reads individual pages for unresolved entries. Special location ingestion checks remaining card pages for world information. Run these commands when updating the location data. The curated activity mappings live in `src/data/activity-locations.json`. The normal wiki importer reuses the saved indexes. Some event and pack sources have no single world, and some wiki entries lack a recorded source.
+
+## Project layout
+
+### Stamp and statue collections
+
+Stamps and Statues use locally bundled wiki sprites. Missing entries appear grey, and collected entries appear in colour. Select any entry to view its acquisition sources and edit its level. Statues also retain the Normal, Gold and Onyx tier selector. Changes save locally as you edit.
+
+Use `npm run ingest:collection-art` to reuse cached wiki artwork or `npm run ingest:collection-art -- --refresh` to fetch fresh artwork. Sprite source URLs are recorded in `src/data/collection-art.json`.
+
+- `src/main.tsx` contains the navigation, dashboard, trackers and detail drawers.
+- `src/storage.ts` handles local persistence and backups.
+- `src/schema.ts` validates snapshots and progress imports.
+- `src/data/` contains the seed, active snapshot and systems directory.
+- `scripts/ingest-wiki.ts` updates the snapshot. Fixtures live in `scripts/fixtures/`.
+- `scripts/wiki-catalog.ts` extracts the collection and item catalogs.
+- `src/StatsReference.tsx` and `src/data/stats.ts` provide the stat reference and calculators.
+- `src/NextSteps.tsx`, `src/MiniGames.tsx` and `src/planner-engine.ts` provide recommendations and mini-game tracking.
+- `scripts/ingest-minigames.ts` refreshes `src/data/minigames.json` from cached wiki pages. Use `--refresh` to fetch fresh pages.
+- `public/` contains the manifest, icon and offline worker.
+
+Legends of Idleon and its game content belong to their respective owners. Wiki material is linked to its source for attribution and further reading.

@@ -1,0 +1,72 @@
+{
+  "glunko the massive": [
+    {
+      "label": "Defeating Glunko The Massive",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Glunko_The_Massive"
+    }
+  ],
+  "baba yaga": [
+    {
+      "label": "Defeating Baba Yaga",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Baba_Yaga"
+    }
+  ],
+  "dr defecaus": [
+    {
+      "label": "Defeating Dr Defecaus",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Dr_Defecaus"
+    }
+  ],
+  "biggie hours": [
+    {
+      "label": "Defeating Biggie Hours",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/Biggie_Hours"
+    }
+  ],
+  "king doot": [
+    {
+      "label": "Defeating King Doot",
+      "world": 2,
+      "ref": "https://idleon.wiki/wiki/King_Doot"
+    }
+  ],
+  "dilapidated slush": [
+    {
+      "label": "Defeating Dilapidated Slush",
+      "world": 3,
+      "ref": "https://idleon.wiki/wiki/Dilapidated_Slush"
+    }
+  ],
+  "mutated mush": [
+    {
+      "label": "Defeating Mutated Mush",
+      "world": 4,
+      "ref": "https://idleon.wiki/wiki/Mutated_Mush"
+    }
+  ],
+  "domeo magmus": [
+    {
+      "label": "Defeating Domeo Magmus",
+      "world": 5,
+      "ref": "https://idleon.wiki/wiki/Domeo_Magmus"
+    }
+  ],
+  "demented spiritlord": [
+    {
+      "label": "Defeating Demented Spiritlord",
+      "world": 6,
+      "ref": "https://idleon.wiki/wiki/Demented_Spiritlord"
+    }
+  ],
+  "verminous": [
+    {
+      "label": "Defeating Verminous",
+      "world": 1,
+      "ref": "https://idleon.wiki/wiki/Verminous"
+    }
+  ]
+}

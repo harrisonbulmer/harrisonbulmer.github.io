@@ -1,0 +1,34 @@
+.cardbook{padding:20px;margin-top:16px}
+.cardbookhead,.cardsettitle,.cardtools,.pickerhead{display:flex;align-items:center;gap:12px}
+.cardbookhead,.cardsettitle{justify-content:space-between}
+.cardbookhead h2,.pickerhead h2{font-family:Georgia,serif;font-weight:500;font-size:25px}
+.cardbookhead .progressbar{width:140px}
+.cardgroupnav{display:flex;gap:6px;overflow-x:auto;padding:12px 0 9px}
+.cardgroupnav button,.rankbutton{border:1px solid #d5ded1;background:#f6f8ef;border-radius:8px;padding:7px 11px;white-space:nowrap;font-size:13px}
+.cardgroupnav button.chosen{background:#345740;border-color:#345740;color:#fff}
+.cardtools{justify-content:space-between;flex-wrap:wrap;margin:9px 0 14px}
+.cardset{border:1px solid #c8d4bd;border-radius:12px;background:#e4e9d6;padding:14px;margin-top:12px}
+.cardsettitle{margin-bottom:10px;color:#41553e}
+.cardsettitle h3{font-family:Georgia,serif;font-size:21px;font-weight:600}
+.cardsettitle small{font-size:12px}
+.cardtiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.cardtile{display:flex;align-items:center;flex-direction:column;justify-content:flex-start;gap:6px;min-width:0;padding:9px 4px 7px;border:1px solid #cbd5bf;border-radius:9px;background:#f2f4e7}
+.cardtile:hover,.rankoption:hover{background:#fffdf0;border-color:#879f78}
+.cardtile>span:last-child{font-size:11px;line-height:1.25;color:#405440;overflow-wrap:anywhere;text-align:center}
+.cardsprite{position:relative;display:inline-flex;align-items:center;justify-content:center;width:70px;height:90px;flex-shrink:0}
+.cardface{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.cardface.cardfallback{object-fit:contain;padding:8px;border:3px solid #334a2c;background:#83bc65;border-radius:3px;box-shadow:inset 0 0 0 2px #b5d992}
+.cardsprite.unowned .cardface,.cardsprite.unowned .cardplaceholder{filter:grayscale(1) brightness(.65);opacity:.75}
+.cardstars{position:absolute;bottom:-3px;left:50%;transform:translateX(-50%);max-width:95%;height:20px;object-fit:contain;image-rendering:pixelated;pointer-events:none}
+.smallsprite{width:42px;height:54px}.smallsprite .cardstars{height:13px;bottom:-2px}
+.cardplaceholder{display:grid;place-items:center;width:100%;height:100%;border:2px solid #a6b695;border-radius:4px;background:#dbe5cd;font-weight:bold;color:#627452}
+.cardpicker{position:fixed;inset:0;margin:auto;max-width:min(510px,calc(100% - 24px));width:510px;max-height:calc(100% - 24px);overflow:auto;border:1px solid #aab99e;border-radius:16px;background:#fcfdf6;color:#293b2e;padding:0;box-shadow:0 18px 55px #17271f44;z-index:20}
+.cardpicker::backdrop{background:#17271f88}
+.pickercontent{padding:20px}.pickerhead{align-items:center}.pickerhead>div:nth-child(2){flex:1;min-width:0}
+.pickerhead p{font-size:13px;color:#617462;margin:3px 0}
+.pickerart{background:#e4e9d6;padding:8px;border-radius:10px;display:flex}
+.rankoptions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}
+.rankoption{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 3px;border:1px solid #d6dfcd;border-radius:8px;background:#f0f3e6;font-size:12px}
+.rankoption.selectedrank{border-color:#547a50;box-shadow:inset 0 0 0 2px #547a50;background:#e0ebd6}
+.pickerbonus{font-weight:650;color:#456744}
+@media(max-width:600px){.cardbook{padding:12px}.cardset{padding:8px}.cardtiles{grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:5px}.cardtile .cardsprite{width:56px;height:72px}.rankoptions{grid-template-columns:repeat(4,minmax(0,1fr))}}

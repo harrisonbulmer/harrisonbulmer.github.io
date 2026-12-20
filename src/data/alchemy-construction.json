@@ -1,0 +1,3118 @@
+{
+  "bubbles": [
+    {
+      "id": "bubble-orange-roid-ragin",
+      "name": "Roid Ragin",
+      "category": "Orange",
+      "description": "+{min(level, 50000) + 50000 × max(level − 50000, 0) ÷ (level + 100000)} Total STR for all players, always.",
+      "materials": [
+        "Copper Ore"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-roid-ragin.png"
+    },
+    {
+      "id": "bubble-orange-warriors-rule",
+      "name": "Warriors Rule",
+      "category": "Orange",
+      "description": "All Orange Passive Bubbles, which are the smaller sized ones, give a {1 + 2 × level ÷ (50 + level)}x higher bonus to your warrior-based classes.",
+      "materials": [
+        "Spore Cap"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-warriors-rule.png"
+    },
+    {
+      "id": "bubble-orange-hearty-diggy",
+      "name": "Hearty Diggy",
+      "category": "Orange",
+      "description": "+{50 × level ÷ (100 + level)}% mining efficiency per power of 10 max HP that your character has. The perfect bonus for miners with infinite HP!",
+      "materials": [
+        "Jungle Logs"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-hearty-diggy.png"
+    },
+    {
+      "id": "bubble-orange-wyoming-blood",
+      "name": "Wyoming Blood",
+      "category": "Orange",
+      "description": "+{23.5 + 1.5 per level}% chance for Multiple Ores while Mining, and the max is now 300%, not 100%. Big bubbles like this must be equipped to give bonus.",
+      "materials": [
+        "Fly"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-wyoming-blood.png"
+    },
+    {
+      "id": "bubble-orange-reely-smart",
+      "name": "Reely Smart",
+      "category": "Orange",
+      "description": "+{100 × level ÷ (80 + level)}% Mining and Fishing EXP gain. Y'know what, I'll even DOUBLE that bonus for whichever skill has the lower level!",
+      "materials": [
+        "Boring Brick"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-reely-smart.png"
+    },
+    {
+      "id": "bubble-orange-big-meaty-claws",
+      "name": "Big Meaty Claws",
+      "category": "Orange",
+      "description": "Increases base damage by +X. This bonus increases based on how much Max HP you have above 250.",
+      "materials": [
+        "Furled Flag"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-big-meaty-claws.png"
+    },
+    {
+      "id": "bubble-orange-sploosh-sploosh",
+      "name": "Sploosh Sploosh",
+      "category": "Orange",
+      "description": "Multi-Fish fishing chance is increased by +{23.5 + 1.5 per level}%, and your max Multi-Fish chance is 300% instead of 100%.",
+      "materials": [
+        "Hermit Can"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-sploosh-sploosh.png"
+    },
+    {
+      "id": "bubble-orange-stronk-tools",
+      "name": "Stronk Tools",
+      "category": "Orange",
+      "description": "The following tools give +{65 × level ÷ (70 + level)}% more skilling Power than normal: Pickaxes and Fishing Rods.",
+      "materials": [
+        "Platinum Ore"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-stronk-tools.png"
+    },
+    {
+      "id": "bubble-orange-fmj",
+      "name": "Fmj",
+      "category": "Orange",
+      "description": "+{0.5 × min(level, 50000) + 25000 × max(level − 50000, 0) ÷ (level + 100000)}% more defence from Equipment. Also, +1 base Def per Class LV, up to +{0.5 × min(level, 50000) + 25000 × max(level − 50000, 0) ÷ (level + 100000)}.",
+      "materials": [
+        "Fruitfly"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-fmj.png"
+    },
+    {
+      "id": "bubble-orange-bappity-boopity",
+      "name": "Bappity Boopity",
+      "category": "Orange",
+      "description": "+{35 × level ÷ (100 + level)}% critical Damage. Badabing, badaboom! Or in Italian, Babadabinga, babadaboomahh!",
+      "materials": [
+        "Pinion Spur"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-bappity-boopity.png"
+    },
+    {
+      "id": "bubble-orange-brittley-spears",
+      "name": "Brittley Spears",
+      "category": "Orange",
+      "description": "+{40 × level ÷ (50 + level)}% Total damage. This multiplies with other damage bonuses, but adds with the other '+% Total Damage' bubbles.",
+      "materials": [
+        "Froge"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-brittley-spears.png"
+    },
+    {
+      "id": "bubble-orange-call-me-bob",
+      "name": "Call Me Bob",
+      "category": "Orange",
+      "description": "+{25 + 2.5 per level}% Construction EXP Gain. Also gives +50% Bug-Fixing speed if your username is LavaFlame2.",
+      "materials": [
+        "Moustache Comb"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-call-me-bob.png"
+    },
+    {
+      "id": "bubble-orange-carpenter",
+      "name": "Carpenter",
+      "category": "Orange",
+      "description": "+{5 × level ÷ (50 + level)}% Build Speed per Construction Level. Not affected by 'Warriors Rule' bubble.",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-carpenter.png"
+    },
+    {
+      "id": "bubble-orange-buff-boi-talent",
+      "name": "Buff Boi Talent",
+      "category": "Orange",
+      "description": "+{5 + 1 per level} Talent Points for EACH tab! But it's just for warriors, don't tell the other classes!! NOTE: Doesn't affect Master Class",
+      "materials": [
+        "Mousey"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-buff-boi-talent.png"
+    },
+    {
+      "id": "bubble-orange-orange-bargain",
+      "name": "Orange Bargain",
+      "category": "Orange",
+      "description": "The material costs of ALL orange bubbles are {40 × level ÷ (12 + level)}% lower",
+      "materials": [
+        "Frigid Soul"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-orange-bargain.png"
+    },
+    {
+      "id": "bubble-orange-penny-of-strength",
+      "name": "Penny Of Strength",
+      "category": "Orange",
+      "description": "+{18 × level ÷ (30 + level)}% Cash from Monsters for every 250 STR. The pennies reflect your strength in themselves, thus making them more valuable!",
+      "materials": [
+        "Skelefish"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-penny-of-strength.png"
+    },
+    {
+      "id": "bubble-orange-multorange",
+      "name": "Multorange",
+      "category": "Orange",
+      "description": "The following orange bubbles give {1 + 1.4 × level ÷ (30 + level)}x higher bonus than displayed: 1st, 3rd, 5th, 8th, 15th",
+      "materials": [
+        "Half Eaten Donut"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-multorange.png"
+    },
+    {
+      "id": "bubble-orange-dream-of-ironfish",
+      "name": "Dream Of Ironfish",
+      "category": "Orange",
+      "description": "+{12 × level ÷ (30 + level)}% Mining and Fishing AFK GAINS rate. Wow, how bias can you get... giving the warrior's bubble TWO afk gain bonuses.",
+      "materials": [
+        "Tangled Cords"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-dream-of-ironfish.png"
+    },
+    {
+      "id": "bubble-orange-shimmeron",
+      "name": "Shimmeron",
+      "category": "Orange",
+      "description": "+{80 × level ÷ (40 + level)}% Gold Food Effect. Go on, its ok, I won't be offended. No seriously, go upgrade something else, I know I'm not a good upgrade...",
+      "materials": [
+        "PVC Pipe"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-shimmeron.png"
+    },
+    {
+      "id": "bubble-orange-bite-but-not-chew",
+      "name": "Bite But Not Chew",
+      "category": "Orange",
+      "description": "+{50 × level ÷ (40 + level)}% Food Non-Consume chance. Also, if your capped Non-Consume chance happens to be 98%, this changes it to 99%!",
+      "materials": [
+        "Condensed Zap"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-bite-but-not-chew.png"
+    },
+    {
+      "id": "bubble-orange-spear-powah",
+      "name": "Spear Powah",
+      "category": "Orange",
+      "description": "+{40 × level ÷ (60 + level)}% more Weapon Power from your weapon, but only if its a Spear!",
+      "materials": [
+        "Bits"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-spear-powah.png"
+    },
+    {
+      "id": "bubble-orange-slabi-orefish",
+      "name": "Slabi Orefish",
+      "category": "Orange",
+      "description": "+{3 × level ÷ (60 + level)} Mining and Fishing Power per 100 items found, shown on The Slab!",
+      "materials": [
+        "Oozie Soul"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-slabi-orefish.png"
+    },
+    {
+      "id": "bubble-orange-gamer-at-heart",
+      "name": "Gamer At Heart",
+      "category": "Orange",
+      "description": "When claiming AFK Gains, +{20 × level ÷ (60 + level)}% chance to gain an equal amount of time for Gaming progress!",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-gamer-at-heart.png"
+    },
+    {
+      "id": "bubble-orange-slabi-strength",
+      "name": "Slabi Strength",
+      "category": "Orange",
+      "description": "+{25 × level ÷ (60 + level)} Base STR per 100 items found, shown on The Slab!",
+      "materials": [
+        "OJ Juice"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-slabi-strength.png"
+    },
+    {
+      "id": "bubble-orange-power-trione",
+      "name": "Power Trione",
+      "category": "Orange",
+      "description": "+{23 × level ÷ (50 + level)}% Total Damage per 250 STR, but only for warriors! No triple dipping into AGI and WIS! Also this, but for beginners with LUK!",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-power-trione.png"
+    },
+    {
+      "id": "bubble-orange-farquad-force",
+      "name": "Farquad Force",
+      "category": "Orange",
+      "description": "The effect STR has on Damage is increased by +{30 × level ÷ (60 + level)}%",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-farquad-force.png"
+    },
+    {
+      "id": "bubble-orange-endgame-eff-i",
+      "name": "Endgame Eff I",
+      "category": "Orange",
+      "description": "+{3 × level ÷ (60 + level)} Mining and Fishing Power. This bonus increases based on every 10 Class LVs you are above 500.",
+      "materials": [
+        "Stacked Rice Cake"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-endgame-eff-i.png"
+    },
+    {
+      "id": "bubble-orange-tome-strength",
+      "name": "Tome Strength",
+      "category": "Orange",
+      "description": "+{2.5 × level ÷ (60 + level)}% STR for every 2000 Tome Completion Points over 5000. So you'd get one stack of this at 7000 pts, two at 9000, etc",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-tome-strength.png"
+    },
+    {
+      "id": "bubble-orange-essence-boost",
+      "name": "Essence Boost",
+      "category": "Orange",
+      "description": "+{50 × level ÷ (60 + level)}% Red Essence Gain, this bonus increases based on the total level of ALL your warriors!",
+      "materials": [
+        "Effervescent Logs"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-essence-boost.png"
+    },
+    {
+      "id": "bubble-orange-crop-chapter",
+      "name": "Crop Chapter",
+      "category": "Orange",
+      "description": "+{12 × level ÷ (50 + level)}% Crop Evolution chance for every 2000 Tome Completion Points above 5000.",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-crop-chapter.png"
+    },
+    {
+      "id": "bubble-orange-double-pagey",
+      "name": "Double Pagey",
+      "category": "Orange",
+      "description": "+{30 × level ÷ (130 + level)}% Multi Page chance for active Spelunking! Now you can not read things TWICE as much!! Who am I even talking to!!!",
+      "materials": [
+        "Equinox Flesh"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-double-pagey.png"
+    },
+    {
+      "id": "bubble-orange-dmg-of-the-sun",
+      "name": "Dmg Of The Sun",
+      "category": "Orange",
+      "description": "+{4000 × level ÷ (300 + level)}% Total Damage. This is additive, so the better you are the less you'll even notice this bonus.",
+      "materials": [
+        "Rockenstone",
+        "Rockenstone (page does not exist)"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-dmg-of-the-sun.png"
+    },
+    {
+      "id": "bubble-orange-bone-bubble",
+      "name": "Bone Bubble",
+      "category": "Orange",
+      "description": "+{200 × level ÷ (500 + level)}% Extra Dust for Deathbringers. Wait I meant Bones, since Dust is for Arcane Cultists. Wait I meant Windwalkers.",
+      "materials": [
+        "Litterbug"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-bone-bubble.png"
+    },
+    {
+      "id": "bubble-orange-royal-riches",
+      "name": "Royal Riches",
+      "category": "Orange",
+      "description": "+{20 × level ÷ (40 + level)}% Resource Collection Rate for all of your Royal Guardian's Outposts",
+      "materials": [
+        "Bubble N Chains"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Power_Cauldron",
+      "image": "bubble-orange-royal-riches.png"
+    },
+    {
+      "id": "bubble-green-swift-steppin",
+      "name": "Swift Steppin",
+      "category": "Green",
+      "description": "+{min(level, 50000) + 50000 × max(level − 50000, 0) ÷ (level + 100000)} Total AGI for all players, always.",
+      "materials": [
+        "Pocket Sand"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-swift-steppin.png"
+    },
+    {
+      "id": "bubble-green-archer-or-bust",
+      "name": "Archer Or Bust",
+      "category": "Green",
+      "description": "All Green Passive Bonuses, which are the smaller sized ones, give {1 + 2 × level ÷ (50 + level)}x more bonuses to your archer-based characters.",
+      "materials": [
+        "Spore Cap"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-archer-or-bust.png"
+    },
+    {
+      "id": "bubble-green-hammer-hammer",
+      "name": "Hammer Hammer",
+      "category": "Green",
+      "description": "Lets you produce two items at once in the anvil, and gives +{23 + 2 per level}% production speed. Big bubbles like this must be equipped to give bonus.",
+      "materials": [
+        "Iron Ore"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-hammer-hammer.png"
+    },
+    {
+      "id": "bubble-green-lil-big-damage",
+      "name": "Lil Big Damage",
+      "category": "Green",
+      "description": "+{20 × level ÷ (100 + level)}% Mastery. Mastery is your stat that boosts minimum damage. Just like in Maplest... err, just like how I thought it up myself!",
+      "materials": [
+        "Goldfish"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-lil-big-damage.png"
+    },
+    {
+      "id": "bubble-green-anvilnomics",
+      "name": "Anvilnomics",
+      "category": "Green",
+      "description": "Costs for buying Anvil Production Points is reduced by {40 × level ÷ (100 + level)}%. This is just like a tax cut, so remember me as a hero!",
+      "materials": [
+        "Forest Fibres"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-anvilnomics.png"
+    },
+    {
+      "id": "bubble-green-quick-slap",
+      "name": "Quick Slap",
+      "category": "Green",
+      "description": "Increases base damage by +X. This bonus increases based on how much Movement Speed you have above 110%.",
+      "materials": [
+        "Coconotnotto"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-quick-slap.png"
+    },
+    {
+      "id": "bubble-green-sanic-tools",
+      "name": "Sanic Tools",
+      "category": "Green",
+      "description": "The following tools give +{65 × level ÷ (70 + level)}% more skilling Power than normal: Catching Nets and Traps.",
+      "materials": [
+        "Slime Sludge"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-sanic-tools.png"
+    },
+    {
+      "id": "bubble-green-bug",
+      "name": "Bug²",
+      "category": "Green",
+      "description": "Multi-Bug catching chance is increased by +{23.5 + 1.5 per level}%, and your max Multi-Bug chance is 300% instead of 100%.",
+      "materials": [
+        "Sentient Cereal"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-bug.png"
+    },
+    {
+      "id": "bubble-green-shaquracy",
+      "name": "Shaquracy",
+      "category": "Green",
+      "description": "Your secondary stat (WIS for warrior, STR for archer, AGI for mage) gives +{min(level, 50000) + 50000 × max(level − 50000, 0) ÷ (level + 100000)}% more Accuracy than normal.",
+      "materials": [
+        "Bloach"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-shaquracy.png"
+    },
+    {
+      "id": "bubble-green-cheap-shot",
+      "name": "Cheap Shot",
+      "category": "Green",
+      "description": "+{7 × level ÷ (100 + level)}% critical Chance, as it increases the chance for your attack to hit the monster's privates, and for the monster to be male.",
+      "materials": [
+        "Mosquisnow"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-cheap-shot.png"
+    },
+    {
+      "id": "bubble-green-bow-jack",
+      "name": "Bow Jack",
+      "category": "Green",
+      "description": "+{40 × level ÷ (50 + level)}% Total damage. This multiplies with other damage bonuses, but adds with the other '+% Total Damage' bubbles.",
+      "materials": [
+        "Forest Soul"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-bow-jack.png"
+    },
+    {
+      "id": "bubble-green-call-me-ash",
+      "name": "Call Me Ash",
+      "category": "Green",
+      "description": "+{25 + 2 per level}% Trapping Efficiency when this bubble is equipped. Also, +1 Placeable Trap ALWAYS, even when this isn't equipped!",
+      "materials": [
+        "Tundra Logs"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-call-me-ash.png"
+    },
+    {
+      "id": "bubble-green-cuz-i-catch-em-all",
+      "name": "Cuz I Catch Em All",
+      "category": "Green",
+      "description": "{1 + 3 × level ÷ (100 + level)}x more likely to catch shiny critters when opening a trap.",
+      "materials": [
+        "Rooted Soul"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-cuz-i-catch-em-all.png"
+    },
+    {
+      "id": "bubble-green-fast-boi-talent",
+      "name": "Fast Boi Talent",
+      "category": "Green",
+      "description": "+{5 + 1 per level} Talent Points for EACH tab, but just for Archers! Oh, and also for the SECRET class... NOTE: Doesn't affect Master Class",
+      "materials": [
+        "Flycicle"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-fast-boi-talent.png"
+    },
+    {
+      "id": "bubble-green-green-bargain",
+      "name": "Green Bargain",
+      "category": "Green",
+      "description": "The material costs of ALL green bubbles are {40 × level ÷ (12 + level)}% lower",
+      "materials": [
+        "Owlio"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-green-bargain.png"
+    },
+    {
+      "id": "bubble-green-dollar-of-agility",
+      "name": "Dollar Of Agility",
+      "category": "Green",
+      "description": "+{18 × level ÷ (30 + level)}% Cash from Monsters for every 250 AGI. The extra agility allows the dollars to stretch in size and increase in value!",
+      "materials": [
+        "Purple Screw"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-dollar-of-agility.png"
+    },
+    {
+      "id": "bubble-green-premigreen",
+      "name": "Premigreen",
+      "category": "Green",
+      "description": "The following green bubbles give {1 + 1.4 × level ÷ (30 + level)}x higher bonus than displayed: 1st, 7th, 10th, 13th, 15th",
+      "materials": [
+        "Dung Beat"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-premigreen.png"
+    },
+    {
+      "id": "bubble-green-fly-in-mind",
+      "name": "Fly In Mind",
+      "category": "Green",
+      "description": "+{12 × level ÷ (40 + level)}% Catching AFK Gains Rate. Now you too can dream about bugs in your sleep, just like I do all the time!!!!",
+      "materials": [
+        "Worker Bee"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-fly-in-mind.png"
+    },
+    {
+      "id": "bubble-green-kill-per-kill",
+      "name": "Kill Per Kill",
+      "category": "Green",
+      "description": "+{70 × level ÷ (40 + level)}% extra Kills for Deathnote and opening portals to new maps. Shoutout to my Idle Skilling players who remember 'Kill Per Kill'!",
+      "materials": [
+        "Dioxide Synthesis"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-kill-per-kill.png"
+    },
+    {
+      "id": "bubble-green-afk-expexp",
+      "name": "Afk Expexp",
+      "category": "Green",
+      "description": "+{40 × level ÷ (40 + level)}% chance for Double EXP when claiming AFK gains. You'll know this happens because it literally tells you it happened!",
+      "materials": [
+        "Fairy"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-afk-expexp.png"
+    },
+    {
+      "id": "bubble-green-bow-power",
+      "name": "Bow Power",
+      "category": "Green",
+      "description": "+{40 × level ÷ (60 + level)}% more Weapon Power from your weapon, but only if its a Bow!",
+      "materials": [
+        "Bits"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-bow-power.png"
+    },
+    {
+      "id": "bubble-green-slabo-critterbug",
+      "name": "Slabo Critterbug",
+      "category": "Green",
+      "description": "+{3 × level ÷ (60 + level)} Catching and Trapping Power per 100 items found, shown on The Slab!",
+      "materials": [
+        "Maple Logs"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-slabo-critterbug.png"
+    },
+    {
+      "id": "bubble-green-sailor-at-heart",
+      "name": "Sailor At Heart",
+      "category": "Green",
+      "description": "When claiming AFK Gains, +{16 × level ÷ (60 + level)}% chance to gain an equal amount of time for Sailing progress!",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-sailor-at-heart.png"
+    },
+    {
+      "id": "bubble-green-slabo-agility",
+      "name": "Slabo Agility",
+      "category": "Green",
+      "description": "+{25 × level ÷ (60 + level)} Base AGI and LUK per 100 items found, shown on The Slab! Woah cool this is like a Archer Beginner crossover bubble!",
+      "materials": [
+        "Hard Hat"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-slabo-agility.png"
+    },
+    {
+      "id": "bubble-green-power-tritwo",
+      "name": "Power Tritwo",
+      "category": "Green",
+      "description": "+{23 × level ÷ (50 + level)}% Total Damage per 250 AGI, but only for archers! No triple dipping into STR and WIS!",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-power-tritwo.png"
+    },
+    {
+      "id": "bubble-green-quickdraw-quiver",
+      "name": "Quickdraw Quiver",
+      "category": "Green",
+      "description": "The effect AGI has on Damage is increased by +{40 × level ÷ (60 + level)}%",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-quickdraw-quiver.png"
+    },
+    {
+      "id": "bubble-green-essence-boost",
+      "name": "Essence Boost",
+      "category": "Green",
+      "description": "+{50 × level ÷ (60 + level)}% Green Essence Gain, this bonus increases based on the total level of ALL your archers!",
+      "materials": [
+        "Bamboo Logs"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-essence-boost.png"
+    },
+    {
+      "id": "bubble-green-endgame-eff-ii",
+      "name": "Endgame Eff II",
+      "category": "Green",
+      "description": "+{3 × level ÷ (60 + level)} Catching and Trapping Power. This bonus increases based on every 10 Class LVs you are above 500.",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-endgame-eff-ii.png"
+    },
+    {
+      "id": "bubble-green-tome-agility",
+      "name": "Tome Agility",
+      "category": "Green",
+      "description": "+{2.5 × level ÷ (60 + level)}% AGI for every 2000 Tome Completion Points over 5000. So you'd get one stack of this at 7000 pts, two at 9000, etc",
+      "materials": [
+        "Firefly"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-tome-agility.png"
+    },
+    {
+      "id": "bubble-green-stealth-chapter",
+      "name": "Stealth Chapter",
+      "category": "Green",
+      "description": "+{10 × level ÷ (50 + level)}% Stealth (the stat that lowers detection rate in Sneaking) for every 2000 Tome Completion Points above 5000.",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-stealth-chapter.png"
+    },
+    {
+      "id": "bubble-green-spapunkie",
+      "name": "Spapunkie",
+      "category": "Green",
+      "description": "+{400 × level ÷ (150 + level)}% Spelunking Efficiency. You yearn that much more for the tiny gaps in caverns that man was not meant to venture...",
+      "materials": [
+        "Doodlefins"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-spapunkie.png"
+    },
+    {
+      "id": "bubble-green-dmg-of-the-moon",
+      "name": "Dmg Of The Moon",
+      "category": "Green",
+      "description": "+{4000 × level ÷ (300 + level)}% Total Damage. This is additive, so the better you are the less you'll even notice this bonus.",
+      "materials": [
+        "Chapter Two 'Decay Surrounds'"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-dmg-of-the-moon.png"
+    },
+    {
+      "id": "bubble-green-dust-bubble",
+      "name": "Dust Bubble",
+      "category": "Green",
+      "description": "+{200 × level ÷ (500 + level)}% Extra Dust for Windwalkers.",
+      "materials": [
+        "Deepsea Soul"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Quicc_Cauldron",
+      "image": "bubble-green-dust-bubble.png"
+    },
+    {
+      "id": "bubble-purple-stable-jenius",
+      "name": "Stable Jenius",
+      "category": "Purple",
+      "description": "+{min(level, 50000) + 50000 × max(level − 50000, 0) ÷ (level + 100000)} Total WIS for all players, always.",
+      "materials": [
+        "Oak Logs"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-stable-jenius.png"
+    },
+    {
+      "id": "bubble-purple-mage-is-best",
+      "name": "Mage Is Best",
+      "category": "Purple",
+      "description": "All Purple Passive Bonuses, which are the smaller sized ones, give {1 + 2 × level ÷ (50 + level)}x more bonuses to your mage-based characters.",
+      "materials": [
+        "Spore Cap"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-mage-is-best.png"
+    },
+    {
+      "id": "bubble-purple-hocus-choppus",
+      "name": "Hocus Choppus",
+      "category": "Purple",
+      "description": "+{50 × level ÷ (100 + level)}% choppin efficiency per power of 10 max MP that your character has. Super diaper! Err, duper.",
+      "materials": [
+        "Trusty Nails"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-hocus-choppus.png"
+    },
+    {
+      "id": "bubble-purple-molto-loggo",
+      "name": "Molto Loggo",
+      "category": "Purple",
+      "description": "+{23.5 + 1.5 per level}% chance for Multiple Logs while Choppin, and the max is now 300%, not 100%. Big bubbles like this must be equipped to give bonus.",
+      "materials": [
+        "Iron Bar"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-molto-loggo.png"
+    },
+    {
+      "id": "bubble-purple-noodubble",
+      "name": "Noodubble",
+      "category": "Purple",
+      "description": "+{100 × level ÷ (60 + level)}% Choppin' and Alchemy EXP gain. Y'know what, I'll even... actually, never mind.",
+      "materials": [
+        "Chain Link"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-noodubble.png"
+    },
+    {
+      "id": "bubble-purple-name-i-guess",
+      "name": "Name I Guess",
+      "category": "Purple",
+      "description": "Increases base damage by +X. This bonus increases based on how much Max MP you have above 150.",
+      "materials": [
+        "Gold Ore"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-name-i-guess.png"
+    },
+    {
+      "id": "bubble-purple-le-brain-tools",
+      "name": "Le Brain Tools",
+      "category": "Purple",
+      "description": "The following tools give +{65 × level ÷ (70 + level)}% more skilling Power than normal: Hatchets and Worship Skulls.",
+      "materials": [
+        "Sentient Cereal"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-le-brain-tools.png"
+    },
+    {
+      "id": "bubble-purple-cookin-roadkill",
+      "name": "Cookin Roadkill",
+      "category": "Purple",
+      "description": "Cranium Cooking lasts {120 × level ÷ (70 + level)}% longer, gives {120 × level ÷ (70 + level)}% more progress per kill, and has a {120 × level ÷ (70 + level)}% lower cooldown. Also +{120 × level ÷ (70 + level)}% Alchemy EXP!",
+      "materials": [
+        "Potty Rolls"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-cookin-roadkill.png"
+    },
+    {
+      "id": "bubble-purple-brewstachio",
+      "name": "Brewstachio",
+      "category": "Purple",
+      "description": "+{50 × level ÷ (100 + level)}% Brew Speed. This a multiplicative bonus, which means its ultra powerful, all the time! Even on Mondays, the worst day!",
+      "materials": [
+        "High Steaks"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-brewstachio.png"
+    },
+    {
+      "id": "bubble-purple-all-for-kill",
+      "name": "All For Kill",
+      "category": "Purple",
+      "description": "Attack Talents give +{40 × level ÷ (100 + level)}% higher bonuses to Offline Gains than they normally do. So you might as well just AFK forever, bye!",
+      "materials": [
+        "Veiny Logs"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-all-for-kill.png"
+    },
+    {
+      "id": "bubble-purple-matty-stafford",
+      "name": "Matty Stafford",
+      "category": "Purple",
+      "description": "+{40 × level ÷ (50 + level)}% Total damage. This multiplies with other damage bonuses, but adds with the other '+% Total Damage' bubbles.",
+      "materials": [
+        "Redox Salts"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-matty-stafford.png"
+    },
+    {
+      "id": "bubble-purple-call-me-pope",
+      "name": "Call Me Pope",
+      "category": "Purple",
+      "description": "{1 + 2.4 × level ÷ (70 + level)}x Worship Charge rate per hour. Also, {1 + 2.4 × level ÷ (70 + level)}x Max Worship Charge! You bouta go super with all that charge... just sayin'",
+      "materials": [
+        "Crabbo"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-call-me-pope.png"
+    },
+    {
+      "id": "bubble-purple-gospel-leader",
+      "name": "Gospel Leader",
+      "category": "Purple",
+      "description": "+{60 × level ÷ (30 + level)}% Max Charge per 10 Worship levels. I guess you could say this upgrade doesn't come Free of Charge!",
+      "materials": [
+        "Mosquisnow"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-gospel-leader.png"
+    },
+    {
+      "id": "bubble-purple-smart-boi-talent",
+      "name": "Smart Boi Talent",
+      "category": "Purple",
+      "description": "Sorry, mages don't get anything... Ok fine, you can have +{5 + 1 per level} Talent Points for each tab. NOTE: Doesn't affect Master Class",
+      "materials": [
+        "Sippy Straw"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-smart-boi-talent.png"
+    },
+    {
+      "id": "bubble-purple-purple-bargain",
+      "name": "Purple Bargain",
+      "category": "Purple",
+      "description": "The material costs of ALL purple bubbles are {40 × level ÷ (12 + level)}% lower",
+      "materials": [
+        "Forest Soul"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-purple-bargain.png"
+    },
+    {
+      "id": "bubble-purple-nickel-of-wisdom",
+      "name": "Nickel Of Wisdom",
+      "category": "Purple",
+      "description": "+{18 × level ÷ (30 + level)}% Cash from Monsters for every 250 WIS. Wisdom allows the nickel to trick others into thinking its a Dime, increasing its value!",
+      "materials": [
+        "Alien Hive Chunk"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-nickel-of-wisdom.png"
+    },
+    {
+      "id": "bubble-purple-severapurple",
+      "name": "Severapurple",
+      "category": "Purple",
+      "description": "The following purple bubbles give {1 + 1.4 × level ÷ (30 + level)}x higher bonus than displayed: 1st, 3rd, 5th, 13th, 15th",
+      "materials": [
+        "Void Ore"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-severapurple.png"
+    },
+    {
+      "id": "bubble-purple-tree-sleeper",
+      "name": "Tree Sleeper",
+      "category": "Purple",
+      "description": "+{12 × level ÷ (40 + level)}% Choppin' AFK Gains Rate. Ain't nothin' like sittin' down at the ol' tree and havin' a snooze n' a sleep!",
+      "materials": [
+        "Squishy Soul"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-tree-sleeper.png"
+    },
+    {
+      "id": "bubble-purple-hyperswift",
+      "name": "Hyperswift",
+      "category": "Purple",
+      "description": "+{30 × level ÷ (30 + level)}% Basic Attack Speed. Just like all other Basic Attack Speed bonuses, this boosts AFK kills/hr if you do enough dmg!",
+      "materials": [
+        "Manta Ray"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-hyperswift.png"
+    },
+    {
+      "id": "bubble-purple-matrix-evolved",
+      "name": "Matrix Evolved",
+      "category": "Purple",
+      "description": "+{60 × level ÷ (40 + level)}% Lab EXP Gain. Also +{60 × level ÷ (40 + level)}% ineptitude to face the reality of what's REALLY going on behind the scenes...",
+      "materials": [
+        "Cubed Logs"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-matrix-evolved.png"
+    },
+    {
+      "id": "bubble-purple-wand-pawur",
+      "name": "Wand Pawur",
+      "category": "Purple",
+      "description": "+{40 × level ÷ (60 + level)}% more Weapon Power from your weapon, but only if its a Wand! Or a fisticuff I guess...",
+      "materials": [
+        "Bits"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-wand-pawur.png"
+    },
+    {
+      "id": "bubble-purple-slabe-logsoul",
+      "name": "Slabe Logsoul",
+      "category": "Purple",
+      "description": "+{3 × level ÷ (60 + level)} Choppin and Worship Power per 100 items found, shown on The Slab!",
+      "materials": [
+        "Scarab"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-slabe-logsoul.png"
+    },
+    {
+      "id": "bubble-purple-pious-at-heart",
+      "name": "Pious At Heart",
+      "category": "Purple",
+      "description": "+{300 × level ÷ (100 + level)}% Divinity EXP Gain",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-pious-at-heart.png"
+    },
+    {
+      "id": "bubble-purple-slabe-wisdom",
+      "name": "Slabe Wisdom",
+      "category": "Purple",
+      "description": "+{25 × level ÷ (60 + level)} Base WIS per 100 items found, shown on The Slab!",
+      "materials": [
+        "Wormie Slices"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-slabe-wisdom.png"
+    },
+    {
+      "id": "bubble-purple-power-trithree",
+      "name": "Power Trithree",
+      "category": "Purple",
+      "description": "+{23 × level ÷ (50 + level)}% Total Damage per 250 WIS, but only for mages! No triple dipping into STR and AGI!",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-power-trithree.png"
+    },
+    {
+      "id": "bubble-purple-smarter-spells",
+      "name": "Smarter Spells",
+      "category": "Purple",
+      "description": "The effect WIS has on Damage is increased by +{25 × level ÷ (60 + level)}%",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-smarter-spells.png"
+    },
+    {
+      "id": "bubble-purple-endgame-eff-iii",
+      "name": "Endgame Eff III",
+      "category": "Purple",
+      "description": "+{3 × level ÷ (60 + level)} Choppin and Worship Power. This bonus increases based on every 10 Class LVs you are above 500.",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-endgame-eff-iii.png"
+    },
+    {
+      "id": "bubble-purple-essence-boost",
+      "name": "Essence Boost",
+      "category": "Purple",
+      "description": "+{50 × level ÷ (100 + level)}% Purple Essence Gain, this bonus increases based on the total level of ALL your mages!",
+      "materials": [
+        "Breezy Soul"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-essence-boost.png"
+    },
+    {
+      "id": "bubble-purple-tome-wisdom",
+      "name": "Tome Wisdom",
+      "category": "Purple",
+      "description": "+{2.5 × level ÷ (60 + level)}% WIS for every 2000 Tome Completion Points over 5000. So you'd get one stack of this at 7000 pts, two at 9000, etc",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-tome-wisdom.png"
+    },
+    {
+      "id": "bubble-purple-essence-chapter",
+      "name": "Essence Chapter",
+      "category": "Purple",
+      "description": "+{15 × level ÷ (50 + level)}% All Essence Gain for every 2000 Tome Completion Points above 5000.",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-essence-chapter.png"
+    },
+    {
+      "id": "bubble-purple-deep-depth",
+      "name": "Deep Depth",
+      "category": "Purple",
+      "description": "+{8 × level ÷ (200 + level)}% chance to find the rope 'n hole to the next Depth in Speluking Delves.",
+      "materials": [
+        "Prehistrium Ore"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-deep-depth.png"
+    },
+    {
+      "id": "bubble-purple-dmg-of-the-soul",
+      "name": "Dmg Of The Soul",
+      "category": "Purple",
+      "description": "+{4000 × level ÷ (300 + level)}% Total Damage. This is additive, so the better you are the less you'll even notice this bonus.",
+      "materials": [
+        "Cracked Shell"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-dmg-of-the-soul.png"
+    },
+    {
+      "id": "bubble-purple-tachyon-bubble",
+      "name": "Tachyon Bubble",
+      "category": "Purple",
+      "description": "+{250 × level ÷ (500 + level)}% Extra Tachyons for Arcane Cultist.",
+      "materials": [
+        "Pufferflesh"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/High-IQ_Cauldron",
+      "image": "bubble-purple-tachyon-bubble.png"
+    },
+    {
+      "id": "bubble-yellow-lotto-skills",
+      "name": "Lotto Skills",
+      "category": "Yellow",
+      "description": "+{min(level, 50000) + 50000 × max(level − 50000, 0) ÷ (level + 100000)} LUK for all players, always.",
+      "materials": [
+        "Thread"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-lotto-skills.png"
+    },
+    {
+      "id": "bubble-yellow-droppin-loads",
+      "name": "Droppin Loads",
+      "category": "Yellow",
+      "description": "+{40 × level ÷ (70 + level)}% Drop Rate. Thanks to this upgrade, you can get even MORE angry when you keep not getting that rare item you're grinding for!",
+      "materials": [
+        "Goldfish"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-droppin-loads.png"
+    },
+    {
+      "id": "bubble-yellow-startue-exp",
+      "name": "Startue Exp",
+      "category": "Yellow",
+      "description": "Leveling up a statue resets it's exp bar down to {25 × level ÷ (60 + level)}%, instead of 0%. Staturrific! Yea... the jokes are only gonna go downhill from here lol",
+      "materials": [
+        "Bleach Logs"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-startue-exp.png"
+    },
+    {
+      "id": "bubble-yellow-level-up-gift",
+      "name": "Level Up Gift",
+      "category": "Yellow",
+      "description": "{100 × level ÷ (30 + level)}% chance for a gift to drop when leveling up, like a gem or an EXP Balloon! Big bubbles like this must be equipped to give bonus.",
+      "materials": [
+        "Crabby Cakey"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-level-up-gift.png"
+    },
+    {
+      "id": "bubble-yellow-prowesessary",
+      "name": "Prowesessary",
+      "category": "Yellow",
+      "description": "The Prowess Bonus for every skill is multiplied by {1 + 1.5 × level ÷ (60 + level)}. Prowess lowers the Efficiency needed to get multiple QTY per drop from resources.",
+      "materials": [
+        "Potty Rolls"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-prowesessary.png"
+    },
+    {
+      "id": "bubble-yellow-stamp-tramp",
+      "name": "Stamp Tramp",
+      "category": "Yellow",
+      "description": "Increases the Max Lv of the 'Toilet Paper Postage' Talent to {min(level, 50000) + 50000 × max(level − 50000, 0) ÷ (level + 100000)}. You unlock this talent by typing 'More like Poopy Pete' near Pete.",
+      "materials": [
+        "Butterfly"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-stamp-tramp.png"
+    },
+    {
+      "id": "bubble-yellow-undeveloped-costs",
+      "name": "Undeveloped Costs",
+      "category": "Yellow",
+      "description": "Reduces the material costs of all Alchemy Bubbles by {40 × level ÷ (70 + level)}%. They are just bubbles though, how much could they even cost? 10 dollars?",
+      "materials": [
+        "Jellyfish"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-undeveloped-costs.png"
+    },
+    {
+      "id": "bubble-yellow-da-daily-drip",
+      "name": "Da Daily Drip",
+      "category": "Yellow",
+      "description": "Increases the Max Cap for every liquid by +X. This bonus increases based on the combined Alchemy LV of all your characters!",
+      "materials": [
+        "Leather Hide"
+      ],
+      "liquid": "Water Droplets",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-da-daily-drip.png"
+    },
+    {
+      "id": "bubble-yellow-grind-time",
+      "name": "Grind Time",
+      "category": "Yellow",
+      "description": "+{9.7 + 0.3 per level}% Class EXP. The go-to active bubble for anyone who wants to reach max level faster and finally start playing the game!",
+      "materials": [
+        "Water Droplets"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-grind-time.png"
+    },
+    {
+      "id": "bubble-yellow-laaarrrryyyy",
+      "name": "Laaarrrryyyy",
+      "category": "Yellow",
+      "description": "Every time you upgrade an Alchemy bubble, there's a {120 × level ÷ (100 + level)}% chance it'll upgrade 2 times, for no extra cost! Two fer one, getter dun!",
+      "materials": [
+        "Dementia Ore"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-laaarrrryyyy.png"
+    },
+    {
+      "id": "bubble-yellow-cogs-for-hands",
+      "name": "Cogs For Hands",
+      "category": "Yellow",
+      "description": "+{4 × min(level, 50000) + 200000 × max(level − 50000, 0) ÷ (level + 100000)}% Cog Production speed. Cogs are great. I really really like cogs. I guess you could say I think they're pretty Coggers...",
+      "materials": [
+        "Melty Cube"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-cogs-for-hands.png"
+    },
+    {
+      "id": "bubble-yellow-sample-it",
+      "name": "Sample It",
+      "category": "Yellow",
+      "description": "+{12 × level ÷ (40 + level)}% Sample Size when taking samples for the 3d printer. Finally, your statisitcal analysis will be accurate!",
+      "materials": [
+        "Dune Soul"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-sample-it.png"
+    },
+    {
+      "id": "bubble-yellow-big-game-hunter",
+      "name": "Big Game Hunter",
+      "category": "Yellow",
+      "description": "Killing a Giant Monster has a {60 × level ÷ (30 + level)}% chance to not decrease the Giant Mob Spawn Odds, which reset at the end of each week.",
+      "materials": [
+        "Scorpie"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-big-game-hunter.png"
+    },
+    {
+      "id": "bubble-yellow-ignore-overdues",
+      "name": "Ignore Overdues",
+      "category": "Yellow",
+      "description": "+{100 × level ÷ (60 + level)}% Book Checkout speed, all thanks to this one little bubble that librarians do NOT want you to know about!",
+      "materials": [
+        "Wispy Lumber"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-ignore-overdues.png"
+    },
+    {
+      "id": "bubble-yellow-yellow-bargain",
+      "name": "Yellow Bargain",
+      "category": "Yellow",
+      "description": "The material costs of ALL yellow bubbles are {40 × level ÷ (12 + level)}% lower.",
+      "materials": [
+        "Pingy"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-yellow-bargain.png"
+    },
+    {
+      "id": "bubble-yellow-mr-massacre",
+      "name": "Mr Massacre",
+      "category": "Yellow",
+      "description": "+{90 × level ÷ (50 + level)}% Multikill per damage tier. Remember, damage tier is shown by the Purple Bar in AFK info, and multikill is bigtime for resources",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-mr-massacre.png"
+    },
+    {
+      "id": "bubble-yellow-egg-ink",
+      "name": "Egg Ink",
+      "category": "Yellow",
+      "description": "+{40 × level ÷ (40 + level)}% faster Egg Incubation Time in the Mob Nest. This will be an absolutely VITAL upgrade once you unlock mob egg rarity!",
+      "materials": [
+        "Breeding"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-egg-ink.png"
+    },
+    {
+      "id": "bubble-yellow-diamond-chef",
+      "name": "Diamond Chef",
+      "category": "Yellow",
+      "description": "{1 + 0.3 × level ÷ (13 + level)}x faster Meal and Fire Kitchen Speeds for every Meal at Lv 11+. This is when the meal plate becomes Diamond Blue, just so you know!",
+      "materials": [
+        "Breeding"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-diamond-chef.png"
+    },
+    {
+      "id": "bubble-yellow-card-champ",
+      "name": "Card Champ",
+      "category": "Yellow",
+      "description": "+{100 × level ÷ (40 + level)}% Card Drop Chance for all card types, even Party Dungeon cards!",
+      "materials": [
+        "Breeding"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-card-champ.png"
+    },
+    {
+      "id": "bubble-yellow-petting-the-rift",
+      "name": "Petting The Rift",
+      "category": "Yellow",
+      "description": "+{15 × level ÷ (50 + level)}% Shiny Mob Chance for every new Rift level you reach. Go find the Rift Ripper, above the Octodars in World 4.",
+      "materials": [
+        "Blobfish"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-petting-the-rift.png"
+    },
+    {
+      "id": "bubble-yellow-boaty-bubble",
+      "name": "Boaty Bubble",
+      "category": "Yellow",
+      "description": "+{135 × level ÷ (70 + level)}% Sailing Speed for all boats",
+      "materials": [
+        "Bits"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-boaty-bubble.png"
+    },
+    {
+      "id": "bubble-yellow-big-p",
+      "name": "Big P",
+      "category": "Yellow",
+      "description": "{1 + 0.5 × level ÷ (60 + level)}x higher bonus than displayed from the Minor Link bonus of the deity you're linked to in Divinity. AKA bigger god passive!",
+      "materials": [],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-big-p.png"
+    },
+    {
+      "id": "bubble-yellow-bit-by-bit",
+      "name": "Bit By Bit",
+      "category": "Yellow",
+      "description": "+{50 × level ÷ (70 + level)}% more bits earned in gaming per plant found, as shown in the Log Book found in the top right of the gaming garden!",
+      "materials": [
+        "Dandielogs"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-bit-by-bit.png"
+    },
+    {
+      "id": "bubble-yellow-gifts-abound",
+      "name": "Gifts Abound",
+      "category": "Yellow",
+      "description": "+{40 × level ÷ (60 + level)}% chance to not use up Divinity points when offering a gift!",
+      "materials": [
+        "Dust Mote"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-gifts-abound.png"
+    },
+    {
+      "id": "bubble-yellow-atom-split",
+      "name": "Atom Split",
+      "category": "Yellow",
+      "description": "+{14 × level ÷ (40 + level)}% lower particle cost for upgrading all atoms",
+      "materials": [
+        "Mongo Worm Slices"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-atom-split.png"
+    },
+    {
+      "id": "bubble-yellow-cropius-mapper",
+      "name": "Cropius Mapper",
+      "category": "Yellow",
+      "description": "+{5 × level ÷ (70 + level)}% Crop Evolution chance for EVERY map you unlock in world 6, across all characters!",
+      "materials": [
+        "Wooden Aortic Mass"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-cropius-mapper.png"
+    },
+    {
+      "id": "bubble-yellow-essence-boost",
+      "name": "Essence Boost",
+      "category": "Yellow",
+      "description": "+{50 × level ÷ (60 + level)}% Yellow Essence Gain. This bonus doesn't increase based on anything!",
+      "materials": [
+        "Ladybug"
+      ],
+      "liquid": "Trench Seawater",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-essence-boost.png"
+    },
+    {
+      "id": "bubble-yellow-hinge-buster",
+      "name": "Hinge Buster",
+      "category": "Yellow",
+      "description": "Your ninja twins do +{100 × level ÷ (70 + level)}% more damage to doors! Knock knock, let 'em in, let 'em in!",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-hinge-buster.png"
+    },
+    {
+      "id": "bubble-yellow-ninja-looter",
+      "name": "Ninja Looter",
+      "category": "Yellow",
+      "description": "{1 + 0.3 × level ÷ (60 + level)}x Item Find chance for your ninja twin while sneaking!",
+      "materials": [],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-ninja-looter.png"
+    },
+    {
+      "id": "bubble-yellow-lo-cost-mo-jade",
+      "name": "Lo Cost Mo Jade",
+      "category": "Yellow",
+      "description": "The Jade Cost of 'Currency Conduit' scales {99 × level ÷ (40 + level)}% slower, making it cheaper, allowing you to buy it more and get more JADE!",
+      "materials": [
+        "Royal Yolk"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-lo-cost-mo-jade.png"
+    },
+    {
+      "id": "bubble-yellow-faster-nrg",
+      "name": "Faster Nrg",
+      "category": "Yellow",
+      "description": "+{20 × level ÷ (100 + level)}% faster Stamina Regeneration for Spelunking. Delve fast, delve often.",
+      "materials": [
+        "Seaweed Logs"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-faster-nrg.png"
+    },
+    {
+      "id": "bubble-yellow-kattle-da-goat",
+      "name": "Kattle Da Goat",
+      "category": "Yellow",
+      "description": "Kattlekruk, who took literally 2.5yrs after being released to let you have his bonus, now gives +{40 × level ÷ (300 + level)}% more Bubble LVs per day.",
+      "materials": [
+        "Sheetmetal",
+        "Sheetmetal (page does not exist)"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-kattle-da-goat.png"
+    },
+    {
+      "id": "bubble-yellow-codfrey-rulz-ok",
+      "name": "Codfrey Rulz Ok",
+      "category": "Yellow",
+      "description": "+{5 × level ÷ (500 + level)}% higher Gallery Bonus Multi. This boosts the bonuses from both Trophies and Nametags, incase you didn't know.",
+      "materials": [
+        "Popcorn",
+        "Popcorn (page does not exist)"
+      ],
+      "liquid": "Toxic Mercury",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Kazam_Cauldron",
+      "image": "bubble-yellow-codfrey-rulz-ok.png"
+    }
+  ],
+  "vials": [
+    {
+      "id": "vial-copper-corona",
+      "name": "Copper Corona",
+      "category": "Vials",
+      "description": "Orange bubble cauldron brew speed is increased by +{3 per level}%",
+      "materials": [
+        "Copper Ore"
+      ],
+      "liquid": "Water Droplets",
+      "score": "1",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-copper-corona.png"
+    },
+    {
+      "id": "vial-sippy-splinters",
+      "name": "Sippy Splinters",
+      "category": "Vials",
+      "description": "Green bubble cauldron brew speed is increased by +{3 per level}%",
+      "materials": [
+        "Oak Logs"
+      ],
+      "liquid": "Water Droplets",
+      "score": "10",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-sippy-splinters.png"
+    },
+    {
+      "id": "vial-mushroom-soup",
+      "name": "Mushroom Soup",
+      "category": "Vials",
+      "description": "Yellow cauldron brew speed is increased by +{3 per level}%",
+      "materials": [
+        "Spore Cap"
+      ],
+      "liquid": "Water Droplets",
+      "score": "20",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-mushroom-soup.png"
+    },
+    {
+      "id": "vial-spool-sprite",
+      "name": "Spool Sprite",
+      "category": "Vials",
+      "description": "Purple cauldron brew speed is increased by +{3 per level}%",
+      "materials": [
+        "Thread"
+      ],
+      "liquid": "Water Droplets",
+      "score": "30",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-spool-sprite.png"
+    },
+    {
+      "id": "vial-barium-mixture",
+      "name": "Barium Mixture",
+      "category": "Vials",
+      "description": "+{3 per level} Water Droplet max capacity. Thats the 1st liquid type in Alchemy, btw.",
+      "materials": [
+        "Copper Bar"
+      ],
+      "liquid": "Water Droplets",
+      "score": "40",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-barium-mixture.png"
+    },
+    {
+      "id": "vial-dieter-drink",
+      "name": "Dieter Drink",
+      "category": "Vials",
+      "description": "Monsters drop +{1 per level}% more money.",
+      "materials": [
+        "Bean Slices"
+      ],
+      "liquid": "Water Droplets",
+      "score": "40",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-dieter-drink.png"
+    },
+    {
+      "id": "vial-skinny-0-cal-note-applies-to-whole-stack-at-time-a-stack-of-6-will-count-for-12-or-6-no-in-between-so-deposit-individually-if-you-wish-to-reduce-variance",
+      "name": "Skinny 0 Cal(Note: Applies to whole stack at time (a stack of 6 will count for 12 or 6, no in-between), so deposit individually if you wish to reduce variance.)",
+      "category": "Vials",
+      "description": "+{2.5 per level}% chance to get double points when depositing statues. So like... if you deposit one statue, it might count as one! Or two.(Note: Applies to whole stack at time (a stack of 6 will count for 12 or 6, no in-between), so deposit individually if you wish to reduce variance.)",
+      "materials": [
+        "Snake Skin"
+      ],
+      "liquid": "Water Droplets",
+      "score": "60",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-skinny-0-cal-note-applies-to-whole-stack-at-time-a-stack-of-6-will-count-for-12-or-6-no-in-between-so-deposit-individually-if-you-wish-to-reduce-variance.png"
+    },
+    {
+      "id": "vial-thumb-pow",
+      "name": "Thumb Pow",
+      "category": "Vials",
+      "description": "When converting Skill EXP into Class EXP using the 'EXP CONVERTER' star talent, you'll get {1 per level}% more Class EXP than you usually do.",
+      "materials": [
+        "Trusty Nails"
+      ],
+      "liquid": "Water Droplets",
+      "score": "50",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-thumb-pow.png"
+    },
+    {
+      "id": "vial-jungle-juice",
+      "name": "Jungle Juice",
+      "category": "Vials",
+      "description": "+{1 per level}% liquid regen rate for all liquid cauldrons. Yes, even the secret one!",
+      "materials": [
+        "Jungle Logs"
+      ],
+      "liquid": "Water Droplets",
+      "score": "60",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-jungle-juice.png"
+    },
+    {
+      "id": "vial-barley-brew",
+      "name": "Barley Brew",
+      "category": "Vials",
+      "description": "Alchemy bubble upgrade costs are {1 per level}% lower for all bubbles! Even the giraffe bubbles that look strangely like elephants!",
+      "materials": [
+        "Iron Bar"
+      ],
+      "liquid": "Water Droplets",
+      "score": "65",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-barley-brew.png"
+    },
+    {
+      "id": "vial-anearful",
+      "name": "Anearful",
+      "category": "Vials",
+      "description": "+{2 per level}% Card drop rate. Even works offline, just like it always has! What do you mean this used to say something different...?",
+      "materials": [
+        "Glublin Ear"
+      ],
+      "liquid": "Water Droplets",
+      "score": "70",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-anearful.png"
+    },
+    {
+      "id": "vial-tea-with-pea",
+      "name": "Tea With Pea",
+      "category": "Vials",
+      "description": "+{3 per level} Liquid Nitrogen max capacity. Thats the 2nd liquid type in Alchemy, btw.",
+      "materials": [
+        "Potty Rolls"
+      ],
+      "liquid": "Water Droplets",
+      "score": "75",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-tea-with-pea.png"
+    },
+    {
+      "id": "vial-gold-guzzle",
+      "name": "Gold Guzzle",
+      "category": "Vials",
+      "description": "+{1 per level}% Shop sell price.",
+      "materials": [
+        "Gold Ore"
+      ],
+      "liquid": "Water Droplets",
+      "score": "83",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-gold-guzzle.png"
+    },
+    {
+      "id": "vial-ramificoction",
+      "name": "Ramificoction",
+      "category": "Vials",
+      "description": "+{1 per level} Talent Points for Tab 1. Shout out to that 1 person who'll make it this far without knowing what talents are, you're my hero!",
+      "materials": [
+        "Bullfrog Horn"
+      ],
+      "liquid": "Water Droplets",
+      "score": "84",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-ramificoction.png"
+    },
+    {
+      "id": "vial-seawater",
+      "name": "Seawater",
+      "category": "Vials",
+      "description": "+{1 per level}% chance for 1 kill to count for 2 when trying to open new portals, but only while actively playing. One, two, buckle my shoe.",
+      "materials": [
+        "Goldfish"
+      ],
+      "liquid": "Water Droplets",
+      "score": "87",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-seawater.png"
+    },
+    {
+      "id": "vial-tail-time",
+      "name": "Tail Time",
+      "category": "Vials",
+      "description": "+{0.5 per level} Weapon Power. This is gonna be OP in later worlds I can already tell.",
+      "materials": [
+        "Rats Tail"
+      ],
+      "liquid": "Water Droplets",
+      "score": "91",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-tail-time.png"
+    },
+    {
+      "id": "vial-fly-in-my-drink",
+      "name": "Fly In My Drink",
+      "category": "Vials",
+      "description": "Eww go get me another one, I can't drink this! ...what, why are you looking at me like that? OH right, uh, this gives +{3 per level} base Accuracy.",
+      "materials": [
+        "Fly"
+      ],
+      "liquid": "Water Droplets",
+      "score": "87",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-fly-in-my-drink.png"
+    },
+    {
+      "id": "vial-mimicraught",
+      "name": "Mimicraught",
+      "category": "Vials",
+      "description": "+{1 per level}% EXP from monsters. Sorry, I know this is a lame bonus. Send me an email if you want me change it to +{1 per level}% NPC dialogue talking speed.",
+      "materials": [
+        "Megalodon Tooth"
+      ],
+      "liquid": "Water Droplets",
+      "score": "90",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-mimicraught.png"
+    },
+    {
+      "id": "vial-blue-flav",
+      "name": "Blue Flav",
+      "category": "Vials",
+      "description": "-{30 × level ÷ (7 + level)}% material cost for stamps. You know how it's hard to increase stamps max levels? Well this kinda makes that a bit less factual!",
+      "materials": [
+        "Platinum Ore"
+      ],
+      "liquid": "Water Droplets",
+      "score": "93",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-blue-flav.png"
+    },
+    {
+      "id": "vial-slug-slurp",
+      "name": "Slug Slurp",
+      "category": "Vials",
+      "description": "+{2 per level} Post Office Box Points for every character, and easily the best bonus in the game. A box will never abandon you!",
+      "materials": [
+        "Hermit Can"
+      ],
+      "liquid": "Water Droplets",
+      "score": "89",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-slug-slurp.png"
+    },
+    {
+      "id": "vial-pickle-jar",
+      "name": "Pickle Jar",
+      "category": "Vials",
+      "description": "+{50 per level}% Nothing. Absolutely nothing, now and forever. It's a darn pickle, what were you expecting?",
+      "materials": [
+        "BobJoePickle"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-pickle-jar.png"
+    },
+    {
+      "id": "vial-fur-refresher",
+      "name": "Fur Refresher",
+      "category": "Vials",
+      "description": "+{2 per level}% higher Shiny Critter chance. This is a multiplier, so +1% from this vial means 1.01x, so 5% shiny chance would go to 5.05%.",
+      "materials": [
+        "Floof Ploof"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "75",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-fur-refresher.png"
+    },
+    {
+      "id": "vial-sippy-soul",
+      "name": "Sippy Soul",
+      "category": "Vials",
+      "description": "+{1 per level} Talent Points for Tab 2.",
+      "materials": [
+        "Forest Soul"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "75",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-sippy-soul.png"
+    },
+    {
+      "id": "vial-crab-juice",
+      "name": "Crab Juice",
+      "category": "Vials",
+      "description": "+{4 per level} Starting points in Worship Tower Defence. Of course, a true balloon monkey wouldn't accept handouts like this.",
+      "materials": [
+        "Crabbo"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "80",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-crab-juice.png"
+    },
+    {
+      "id": "vial-void-vial",
+      "name": "Void Vial",
+      "category": "Vials",
+      "description": "+{1 per level}% Mining Efficiency.",
+      "materials": [
+        "Void Ore"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "80",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-void-vial.png"
+    },
+    {
+      "id": "vial-red-malt",
+      "name": "Red Malt",
+      "category": "Vials",
+      "description": "+{1 per level}% Refinery Cycle Speed. I just want to see you squirm a bit more as you decide where to spend your precious salts hahahaha!!",
+      "materials": [
+        "Redox Salts"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "85",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-red-malt.png"
+    },
+    {
+      "id": "vial-ew-gross-gross",
+      "name": "Ew Gross Gross",
+      "category": "Vials",
+      "description": "+{1 per level}% Catching Efficiency.",
+      "materials": [
+        "Mosquisnow"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "86",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-ew-gross-gross.png"
+    },
+    {
+      "id": "vial-the-spanish-sahara",
+      "name": "The Spanish Sahara",
+      "category": "Vials",
+      "description": "+{1 per level}% Choppin Efficiency.",
+      "materials": [
+        "Tundra Logs"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "87",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-the-spanish-sahara.png"
+    },
+    {
+      "id": "vial-poison-tincture-it-will-always-give-less-then-if-you-manually-collected-the-traps-though",
+      "name": "Poison Tincture[It will always give less then if you manually collected the traps though.]",
+      "category": "Vials",
+      "description": "Eagle Eye Trap-O-Vision gives +{3 per level}% more critters.[It will always give less then if you manually collected the traps though.]",
+      "materials": [
+        "Poison Froge"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "95",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-poison-tincture-it-will-always-give-less-then-if-you-manually-collected-the-traps-though.png"
+    },
+    {
+      "id": "vial-etruscan-lager",
+      "name": "Etruscan Lager",
+      "category": "Vials",
+      "description": "+{1 per level}% Fishing Efficiency.",
+      "materials": [
+        "Mamooth Tusk"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "88",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-etruscan-lager.png"
+    },
+    {
+      "id": "vial-chonker-chug",
+      "name": "Chonker Chug",
+      "category": "Vials",
+      "description": "+{1 per level}% Talent Book Library checkout speed.",
+      "materials": [
+        "Dune Soul"
+      ],
+      "liquid": "Liquid Nitrogen",
+      "score": "90",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-chonker-chug.png"
+    },
+    {
+      "id": "vial-bubonic-burp",
+      "name": "Bubonic Burp",
+      "category": "Vials",
+      "description": "+{1 per level} Cog Inventory spaces. DONT PANIC!!! I KNOW ITS ALARMING THAT A VIAL FINALLY GIVES A USEFUL BONUS, BUT STAY CALM!",
+      "materials": [
+        "Mousey"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "91",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-bubonic-burp.png"
+    },
+    {
+      "id": "vial-visible-ink",
+      "name": "Visible Ink",
+      "category": "Vials",
+      "description": "+{1 per level}% Construction Exp gain.",
+      "materials": [
+        "Pen"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "93",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-visible-ink.png"
+    },
+    {
+      "id": "vial-orange-malt",
+      "name": "Orange Malt",
+      "category": "Vials",
+      "description": "+{5 per level}% higher Shiny Critter chance. This stacks with the shiny chance from the Fur Refresher vial. You see, they have the same shaped vial.",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "95",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-orange-malt.png"
+    },
+    {
+      "id": "vial-snow-slurry",
+      "name": "Snow Slurry",
+      "category": "Vials",
+      "description": "+{0.5 per level}% Printer sample size. My my there are a lot of these 'sample size' bonuses in the game... too many...",
+      "materials": [
+        "Snow Ball"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "96",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-snow-slurry.png"
+    },
+    {
+      "id": "vial-slowergy-drink",
+      "name": "Slowergy Drink",
+      "category": "Vials",
+      "description": "+{1 per level}% Base Multikill per Multikill Tier for all worlds. Stack them skulls!",
+      "materials": [
+        "Frigid Soul"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "97",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-slowergy-drink.png"
+    },
+    {
+      "id": "vial-sippy-cup",
+      "name": "Sippy Cup",
+      "category": "Vials",
+      "description": "+{1 per level}% Cog production speed.",
+      "materials": [
+        "Sippy Straw"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "97",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-sippy-cup.png"
+    },
+    {
+      "id": "vial-bunny-brew",
+      "name": "Bunny Brew",
+      "category": "Vials",
+      "description": "+{1 per level} Talent Points for Tab 3.",
+      "materials": [
+        "Bunny"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "98",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-bunny-brew.png"
+    },
+    {
+      "id": "vial-40-40-purity",
+      "name": "40-40 Purity",
+      "category": "Vials",
+      "description": "+{1 per level} Trench Seawater max capacity. Thats the 3rd liquid type in Alchemy, btw.",
+      "materials": [
+        "Contact Lense"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "98",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-40-40-purity.png"
+    },
+    {
+      "id": "vial-shaved-ice",
+      "name": "Shaved Ice",
+      "category": "Vials",
+      "description": "+{1 per level}% base Giant Monster spawn rate.",
+      "materials": [
+        "Purple Salt"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-shaved-ice.png"
+    },
+    {
+      "id": "vial-goosey-glug",
+      "name": "Goosey Glug",
+      "category": "Vials",
+      "description": "+{1 per level} base critter per trap. This is a sHONKingly good bonus, the aren't many others of its kind!",
+      "materials": [
+        "Honker"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-goosey-glug.png"
+    },
+    {
+      "id": "vial-ball-pickle-jar",
+      "name": "Ball Pickle Jar",
+      "category": "Vials",
+      "description": "+{25 per level}% arcade ball gain rate, and those are balls blessed by Balljoepickle himself, so you know they're extra lucky!",
+      "materials": [
+        "BallJoePickle"
+      ],
+      "liquid": "Water Droplets",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-ball-pickle-jar.png"
+    },
+    {
+      "id": "vial-capachino",
+      "name": "Capachino",
+      "category": "Vials",
+      "description": "+{4 per level}% Breeding EXP gain",
+      "materials": [
+        "Purple Mush Cap"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-capachino.png"
+    },
+    {
+      "id": "vial-donut-drink",
+      "name": "Donut Drink",
+      "category": "Vials",
+      "description": "+{5 per level}% Chance to breed a new pet. Multiplicative, so +5% here would change a 1 in 100 to 1 in 95 chance.",
+      "materials": [
+        "Half Eaten Donut"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-donut-drink.png"
+    },
+    {
+      "id": "vial-long-island-tea",
+      "name": "Long Island Tea",
+      "category": "Vials",
+      "description": "+{6 per level}% Meal Cooking Speed",
+      "materials": [
+        "Sand Shark"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-long-island-tea.png"
+    },
+    {
+      "id": "vial-spook-pint",
+      "name": "Spook Pint",
+      "category": "Vials",
+      "description": "+{5 per level}% New Recipe Cooking Speed",
+      "materials": [
+        "Squishy Soul"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-spook-pint.png"
+    },
+    {
+      "id": "vial-calcium-carbonate",
+      "name": "Calcium Carbonate",
+      "category": "Vials",
+      "description": "+{11 per level} Starting Worship Pts.",
+      "materials": [
+        "Tongue Bone"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-calcium-carbonate.png"
+    },
+    {
+      "id": "vial-bloat-draft",
+      "name": "Bloat Draft",
+      "category": "Vials",
+      "description": "+{3 per level}% Lab EXP gain. Strange, you'd think someone dumb enough to drink a bloated blobfish drink wouldn't get bonus lab exp at all...",
+      "materials": [
+        "Blobfish"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-bloat-draft.png"
+    },
+    {
+      "id": "vial-choco-milkshake",
+      "name": "Choco Milkshake",
+      "category": "Vials",
+      "description": "-{50 × level ÷ (7 + level)}% Kitchen Upgrading Cost.",
+      "materials": [
+        "Crumpled Wrapper"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-choco-milkshake.png"
+    },
+    {
+      "id": "vial-pearl-seltzer",
+      "name": "Pearl Seltzer",
+      "category": "Vials",
+      "description": "+{0.5 per level}% All Stats. If you don't know what all stats means by now, you've prolly got bigger problems than not knowing what all stats means.",
+      "materials": [
+        "Pearler Shell"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-pearl-seltzer.png"
+    },
+    {
+      "id": "vial-krakenade",
+      "name": "Krakenade",
+      "category": "Vials",
+      "description": "+{1 per level} Weapon Power. Unleash the kraken...",
+      "materials": [
+        "Kraken"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-krakenade.png"
+    },
+    {
+      "id": "vial-electrolyte",
+      "name": "Electrolyte",
+      "category": "Vials",
+      "description": "+{2 per level}% Mob Team Damage",
+      "materials": [
+        "Condensed Zap"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-electrolyte.png"
+    },
+    {
+      "id": "vial-ash-agua",
+      "name": "Ash Agua",
+      "category": "Vials",
+      "description": "+{2 per level} Talent Points for Tab 4",
+      "materials": [
+        "Suggma Ashes"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-ash-agua.png"
+    },
+    {
+      "id": "vial-maple-syrup",
+      "name": "Maple Syrup",
+      "category": "Vials",
+      "description": "+{2 per level}% Divinity EXP. Maple syrup helps you keep calm and meditate with the divine... No wonder those Canadians are so nice!",
+      "materials": [
+        "Maple Logs"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-maple-syrup.png"
+    },
+    {
+      "id": "vial-hampter-drippy",
+      "name": "Hampter Drippy",
+      "category": "Vials",
+      "description": "+{2 per level}% Sailing EXP gain. Doesn't help level up captains, only yourself. So yea, I'm basically saying you're a crappy captain lol",
+      "materials": [
+        "Hampter"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-hampter-drippy.png"
+    },
+    {
+      "id": "vial-dreadnog",
+      "name": "Dreadnog",
+      "category": "Vials",
+      "description": "+{2 per level}% Cooking Speed for meals. No, MEALS, not meel, dont cook him!! Stop!! STOP!!!!",
+      "materials": [
+        "Dreadlo Bar"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-dreadnog.png"
+    },
+    {
+      "id": "vial-dusted-drink",
+      "name": "Dusted Drink",
+      "category": "Vials",
+      "description": "+{2 per level}% Gaming EXP. Cool.",
+      "materials": [
+        "Dust Mote"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-dusted-drink.png"
+    },
+    {
+      "id": "vial-oj-jooce",
+      "name": "Oj Jooce",
+      "category": "Vials",
+      "description": "+{2 per level}% Sailing Speed. If only there was a way to also lower the minimum sailing time... I'm sure you'll find it eventually...",
+      "materials": [
+        "Orange Slice"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-oj-jooce.png"
+    },
+    {
+      "id": "vial-oozie-ooblek",
+      "name": "Oozie Ooblek",
+      "category": "Vials",
+      "description": "+{2 per level}% Bits gained in Gaming. Cool.",
+      "materials": [
+        "Oozie Soul"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-oozie-ooblek.png"
+    },
+    {
+      "id": "vial-venison-malt",
+      "name": "Venison Malt",
+      "category": "Vials",
+      "description": "-{2 per level}% material cost for stamps. Have at it endgamers!",
+      "materials": [
+        "Mongo Worm Slices"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-venison-malt.png"
+    },
+    {
+      "id": "vial-marble-mocha",
+      "name": "Marble Mocha",
+      "category": "Vials",
+      "description": "+{5 per level}% Faster Equinox Bar Fill Rate",
+      "materials": [
+        "Marble Ore"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-marble-mocha.png"
+    },
+    {
+      "id": "vial-willow-sippy",
+      "name": "Willow Sippy",
+      "category": "Vials",
+      "description": "+{4 per level}% Faster Sigil Charge Rate",
+      "materials": [
+        "Willow Logs"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-willow-sippy.png"
+    },
+    {
+      "id": "vial-shinyfin-stew",
+      "name": "Shinyfin Stew",
+      "category": "Vials",
+      "description": "+{7 per level}% Construction Build Rate, so you can hit all those boosted max levels you keep unlocking",
+      "materials": [
+        "Equinox Fish"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-shinyfin-stew.png"
+    },
+    {
+      "id": "vial-dreamy-drink",
+      "name": "Dreamy Drink",
+      "category": "Vials",
+      "description": "Shrines charge +{3.5 per level}% faster, so this way they charge faster, compared to like if bonus this wasn't oven you of out hot eat the food.",
+      "materials": [
+        "Dream Particulate"
+      ],
+      "liquid": "Trench Seawater",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-dreamy-drink.png"
+    },
+    {
+      "id": "vial-ricecakorade",
+      "name": "Ricecakorade",
+      "category": "Vials",
+      "description": "+{2 per level}% Farming Speed, so the plants grow faster. Makes sense, plants do get energy from the dumbest things...",
+      "materials": [
+        "Rice Cake"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-ricecakorade.png"
+    },
+    {
+      "id": "vial-ladybug-serum",
+      "name": "Ladybug Serum",
+      "category": "Vials",
+      "description": "+{4 per level}% White Essence gain, and before you make an angry rant, male ladybugs were also used to flavor this vial!",
+      "materials": [
+        "Ladybug"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-ladybug-serum.png"
+    },
+    {
+      "id": "vial-flavorgil",
+      "name": "Flavorgil",
+      "category": "Vials",
+      "description": "+{7 per level}% Farming Crop Evolution chance. I guess like, the fishbits mutate with the crops? Idk I'm not a planterman.",
+      "materials": [
+        "Caulifish"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-flavorgil.png"
+    },
+    {
+      "id": "vial-greenleaf-tea",
+      "name": "Greenleaf Tea",
+      "category": "Vials",
+      "description": "+{1.5 per level}% Ninja Untying rate. I wonder if bomb diffusers drink tea before going to work?",
+      "materials": [
+        "Leafy Branch"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-greenleaf-tea.png"
+    },
+    {
+      "id": "vial-firefly-grog",
+      "name": "Firefly Grog",
+      "category": "Vials",
+      "description": "+{5 per level}% Cooking Speed, but multiplicative so it stacks big time with the other 892,314 cooking bonuses you have!",
+      "materials": [
+        "Firefly"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-firefly-grog.png"
+    },
+    {
+      "id": "vial-dabar-special",
+      "name": "Dabar Special",
+      "category": "Vials",
+      "description": "+{4 per level}% Total Skill efficiency, but not multiplicative so that it drowns in the sea of bonuses you already have.",
+      "materials": [
+        "Godshard Bar"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-dabar-special.png"
+    },
+    {
+      "id": "vial-refreshment",
+      "name": "Refreshment",
+      "category": "Vials",
+      "description": "+{2 per level}% Sneaking EXP gain. Something about it makes you feel light on your feet, as if u just wanna fly...",
+      "materials": [
+        "Breezy Soul"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-refreshment.png"
+    },
+    {
+      "id": "vial-gibbed-drink",
+      "name": "Gibbed Drink",
+      "category": "Vials",
+      "description": "+{3.5 per level}% Summoning EXP gain. No, the horn doesn't contribute to the flavor, just the fleshy bits inside.",
+      "materials": [
+        "Eviscerated Chunk"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-gibbed-drink.png"
+    },
+    {
+      "id": "vial-ded-sap",
+      "name": "Ded Sap",
+      "category": "Vials",
+      "description": "+{3.5 per level}% Farming EXP gain, but dont drink too much since Eucalyptus oil is toxic IRL no joke fr fr search it or just take my word.",
+      "materials": [
+        "Effervescent Logs"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-ded-sap.png"
+    },
+    {
+      "id": "vial-royale-cola",
+      "name": "Royale Cola",
+      "category": "Vials",
+      "description": "+{3.5 per level}% Jade Gain in Sneaking. Congratulations btw on trekking through World 6 like that, what a journey!",
+      "materials": [
+        "Royal Headpiece"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-royale-cola.png"
+    },
+    {
+      "id": "vial-turtle-tisane",
+      "name": "Turtle Tisane",
+      "category": "Vials",
+      "description": "+{4 per level}% Artifact find chance, Sigil SPD, Cooking SPD, and Construction Build rate. All MULTIPLICATIVE! A very special vial indeed...",
+      "materials": [
+        "Tuttle"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-turtle-tisane.png"
+    },
+    {
+      "id": "vial-chapter-chug",
+      "name": "Chapter Chug",
+      "category": "Vials",
+      "description": "+{1 per level}% Total Damage MULTIPLIER! Yesss multi yeeeesss I know how it is I'm chill with it",
+      "materials": [
+        "Chapter One 'The Fear Within'"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-chapter-chug.png"
+    },
+    {
+      "id": "vial-sippy-seaweed",
+      "name": "Sippy Seaweed",
+      "category": "Vials",
+      "description": "+{0.5 per level}% faster Spelunking Speed... like, for finding chapter pages and leveling up!",
+      "materials": [
+        "Seaweed Logs"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-sippy-seaweed.png"
+    },
+    {
+      "id": "vial-wriggle-water",
+      "name": "Wriggle Water",
+      "category": "Vials",
+      "description": "+{1 per level}% Spelunking Amber gain",
+      "materials": [
+        "Earl Tail"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-wriggle-water.png"
+    },
+    {
+      "id": "vial-rocky-boba",
+      "name": "Rocky Boba",
+      "category": "Vials",
+      "description": "+{10 per level}% Gaming Bits multiplier! Wait, bits? Gaming?? That's not very World 7 of you mister Prehistrium, not very W7 of you at all...",
+      "materials": [
+        "Prehistrium Ore"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-rocky-boba.png"
+    },
+    {
+      "id": "vial-octosoda",
+      "name": "Octosoda",
+      "category": "Vials",
+      "description": "+{0.2 per level}% AFK Gains rate for Spelunking",
+      "materials": [
+        "Deepsea Soul"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-octosoda.png"
+    },
+    {
+      "id": "vial-paper-pint",
+      "name": "Paper Pint",
+      "category": "Vials",
+      "description": "+{1 per level}% extra Masterclass drops, specifically DB's Bones, WW's Dust, and AC's Tachyons! We love our acronyms don't we!",
+      "materials": [
+        "Chapter Three 'This is Gospel'"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-paper-pint.png"
+    },
+    {
+      "id": "vial-scale-on-ice",
+      "name": "Scale On Ice",
+      "category": "Vials",
+      "description": "+{0.1 per level}% daily Coral for the Coral Reef! I'm a bit of a miserly vial, so you'll be lucky to get even a few percent from me!",
+      "materials": [
+        "Scaled Fragment"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-scale-on-ice.png"
+    },
+    {
+      "id": "vial-trash-drank",
+      "name": "Trash Drank",
+      "category": "Vials",
+      "description": "+{2 per level}% Spelunking Efficiency, so you can find more chapter pages and help solve the illiteracy problem that plagues our community!",
+      "materials": [
+        "Litterbug"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-trash-drank.png"
+    },
+    {
+      "id": "vial-crabomayse",
+      "name": "Crabomayse",
+      "category": "Vials",
+      "description": "+{0.5 per level}% Class EXP gain MULTIPLIER! What? No, don't thank Lava, thank ME!!! I'm the one giving you my bonus!",
+      "materials": [
+        "Guardian Mace"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-crabomayse.png"
+    },
+    {
+      "id": "vial-shipinabottle",
+      "name": "Shipinabottle",
+      "category": "Vials",
+      "description": "+{0.1 per level}% Drop Rate MULTIPLIER! It's golden and pirate themed, of course it gives DR!",
+      "materials": [
+        "Pirate Ship Figurine"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-shipinabottle.png"
+    },
+    {
+      "id": "vial-canteen-read",
+      "name": "Canteen Read",
+      "category": "Vials",
+      "description": "+{0.2 per level}% extra Cooking Mastery EXP gain!",
+      "materials": [
+        "Chapter Six 'Kelp Primeval'"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-canteen-read.png"
+    },
+    {
+      "id": "vial-spiked-drink",
+      "name": "Spiked Drink",
+      "category": "Vials",
+      "description": "+{0.2 per level}% Hourly Lumi Gains at the Menagerie!",
+      "materials": [
+        "Magmaspike"
+      ],
+      "liquid": "Toxic Mercury",
+      "score": "99",
+      "sourceUrl": "https://idleon.wiki/wiki/Alchemy/Vials",
+      "image": "vial-spiked-drink.png"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "building-3d-printer",
+      "name": "3D Printer",
+      "category": "Buildings",
+      "description": "Using the new Star Talent (on the 2nd tab of Star Talents), you can collect samples to start printing resources!",
+      "materials": [
+        "Redox Salts"
+      ],
+      "maxLevel": 10,
+      "cost": "Redox Salts · Base Cost: 3 · Cost To Max: 165",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#3D_Printer",
+      "image": "building-3d-printer.png"
+    },
+    {
+      "id": "building-talent-book-library",
+      "name": "Talent Book Library",
+      "category": "Buildings",
+      "description": "Relive your youth by checking out books, and further relive your youth by never returning them! Instead, use them to boost your talent max levels.",
+      "materials": [
+        "Redox Salts"
+      ],
+      "maxLevel": 101,
+      "cost": "Redox Salts · Base Cost: 6 · Cost To Max: 31 K  · Cost for 100 More Levels: 90.9 K · Total: 122 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Talent_Book_Library",
+      "image": "building-talent-book-library.png"
+    },
+    {
+      "id": "building-death-note",
+      "name": "Death Note",
+      "category": "Buildings",
+      "description": "Defeat TONS of monsters to boost your Multikill Rate for each world. Upgrading this tower also boosts your base Multikill Bonus in all worlds.",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "maxLevel": 51,
+      "cost": "Explosive Salts · Base Cost: 10 · Cost To Max: 13.3 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Death_Note",
+      "image": "building-death-note.png"
+    },
+    {
+      "id": "building-salt-lick",
+      "name": "Salt Lick",
+      "category": "Buildings",
+      "description": "Spend refinery salts and other World 3 Resources in return for bonuses from the hungry blobulytes!",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "maxLevel": 10,
+      "cost": "Explosive Salts · Base Cost: 20 · Cost To Max: 1.1 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Salt_Lick",
+      "image": "building-salt-lick.png"
+    },
+    {
+      "id": "building-chest-space",
+      "name": "Chest Space",
+      "category": "Buildings",
+      "description": "Just gives more Storage Chest slots, straight up. I gotchu dawg, yeh. (Passive Upgrade)",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "maxLevel": 25,
+      "cost": "Explosive Salts · Base Cost: 25 · Cost To Max: 8.13 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Chest_Space",
+      "image": "building-chest-space.png"
+    },
+    {
+      "id": "building-cost-cruncher",
+      "name": "Cost Cruncher",
+      "category": "Buildings",
+      "description": "Reduces the resource costs of upgrading buildings. Doesn't affect 'building' phase cost (Passive Upgrade)",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "maxLevel": 60,
+      "cost": "Spontaneity Salts · Base Cost: 20 · Cost To Max: 18.9 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Cost_Cruncher",
+      "image": "building-cost-cruncher.png"
+    },
+    {
+      "id": "building-trapper-drone",
+      "name": "Trapper Drone",
+      "category": "Buildings",
+      "description": "Remotely deploy AND collect traps to and from any discovered critter location! Collect-all is based on Hunter's Eagle Eye Talent.",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "maxLevel": 15,
+      "cost": "Spontaneity Salts · Base Cost: 30 · Cost To Max: 3.6 K  · Cost for 35 More Levels: 34.7 K · Total: 38.3 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Trapper_Drone",
+      "image": "building-trapper-drone.png"
+    },
+    {
+      "id": "building-automation-arm",
+      "name": "Automation Arm",
+      "category": "Buildings",
+      "description": "Automate some of the more tedious actions with the flip of a switch! Let the robots do the dirty work!",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "maxLevel": 5,
+      "cost": "Spontaneity Salts · Base Cost: 50 · Cost To Max: 750",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Automation_Arm",
+      "image": "building-automation-arm.png"
+    },
+    {
+      "id": "building-atom-collider",
+      "name": "Atom Collider",
+      "category": "Buildings",
+      "description": "Accelerate enough material to high speeds, and you can create the first physical atoms in this pixellated world!",
+      "materials": [
+        "Nullo Salt"
+      ],
+      "maxLevel": 200,
+      "cost": "Nullo Salt · Base Cost: 10 · Cost To Max: 201 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Atom_Collider",
+      "image": "building-atom-collider.png"
+    },
+    {
+      "id": "building-pulse-mage",
+      "name": "Pulse Mage",
+      "category": "Towers",
+      "description": "Zaps a single nearby monster. Has fast speed, and low damage.",
+      "materials": [
+        "Redox Salts"
+      ],
+      "maxLevel": 50,
+      "cost": "Redox Salts · Base Cost: 2 · Cost To Max: 2.55 K  · Cost for 90 More Levels: 17.2 K · Total: 19.8 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Pulse_Mage",
+      "image": "building-pulse-mage.png"
+    },
+    {
+      "id": "building-fireball-lobber",
+      "name": "Fireball Lobber",
+      "category": "Towers",
+      "description": "Lobs exploding fireballs. Has medium speed, and medium damage.",
+      "materials": [
+        "Redox Salts"
+      ],
+      "maxLevel": 50,
+      "cost": "Redox Salts · Base Cost: 4 · Cost To Max: 5.1 K  · Cost for 90 More Levels: 34.4 K · Total: 39.5 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Fireball_Lobber",
+      "image": "building-fireball-lobber.png"
+    },
+    {
+      "id": "building-boulder-roller",
+      "name": "Boulder Roller",
+      "category": "Towers",
+      "description": "Rolls a boulder forward. Has slow speed, and medium damage, but reliably hits multiple enemies.",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "maxLevel": 50,
+      "cost": "Explosive Salts · Base Cost: 4 · Cost To Max: 5.1 K  · Cost for 90 More Levels: 34.4 K · Total: 39.5 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Boulder_Roller",
+      "image": "building-boulder-roller.png"
+    },
+    {
+      "id": "building-frozone-malone",
+      "name": "Frozone Malone",
+      "category": "Towers",
+      "description": "Casts a wave of freezing snow. Has slow speed, but can stack it's effect with other Freeze Towers.",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "maxLevel": 50,
+      "cost": "Explosive Salts · Base Cost: 7 · Cost To Max: 8.93 K  · Cost for 90 More Levels: 60.2 K · Total: 69.1 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Frozone_Malone",
+      "image": "building-frozone-malone.png"
+    },
+    {
+      "id": "building-stormcaller",
+      "name": "Stormcaller",
+      "category": "Towers",
+      "description": "Smites enemies with lightning Has super slow speed, but high damage.",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "maxLevel": 50,
+      "cost": "Spontaneity Salts · Base Cost: 5 · Cost To Max: 6.38 K  · Cost for 90 More Levels: 43 K · Total: 49.4 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Stormcaller",
+      "image": "building-stormcaller.png"
+    },
+    {
+      "id": "building-party-starter",
+      "name": "Party Starter",
+      "category": "Towers",
+      "description": "Confetti! Has no function other than its Trait Boosts.",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "maxLevel": 50,
+      "cost": "Spontaneity Salts · Base Cost: 9 · Cost To Max: 11.5 K  · Cost for 90 More Levels: 77.4 K · Total: 88.9 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Party_Starter",
+      "image": "building-party-starter.png"
+    },
+    {
+      "id": "building-kraken-cosplayer",
+      "name": "Kraken Cosplayer",
+      "category": "Towers",
+      "description": "Summons eyeball defenders. Has slow speed, and just keeps monsters away.",
+      "materials": [
+        "Dioxide Synthesis"
+      ],
+      "maxLevel": 50,
+      "cost": "Dioxide Synthesis · Base Cost: 7 · Cost To Max: 8.93 K  · Cost for 90 More Levels: 60.2 K · Total: 69.1 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Kraken_Cosplayer",
+      "image": "building-kraken-cosplayer.png"
+    },
+    {
+      "id": "building-poisonic-elder",
+      "name": "Poisonic Elder",
+      "category": "Towers",
+      "description": "Poisons enemies. Has slow speed, but great AoE for hitting large crowds of mobs.",
+      "materials": [
+        "Purple Salt"
+      ],
+      "maxLevel": 50,
+      "cost": "Purple Salt · Base Cost: 10 · Cost To Max: 12.8 K  · Cost for 90 More Levels: 86 K · Total: 98.7 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Poisonic_Elder",
+      "image": "building-poisonic-elder.png"
+    },
+    {
+      "id": "building-voidinator",
+      "name": "Voidinator",
+      "category": "Towers",
+      "description": "Casts a wave of null and void, removing enemy colours.",
+      "materials": [
+        "Nullo Salt"
+      ],
+      "maxLevel": 50,
+      "cost": "Nullo Salt · Base Cost: 20 · Cost To Max: 25.5 K  · Cost for 90 More Levels: 172 K · Total: 198 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Voidinator",
+      "image": "building-voidinator.png"
+    },
+    {
+      "id": "building-woodular-shrine",
+      "name": "Woodular Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases the Total Damage of all characters on the same map. Level it up by claiming AFK Gains on the same map.",
+      "materials": [
+        "Redox Salts"
+      ],
+      "maxLevel": 100,
+      "cost": "Redox Salts · Base Cost: 2 · Cost To Max: 10.1 K  · Cost for 100 More Levels: 30.1 K · Total: 40.2 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Woodular_Shrine",
+      "image": "building-woodular-shrine.png"
+    },
+    {
+      "id": "building-isaccian-shrine",
+      "name": "Isaccian Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases the Max HP and Total Defence of characters on the same map. Level it up by claiming AFK Gains on the same map.",
+      "materials": [
+        "Redox Salts"
+      ],
+      "maxLevel": 100,
+      "cost": "Redox Salts · Base Cost: 5 · Cost To Max: 25.3 K  · Cost for 100 More Levels: 75.3 K · Total: 101 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Isaccian_Shrine",
+      "image": "building-isaccian-shrine.png"
+    },
+    {
+      "id": "building-crystal-shrine",
+      "name": "Crystal Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases Shrine Level Up Rate for all other shrines on the same map. Level it up by claiming AFK Gains on the same map.",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "maxLevel": 100,
+      "cost": "Explosive Salts · Base Cost: 4 · Cost To Max: 20.2 K  · Cost for 100 More Levels: 60.2 K · Total: 80.4 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Crystal_Shrine",
+      "image": "building-crystal-shrine.png"
+    },
+    {
+      "id": "building-pantheon-shrine",
+      "name": "Pantheon Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases the Carry Capacity of all characters on the same map. Level it up by claiming AFK Gains on the same map.",
+      "materials": [
+        "Explosive Salts"
+      ],
+      "maxLevel": 100,
+      "cost": "Explosive Salts · Base Cost: 7 · Cost To Max: 35.4 K  · Cost for 100 More Levels: 106 K · Total: 141 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Pantheon_Shrine",
+      "image": "building-pantheon-shrine.png"
+    },
+    {
+      "id": "building-clover-shrine",
+      "name": "Clover Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases the Drop Rate of all characters on the same map. Level it up by claiming AFK Gains on the same map.",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "maxLevel": 100,
+      "cost": "Spontaneity Salts · Base Cost: 5 · Cost To Max: 25.3 K  · Cost for 100 More Levels: 75.3 K · Total: 101 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Clover_Shrine",
+      "image": "building-clover-shrine.png"
+    },
+    {
+      "id": "building-summereading-shrine",
+      "name": "Summereading Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases all EXP gain for all characters on the same map. Level it up by claiming AFK Gains on the same map.",
+      "materials": [
+        "Spontaneity Salts"
+      ],
+      "maxLevel": 100,
+      "cost": "Spontaneity Salts · Base Cost: 10 · Cost To Max: 50.5 K  · Cost for 100 More Levels: 151 K · Total: 201 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Summereading_Shrine",
+      "image": "building-summereading-shrine.png"
+    },
+    {
+      "id": "building-crescent-shrine",
+      "name": "Crescent Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases Crystal and Giant Spawn chance, and Active EXP gain, of all characters on the same map. U know how to lvl it up lol.",
+      "materials": [
+        "Dioxide Synthesis"
+      ],
+      "maxLevel": 100,
+      "cost": "Dioxide Synthesis · Base Cost: 12 · Cost To Max: 60.6 K  · Cost for 100 More Levels: 181 K · Total: 242 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Crescent_Shrine",
+      "image": "building-crescent-shrine.png"
+    },
+    {
+      "id": "building-undead-shrine",
+      "name": "Undead Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases the Respawn rate of all monsters on the same map.",
+      "materials": [
+        "Purple Salt"
+      ],
+      "maxLevel": 100,
+      "cost": "Purple Salt · Base Cost: 14 · Cost To Max: 70.7 K  · Cost for 100 More Levels: 211 K · Total: 282 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Undead_Shrine",
+      "image": "building-undead-shrine.png"
+    },
+    {
+      "id": "building-primordial-shrine",
+      "name": "Primordial Shrine",
+      "category": "Shrines",
+      "description": "This shrine increases the AFK Gain Rate of all characters on the same map.",
+      "materials": [
+        "Nullo Salt"
+      ],
+      "maxLevel": 100,
+      "cost": "Nullo Salt · Base Cost: 10 · Cost To Max: 50.5 K  · Cost for 100 More Levels: 151 K · Total: 201 K",
+      "sourceUrl": "https://idleon.wiki/wiki/Construction#Primordial_Shrine",
+      "image": "building-primordial-shrine.png"
+    }
+  ],
+  "vialCosts": [
+    {
+      "level": 1,
+      "material": "—",
+      "liquid": "—"
+    },
+    {
+      "level": 2,
+      "material": "100",
+      "liquid": "3"
+    },
+    {
+      "level": 3,
+      "material": "1 K",
+      "liquid": "6"
+    },
+    {
+      "level": 4,
+      "material": "2.5 K",
+      "liquid": "9"
+    },
+    {
+      "level": 5,
+      "material": "10 K",
+      "liquid": "12"
+    },
+    {
+      "level": 6,
+      "material": "50 K",
+      "liquid": "15"
+    },
+    {
+      "level": 7,
+      "material": "100 K",
+      "liquid": "18"
+    },
+    {
+      "level": 8,
+      "material": "500 K",
+      "liquid": "21"
+    },
+    {
+      "level": 9,
+      "material": "1.01 M",
+      "liquid": "24"
+    },
+    {
+      "level": 10,
+      "material": "5 M",
+      "liquid": "27"
+    },
+    {
+      "level": 11,
+      "material": "25 M",
+      "liquid": "30"
+    },
+    {
+      "level": 12,
+      "material": "100 M",
+      "liquid": "33"
+    },
+    {
+      "level": 13,
+      "material": "1 B",
+      "liquid": "36"
+    }
+  ]
+}

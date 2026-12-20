@@ -1,0 +1,18 @@
+.statlayout{display:grid;grid-template-columns:minmax(210px,.8fr) minmax(0,1.7fr);gap:16px;align-items:start}
+.statlist{padding:7px;max-height:65vh;overflow:auto}
+.statlist button{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;width:100%;padding:10px;border-radius:8px}
+.statlist button:hover,.statlist .selectedstat{background:#e7efdf;color:#35533a}
+.statlist b,.statlist small{display:block}.statlist b{font-size:14px}.statlist small{font-size:11px;color:#718173}
+.statdetail{padding:22px}.statdetail h2{font-family:Georgia,serif;font-weight:500;font-size:30px;margin:5px 0}
+.statdetail p{color:#586b5b;font-size:14px}.formula{background:#edf2e7;border:1px solid #d8e3d2;border-radius:10px;padding:13px;margin:16px 0}
+.formula p{margin:5px 0 0;font-family:ui-monospace,monospace;font-size:13px;overflow-wrap:anywhere}
+.calcfields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.calcfields label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:650;color:#526354}
+.calcfields input{min-width:0;border:1px solid #d5ded1;border-radius:8px;padding:8px 10px;background:white}
+.calcresult{display:flex;align-items:center;justify-content:space-between;background:#e4eedc;color:#3b583c;padding:12px;border-radius:9px;margin:14px 0;font-size:13px}
+.calcresult strong{font-size:18px}.tiervalues{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.tiervalues span{border-radius:6px;background:#dfe9d7;padding:4px 7px;font-size:11px}
+.loadmore{margin:16px auto 0}.muted a{color:#496b4e;text-decoration:underline}
+.extraform{border:1px solid #d8e3d2;border-radius:9px;padding:10px 12px}.extraform summary{cursor:pointer;font-weight:700;font-size:14px;color:#405541}
+.extraform .calcfields,.loadout{margin-top:10px}.loadout{display:flex;flex-direction:column;gap:8px;border-top:1px solid #d8e3d2;padding-top:10px}
+.customstat{display:flex;gap:8px;margin-top:10px}.customstat input{min-width:0;flex:1}
+@media(max-width:760px){.statlayout{grid-template-columns:1fr}.statlist{max-height:230px}.calcfields{grid-template-columns:1fr 1fr}}

@@ -1,0 +1,24 @@
+IDLEON COMPASS - PORTABLE WINDOWS COPY
+
+1. Extract the entire ZIP to a folder on your PC or laptop.
+2. Double-click "Start Idleon Compass.cmd".
+3. Your browser opens at http://127.0.0.1:4179/
+4. Keep the console window open while using the app. Close it when finished.
+
+No Node.js installation is needed for this portable copy.
+The launcher uses Windows PowerShell and serves the app on this computer only.
+
+MOVING YOUR PROGRESS
+
+1. On the device with your latest progress, click Export backup in the sidebar.
+2. Send the downloaded JSON file to your other device along with the app ZIP.
+3. On the other device, open the app and click Import backup. Select the JSON file
+   and confirm the replacement.
+
+Progress is stored in the browser on each device. The ZIP does not contain your
+browser progress. Export a fresh backup before switching devices. There is no
+automatic syncing. Importing replaces the progress already in that browser.
+
+Use the same browser and the address shown above each time. Other addresses,
+including the development server, have separate browser storage. To bring
+progress from the development version, export it there and import it here.

@@ -10,6 +10,7 @@ import { EntryDrawer } from './components/EntryDrawer';
 import { entryIcon, entryWorldLabel } from './entry-display';
 import { CharacterEditor } from './components/CharacterEditor';
 import { CharactersPage } from './pages/CharactersPage';
+import { GearGuidePage } from './pages/GearGuidePage';
 import { OverviewPage } from './pages/OverviewPage';
 import { navigation as nav, type Page } from './navigation';
 import type { Task } from './planner-engine';
@@ -52,6 +53,7 @@ export function App(){
  const [collectionEditing,setCollectionEditing] = useState<Entry|null>(null);
  const [editing,setEditing] = useState<string|null>(null);
  const [profileId,setProfileId]=useState<string|null>(null);
+ const [guideCharacter,setGuideCharacter]=useState<string|null>(null);
  const [online,setOnline] = useState(navigator.onLine);
  const [message,setMessage] = useState('');
  const searchRef = useRef<HTMLInputElement>(null);
@@ -66,6 +68,7 @@ export function App(){
  },[]);
  const go=(p:Page)=>{setPage(p);rememberPage(p);setProfileId(null);setSearchOpen(false);setSelected(null);window.scrollTo(0,0);};
  const openProfile=(id:string)=>{go('Characters');setProfileId(id);};
+ const openGuide=(id:string)=>{setGuideCharacter(id);go('Gear guide');};
  const savePlanner=(planner:Planner)=>setProgress(p=>({...p,planner}));
  const updateCollections=(fn:(c:CollectionProgress)=>CollectionProgress)=>setProgress(p=>({...p,collections:fn(p.collections||emptyCollections())}));
  const updateSystems=(fn:(s:SystemsProgress)=>SystemsProgress)=>setProgress(p=>({...p,systems:fn(p.systems||emptySystems())}));
@@ -101,8 +104,9 @@ export function App(){
  {(page==='Stamps'||page==='Statues')&&<CollectionBook key={page} kind={page==='Stamps'?'stamp':'statue'} entries={entries} levels={progress.levels} tiers={progress.tiers} onPick={setCollectionEditing}/>}
  {page==='Characters'&&profileCharacter&&<CharacterProfile key={profileCharacter.id} character={profileCharacter} characters={progress.characters}
   cards={entries.filter(e=>e.kind==='card')} ranks={progress.levels} update={patch=>updateChar(profileCharacter.id,patch)}
-  select={openProfile} back={()=>setProfileId(null)} edit={()=>setEditing(profileCharacter.id)}/>}
+  select={openProfile} back={()=>setProfileId(null)} edit={()=>setEditing(profileCharacter.id)} onGuide={()=>openGuide(profileCharacter.id)}/>}
  {page==='Characters'&&!profileCharacter&&<CharactersPage progress={progress} onUpdate={updateChar} onProgress={setProgress} onEdit={setEditing} onProfile={openProfile} onNew={newChar}/>}
+ {page==='Gear guide'&&<GearGuidePage initialCharacter={guideCharacter} progress={progress}/>}
  {page==='Craft Planning'&&<CraftPlanning progress={progress} update={updateCollections}/>}
  {page==='Upgrade Vault'&&<VaultTracker progress={progress} update={updateCollections}/>}
  {page==='Resource Fund'&&<ResourceFundTracker progress={progress} update={updateCollections}/>}

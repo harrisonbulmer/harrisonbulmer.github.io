@@ -25,7 +25,9 @@ export function PetTracker({progress,update}:TrackerProps){
   {!visible.length&&<p className="muted">No owned companions recorded. Import a Toolbox support export or select All to enter copies.</p>}
   {groups.filter(g=>visible.some(p=>groupOf(p)===g)).map(g=><section className="panel planningpanel" key={g}><h2>{g}</h2><div className="petgrid">
    {visible.filter(p=>groupOf(p)===g).map(p=><div className={'petentry '+(!c.pets[p.index]?'petmissing':'')} key={p.index}>
-    <div className="artrow"><TrackerArt name={'pet-'+p.index} size={48}/><b>{p.name}</b></div><small>{p.effect}</small>
+    <div className="artrow"><TrackerArt name={'pet-'+p.index} size={48}/><b>{p.name}</b></div>
+    <small className="peteffect"><b>{c.petUpgraded[p.index]?'Upgraded bonus':'Base bonus'}</b> · {(c.petUpgraded[p.index]?p.upgradedEffect||p.effect:p.effect).replaceAll('{','').replaceAll('}','')}</small>
+    {!!c.petUpgraded[p.index]&&p.upgradedEffect===p.effect&&<small>This upgrade has the same listed effect.</small>}
     <label>Copies <NumberField aria-label={p.name+' copies'} value={c.pets[p.index]||0} onValue={n=>setCopies(p.index,n)}/></label>
     {!!c.pets[p.index]&&<label className="petupgrade"><input type="checkbox" checked={!!c.petUpgraded[p.index]} onChange={e=>{
      const checked=e.target.checked;update(x=>({...x,petUpgraded:{...x.petUpgraded,[p.index]:checked},

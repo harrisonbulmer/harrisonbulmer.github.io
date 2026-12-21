@@ -20,8 +20,8 @@ function GearArt({name}:{name:string}){
 }
 const standardSkills=['Mining','Smithing','Chopping','Fishing','Alchemy','Catching','Trapping','Construction','Worship','Cooking','Breeding','Laboratory','Sailing','Divinity','Gaming','Farming','Sneaking','Summoning','Spelunking','Research'];
 type Tab='Overview'|'Skills'|'Stats'|'Equipment'|'Talents'|'Cards';
-type Props={character:Character;characters:Character[];cards:Entry[];ranks:Record<string,number>;update:(patch:Partial<Character>)=>void;select:(id:string)=>void;back:()=>void;edit:()=>void};
-export function CharacterProfile({character:c,characters,cards,ranks,update,select,back,edit}:Props){
+type Props={character:Character;characters:Character[];cards:Entry[];ranks:Record<string,number>;update:(patch:Partial<Character>)=>void;select:(id:string)=>void;back:()=>void;edit:()=>void;onGuide:()=>void};
+export function CharacterProfile({character:c,characters,cards,ranks,update,select,back,edit,onGuide}:Props){
  const [tab,setTab]=useState<Tab>('Overview');
  const [talentPreset,setTalentPreset]=useState(0);
  const [talentSearch,setTalentSearch]=useState('');
@@ -69,7 +69,7 @@ export function CharacterProfile({character:c,characters,cards,ranks,update,sele
    <div className="customstat"><input placeholder="Custom stat" value={addStat} onChange={e=>setAddStat(e.target.value)}/>
     <button className="secondary" onClick={()=>{if(addStat.trim())update({statValues:{...c.statValues,[addStat.trim()]:c.statValues?.[addStat.trim()]||0}});setAddStat('');}}>Add stat</button></div>
   </section>}
-  {tab==='Equipment'&&<section className="panel profilepanel"><h2>Equipment</h2><p className="muted">Edit the items in each recorded equipment slot.</p>
+  {tab==='Equipment'&&<section className="panel profilepanel"><h2>Equipment</h2><button className="secondary" onClick={onGuide}>View recommended gear</button><p className="muted">Edit the items in each recorded equipment slot.</p>
    <datalist id="equipment-options">{gearNames.map(n=><option key={n} value={n}/>)}</datalist>
    {(['armor','tools','food'] as const).map(group=><div className="profilegroup" key={group}><h3>{group[0].toUpperCase()+group.slice(1)}</h3>
     <div className="profilefieldgrid">{equipment[group].map((item,i)=><label className="profilegear" key={i}><GearArt name={item}/>Slot {i+1}<input list="equipment-options" value={item} placeholder="Empty" onChange={e=>changeGear(group,equipment[group].map((v,j)=>j===i?e.target.value:v))}/></label>)}</div>

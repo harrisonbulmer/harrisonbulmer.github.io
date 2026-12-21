@@ -1,0 +1,46 @@
+{
+ "stages": [
+  {"label":"Starter","world":1,"combat":1,"skill":1,"set":""},
+  {"label":"Copper","world":1,"combat":8,"skill":8,"set":"COPPER_SET"},
+  {"label":"Iron","world":1,"combat":15,"skill":15,"set":"IRON_SET"},
+  {"label":"Amarok","world":1,"combat":40,"skill":20,"set":"AMAROK_SET"},
+  {"label":"Efaunt","world":2,"combat":80,"skill":30,"set":"EFAUNT_SET"},
+  {"label":"Chizoar","world":3,"combat":110,"skill":40,"set":"CHIZOAR_SET"},
+  {"label":"Troll","world":4,"combat":190,"skill":55,"set":"TROLL_SET"},
+  {"label":"Kattlekruk","world":5,"combat":300,"skill":75,"set":"KATTLEKRUK_SET"},
+  {"label":"Godshard","world":6,"combat":510,"skill":95,"set":"GODSHARD_SET"},
+  {"label":"Emperor","world":6,"combat":600,"skill":110,"set":"EMPEROR_SET"},
+  {"label":"World 7","world":7,"combat":650,"skill":130,"set":"EMPEROR_SET"}
+ ],
+ "starter":["Farmer Brim","Spore Tee","Torn Jeans","Flip Flops"],
+ "skills": {
+  "Mining": {
+   "stat":"STR",
+   "pieces":[[1,"Dirty Coal Miner Baggy Soot Pants"],[2,"Viking Cap"],[2,"Mining Overalls"],[2,"Cavern Trekkers"],[4,"Rough Rockers"]],
+   "tools":[[1,"Junk Pickaxe"],[1,"Copper Pickaxe"],[1,"Iron Pickaxe"],[1,"Gold Pickaxe"],[2,"Platinum Pickaxe"],[3,"Dementia Pickaxe"],[3,"Void Imperium Pik"],[4,"Lustre Pickaxe"],[4,"Starfire Pickaxe"],[5,"Dreadlo Pickolo"],[5,"Marbiglass Pickaxe"],[6,"Destroyer of the Mollo Gomme"],[7,"Prehistoric Pickaxe"],[7,"Brimstone Pickaxe"]]
+  },
+  "Chopping": {
+   "stat":"WIS",
+   "pieces":[[1,"Stump Prop"],[2,"Witch Hat"],[2,"Furled Robes"],[2,"Bleached Designer Wode Patch Pants"],[2,"Logger Heels"],[4,"Fiberous Footings"]],
+   "tools":[[1,"Old Hatchet"],[1,"Copper Chopper"],[1,"Iron Hatchet"],[1,"Golden Axe"],[2,"Plat Hatchet"],[3,"Dementia Dicer"],[3,"Void Imperium Axe"],[4,"Lustre Logger"],[4,"Starfire Hatchet"],[5,"Dreadlo Hatchet"],[5,"Marbiglass Hatchet"],[6,"Annihilator of the Yggdrasil"],[7,"Prehistoric Choppah"],[7,"Brimstone Choppah"]]
+  },
+  "Fishing": {
+   "stat":"STR",
+   "pieces":[[2,"Paper Boat"],[2,"Studded Hide"],[2,"Fishing Overalls"],[2,"Angler Boots"],[4,"Deep Sea Galoshes"]],
+   "tools":[[1,"Wood Fishing Rod"],[1,"Copper Fish Rod"],[2,"Iron Fishing Rod"],[2,"Gold Fishing Rod"],[2,"Plat Fishing Rod"],[3,"Dementia Rod for Fishing"],[3,"Void Imperium Rod"],[4,"Lustre Rod"],[4,"Starfire Rod"],[5,"Dreadlo Rod"],[5,"Marbiglass Rod"],[6,"Angler of the Iliunne"],[7,"Prehistoric Rod"],[7,"Brimstone Rod"]]
+  },
+  "Catching": {
+   "stat":"AGI",
+   "pieces":[[2,"Sleek Coif"],[2,"Feral Leathering"],[2,"Bandito Pantaloon"],[2,"Bandito Boots"],[4,"Spaggy Westerados"]],
+   "tools":[[1,"Bug Net"],[1,"Copper Netted Net"],[2,"Reinforced Net"],[2,"Golden Net"],[2,"Platinet"],[3,"Dementia Net"],[3,"Void Imperium Net"],[4,"Lustre Netting"],[4,"Starfire Trim Netting"],[5,"Dreadlo Matted Netting"],[5,"Marbiglass Netting"],[6,"Wrangler of the Qoxzul"],[7,"Prehistoric Netting"],[7,"Brimstone Netting"]]
+  }
+ },
+ "rings":[[1,"Rex Ring"],[1,"Serrated Rex Ring"],[5,"Zero Point Stopwatch"]],
+ "pendants":[[2,"Fishhead Pendant"],[3,"Skullfish Pendant"],[6,"Bramble of the Emperor"]],
+ "combatWeapons": {
+  "Warrior":[[1,"Wooden Spear"],[1,"Steel Axe"],[2,"Royal Bayonet"],[3,"Enforced Slasher"],[3,"The Ice Breaker"],[4,"Deuscythe"],[4,"Slimsharp Fin"],[4,"Diabolical Flesh Ripper"],[5,"Magma Maul"],[5,"Skull Lance"],[6,"Elegant Spear"],[6,"Massive Godbreaker"],[7,"Sabertoothed Gorehacker"]],
+  "Archer":[[1,"Wooden Bow"],[1,"Birch Longbow"],[1,"Carrot Launcher"],[2,"Spiked Menace"],[3,"Pharaoh Bow"],[3,"Blizzard Bow"],[4,"Blackhole Bow"],[4,"Shardsure Leif"],[4,"Diabolical Continuit"],[5,"Sediment Core Grunkler"],[5,"Spine Tingler Sniper"],[6,"Pristine Longbow"],[6,"Doublestring Godshooter"],[7,"Raptor Shardslinger"]],
+  "Mage":[[1,"Gnarled Wand"],[1,"Quarterstaff"],[2,"Starlight"],[3,"Crows Nest"],[3,"Spriggly Storm"],[4,"Grey Gatsby"],[4,"Skullslip Hallow"],[4,"Diabolical Opticule"],[5,"Cattle Core Soothsayer Staff"],[5,"Staff of the Undead Plague"],[6,"Sparky Marble Staff"],[6,"Magnifique Godcaster"],[7,"Beastly Orblauncher"]],
+  "Beginner":[[1,"Boxing Gloves"],[1,"The Stingers"],[2,"Bandage Wraps"],[3,"Uninflated Glove"],[3,"Eclectic Ordeal"],[4,"Knuckle Sabers"],[4,"Diabolical Gauntlet"],[5,"Molten Core Knucklers"],[5,"Crackled Skull Destroyer"],[6,"Pentastud Slapper"],[6,"Mittens of the Gods"],[7,"Talon of the Hawk"]]
+ }
+}

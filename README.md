@@ -130,6 +130,12 @@ Location ingestion builds an index from world maps, the bestiary, quests and gat
 
 ## Project layout
 
+### Gear guide
+
+Open **Gear guide** for combat, mining, chopping, fishing and catching loadouts. It uses the selected character’s class and levels and the account’s highest recorded world. Choose a progression stage or edit the preview levels to explore future gear. Preview changes never alter character progress. Recommendations are starting points and may require recipe, boss or task unlocks.
+
+The curated stages live in `src/data/gear-plans.json`. To refresh item requirements and stats from the public Toolbox catalog, run `npm run ingest:planning` and then `npm run ingest:gear-guide`.
+
 The application starts in `src/main.tsx`. `src/App.tsx` connects navigation, local storage and page state. `src/pages/` contains page layouts, and `src/components/` contains reusable views. Each planning tracker has its own file under `src/components/planning/`.
 
 Toolbox imports are organized under `src/import/`. The value reader handles JSON strings, arrays and Firebase objects with numbered keys. Character and collection imports use the bundled indexes in `src/data/`. Use the complete Toolbox export to include character names and companions. Raw game data alone may omit these fields. Imports are previewed before they replace matching progress.

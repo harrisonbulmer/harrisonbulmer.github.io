@@ -1,0 +1,3976 @@
+{
+  "farmerbrim": {
+    "name": "Farmer Brim",
+    "type": "HELMET",
+    "level": 1,
+    "class": "ALL",
+    "power": 0,
+    "defence": 3,
+    "stats": {
+      "STR": 2,
+      "AGI": 1,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentHats1",
+    "url": "https://idleontoolbox.com/wiki/item/farmer-brim"
+  },
+  "sporetee": {
+    "name": "Spore Tee",
+    "type": "SHIRT",
+    "level": 1,
+    "class": "ALL",
+    "power": 0,
+    "defence": 3,
+    "stats": {
+      "STR": 0,
+      "AGI": 3,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentShirts16",
+    "url": "https://idleontoolbox.com/wiki/item/spore-tee"
+  },
+  "tornjeans": {
+    "name": "Torn Jeans",
+    "type": "PANTS",
+    "level": 4,
+    "class": "ALL",
+    "power": 0,
+    "defence": 4,
+    "stats": {
+      "STR": 0,
+      "AGI": 2,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPants1",
+    "url": "https://idleontoolbox.com/wiki/item/torn-jeans"
+  },
+  "flipflops": {
+    "name": "Flip Flops",
+    "type": "SHOES",
+    "level": 4,
+    "class": "ALL",
+    "power": 0,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 3,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MOVEMENT_SPEED",
+        "value": 2
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes9",
+    "url": "https://idleontoolbox.com/wiki/item/flip-flops"
+  },
+  "rexring": {
+    "name": "Rex Ring",
+    "type": "RING",
+    "level": 40,
+    "class": "ALL",
+    "power": 0,
+    "defence": 2,
+    "stats": {
+      "STR": 2,
+      "AGI": 2,
+      "WIS": 2,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_SKILL_EFFICIENCY",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentRings20",
+    "url": "https://idleontoolbox.com/wiki/item/rex-ring"
+  },
+  "serratedrexring": {
+    "name": "Serrated Rex Ring",
+    "type": "RING",
+    "level": 50,
+    "class": "ALL",
+    "power": 0,
+    "defence": 5,
+    "stats": {
+      "STR": 5,
+      "AGI": 5,
+      "WIS": 5,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_SKILL_EFFICIENCY",
+        "value": 8
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentRings26",
+    "url": "https://idleontoolbox.com/wiki/item/serrated-rex-ring"
+  },
+  "zeropointstopwatch": {
+    "name": "Zero Point Stopwatch",
+    "type": "RING",
+    "level": 250,
+    "class": "ALL",
+    "power": 5,
+    "defence": 5,
+    "stats": {
+      "STR": 10,
+      "AGI": 10,
+      "WIS": 10,
+      "LUK": 10
+    },
+    "bonuses": [
+      {
+        "label": "%_ALL_AFK_GAIN",
+        "value": 4
+      },
+      {
+        "label": "%_SKILL_EFFICIENCY",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentRings35",
+    "url": "https://idleontoolbox.com/wiki/item/zero-point-stopwatch"
+  },
+  "fishheadpendant": {
+    "name": "Fishhead Pendant",
+    "type": "PENDANT",
+    "level": 40,
+    "class": "ALL",
+    "power": 0,
+    "defence": 0,
+    "stats": {
+      "STR": 3,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHING_XP_GAIN",
+        "value": 15
+      },
+      {
+        "label": "_PURPLE_DEPTH",
+        "value": 15
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPendant20",
+    "url": "https://idleontoolbox.com/wiki/item/fishhead-pendant"
+  },
+  "skullfishpendant": {
+    "name": "Skullfish Pendant",
+    "type": "PENDANT",
+    "level": 60,
+    "class": "ALL",
+    "power": 0,
+    "defence": 0,
+    "stats": {
+      "STR": 10,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISH_AFK_GAIN",
+        "value": 5
+      },
+      {
+        "label": "_PURPLE_DEPTH",
+        "value": 40
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPendant27",
+    "url": "https://idleontoolbox.com/wiki/item/skullfish-pendant"
+  },
+  "brambleoftheemperor": {
+    "name": "Bramble of the Emperor",
+    "type": "PENDANT",
+    "level": 500,
+    "class": "ALL",
+    "power": 5,
+    "defence": 0,
+    "stats": {
+      "STR": 35,
+      "AGI": 35,
+      "WIS": 35,
+      "LUK": 35
+    },
+    "bonuses": [
+      {
+        "label": "%_SKILL_AFK_GAIN",
+        "value": 50
+      },
+      {
+        "label": "%_SKILL_EFFICIENCY",
+        "value": 25
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPendant35",
+    "url": "https://idleontoolbox.com/wiki/item/bramble-of-the-emperor"
+  },
+  "dirtycoalminerbaggysootpants": {
+    "name": "Dirty Coal Miner Baggy Soot Pants",
+    "type": "PANTS",
+    "level": 25,
+    "class": "ALL",
+    "power": 0,
+    "defence": 12,
+    "stats": {
+      "STR": 7,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants18",
+    "url": "https://idleontoolbox.com/wiki/item/dirty-coal-miner-baggy-soot-pants"
+  },
+  "vikingcap": {
+    "name": "Viking Cap",
+    "type": "HELMET",
+    "level": 40,
+    "class": "WARRIOR",
+    "power": 0,
+    "defence": 21,
+    "stats": {
+      "STR": 13,
+      "AGI": 0,
+      "WIS": 3,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "TestObj13",
+    "url": "https://idleontoolbox.com/wiki/item/viking-cap"
+  },
+  "miningoveralls": {
+    "name": "Mining Overalls",
+    "type": "SHIRT",
+    "level": 40,
+    "class": "ALL",
+    "power": 0,
+    "defence": 19,
+    "stats": {
+      "STR": 12,
+      "AGI": 10,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts40",
+    "url": "https://idleontoolbox.com/wiki/item/mining-overalls"
+  },
+  "caverntrekkers": {
+    "name": "Cavern Trekkers",
+    "type": "SHOES",
+    "level": 30,
+    "class": "ALL",
+    "power": 0,
+    "defence": 10,
+    "stats": {
+      "STR": 5,
+      "AGI": 0,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes16",
+    "url": "https://idleontoolbox.com/wiki/item/cavern-trekkers"
+  },
+  "roughrockers": {
+    "name": "Rough Rockers",
+    "type": "SHOES",
+    "level": 110,
+    "class": "ALL",
+    "power": 0,
+    "defence": 32,
+    "stats": {
+      "STR": 13,
+      "AGI": 0,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 35
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes26",
+    "url": "https://idleontoolbox.com/wiki/item/rough-rockers"
+  },
+  "junkpickaxe": {
+    "name": "Junk Pickaxe",
+    "type": "PICKAXE",
+    "level": 2,
+    "class": "ALL",
+    "power": 2,
+    "defence": 0,
+    "stats": {
+      "STR": 1,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentTools1",
+    "url": "https://idleontoolbox.com/wiki/item/junk-pickaxe"
+  },
+  "copperpickaxe": {
+    "name": "Copper Pickaxe",
+    "type": "PICKAXE",
+    "level": 3,
+    "class": "ALL",
+    "power": 6,
+    "defence": 0,
+    "stats": {
+      "STR": 3,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "tracker",
+    "id": "EquipmentTools2",
+    "url": "https://idleontoolbox.com/wiki/item/copper-pickaxe"
+  },
+  "ironpickaxe": {
+    "name": "Iron Pickaxe",
+    "type": "PICKAXE",
+    "level": 8,
+    "class": "ALL",
+    "power": 10,
+    "defence": 0,
+    "stats": {
+      "STR": 5,
+      "AGI": 2,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentTools3",
+    "url": "https://idleontoolbox.com/wiki/item/iron-pickaxe"
+  },
+  "goldpickaxe": {
+    "name": "Gold Pickaxe",
+    "type": "PICKAXE",
+    "level": 15,
+    "class": "ALL",
+    "power": 13,
+    "defence": 0,
+    "stats": {
+      "STR": 8,
+      "AGI": 3,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentTools5",
+    "url": "https://idleontoolbox.com/wiki/item/gold-pickaxe"
+  },
+  "platinumpickaxe": {
+    "name": "Platinum Pickaxe",
+    "type": "PICKAXE",
+    "level": 25,
+    "class": "ALL",
+    "power": 16,
+    "defence": 0,
+    "stats": {
+      "STR": 11,
+      "AGI": 4,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 1
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools6",
+    "url": "https://idleontoolbox.com/wiki/item/platinum-pickaxe"
+  },
+  "dementiapickaxe": {
+    "name": "Dementia Pickaxe",
+    "type": "PICKAXE",
+    "level": 37,
+    "class": "ALL",
+    "power": 19,
+    "defence": 0,
+    "stats": {
+      "STR": 15,
+      "AGI": 5,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 2
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools7",
+    "url": "https://idleontoolbox.com/wiki/item/dementia-pickaxe"
+  },
+  "voidimperiumpik": {
+    "name": "Void Imperium Pik",
+    "type": "PICKAXE",
+    "level": 45,
+    "class": "ALL",
+    "power": 24,
+    "defence": 0,
+    "stats": {
+      "STR": 18,
+      "AGI": 6,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 8
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools11",
+    "url": "https://idleontoolbox.com/wiki/item/void-imperium-pik"
+  },
+  "lustrepickaxe": {
+    "name": "Lustre Pickaxe",
+    "type": "PICKAXE",
+    "level": 55,
+    "class": "ALL",
+    "power": 30,
+    "defence": 7,
+    "stats": {
+      "STR": 25,
+      "AGI": 10,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 12
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools8",
+    "url": "https://idleontoolbox.com/wiki/item/lustre-pickaxe"
+  },
+  "starfirepickaxe": {
+    "name": "Starfire Pickaxe",
+    "type": "PICKAXE",
+    "level": 65,
+    "class": "ALL",
+    "power": 35,
+    "defence": 15,
+    "stats": {
+      "STR": 30,
+      "AGI": 12,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 16
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools12",
+    "url": "https://idleontoolbox.com/wiki/item/starfire-pickaxe"
+  },
+  "dreadlopickolo": {
+    "name": "Dreadlo Pickolo",
+    "type": "PICKAXE",
+    "level": 70,
+    "class": "ALL",
+    "power": 42,
+    "defence": 25,
+    "stats": {
+      "STR": 35,
+      "AGI": 15,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools9",
+    "url": "https://idleontoolbox.com/wiki/item/dreadlo-pickolo"
+  },
+  "marbiglasspickaxe": {
+    "name": "Marbiglass Pickaxe",
+    "type": "PICKAXE",
+    "level": 80,
+    "class": "ALL",
+    "power": 51,
+    "defence": 30,
+    "stats": {
+      "STR": 42,
+      "AGI": 20,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 25
+      },
+      {
+        "label": "%_MONEY",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools14",
+    "url": "https://idleontoolbox.com/wiki/item/marbiglass-pickaxe"
+  },
+  "destroyerofthemollogomme": {
+    "name": "Destroyer of the Mollo Gomme",
+    "type": "PICKAXE",
+    "level": 100,
+    "class": "ALL",
+    "power": 62,
+    "defence": 35,
+    "stats": {
+      "STR": 55,
+      "AGI": 25,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 35
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools15",
+    "url": "https://idleontoolbox.com/wiki/item/destroyer-of-the-mollo-gomme"
+  },
+  "prehistoricpickaxe": {
+    "name": "Prehistoric Pickaxe",
+    "type": "PICKAXE",
+    "level": 110,
+    "class": "ALL",
+    "power": 75,
+    "defence": 45,
+    "stats": {
+      "STR": 80,
+      "AGI": 30,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 50
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 2
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentTools16",
+    "url": "https://idleontoolbox.com/wiki/item/prehistoric-pickaxe"
+  },
+  "brimstonepickaxe": {
+    "name": "Brimstone Pickaxe",
+    "type": "PICKAXE",
+    "level": 130,
+    "class": "ALL",
+    "power": 90,
+    "defence": 50,
+    "stats": {
+      "STR": 100,
+      "AGI": 40,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MINING_EFFICINCY",
+        "value": 75
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 10
+      }
+    ],
+    "art": "tracker",
+    "id": "EquipmentTools17",
+    "url": "https://idleontoolbox.com/wiki/item/brimstone-pickaxe"
+  },
+  "stumpprop": {
+    "name": "Stump Prop",
+    "type": "HELMET",
+    "level": 4,
+    "class": "ALL",
+    "power": 5,
+    "defence": 2,
+    "stats": {
+      "STR": 0,
+      "AGI": 3,
+      "WIS": 0,
+      "LUK": 4
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats4Choppin",
+    "url": "https://idleontoolbox.com/wiki/item/stump-prop"
+  },
+  "witchhat": {
+    "name": "Witch Hat",
+    "type": "HELMET",
+    "level": 40,
+    "class": "MAGE",
+    "power": 0,
+    "defence": 15,
+    "stats": {
+      "STR": 0,
+      "AGI": 1,
+      "WIS": 16,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats26",
+    "url": "https://idleontoolbox.com/wiki/item/witch-hat"
+  },
+  "furledrobes": {
+    "name": "Furled Robes",
+    "type": "SHIRT",
+    "level": 40,
+    "class": "MAGE",
+    "power": 0,
+    "defence": 15,
+    "stats": {
+      "STR": 0,
+      "AGI": 1,
+      "WIS": 13,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts22",
+    "url": "https://idleontoolbox.com/wiki/item/furled-robes"
+  },
+  "bleacheddesignerwodepatchpants": {
+    "name": "Bleached Designer Wode Patch Pants",
+    "type": "PANTS",
+    "level": 25,
+    "class": "ALL",
+    "power": 0,
+    "defence": 11,
+    "stats": {
+      "STR": 0,
+      "AGI": 3,
+      "WIS": 7,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants15",
+    "url": "https://idleontoolbox.com/wiki/item/bleached-designer-wode-patch-pants"
+  },
+  "loggerheels": {
+    "name": "Logger Heels",
+    "type": "SHOES",
+    "level": 30,
+    "class": "ALL",
+    "power": 0,
+    "defence": 6,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 7,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes17",
+    "url": "https://idleontoolbox.com/wiki/item/logger-heels"
+  },
+  "fiberousfootings": {
+    "name": "Fiberous Footings",
+    "type": "SHOES",
+    "level": 110,
+    "class": "ALL",
+    "power": 0,
+    "defence": 25,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 14,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 35
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes27",
+    "url": "https://idleontoolbox.com/wiki/item/fiberous-footings"
+  },
+  "oldhatchet": {
+    "name": "Old Hatchet",
+    "type": "HATCHET",
+    "level": 2,
+    "class": "ALL",
+    "power": 3,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet0",
+    "url": "https://idleontoolbox.com/wiki/item/old-hatchet"
+  },
+  "copperchopper": {
+    "name": "Copper Chopper",
+    "type": "HATCHET",
+    "level": 4,
+    "class": "ALL",
+    "power": 7,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 1,
+      "WIS": 3,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet3",
+    "url": "https://idleontoolbox.com/wiki/item/copper-chopper"
+  },
+  "ironhatchet": {
+    "name": "Iron Hatchet",
+    "type": "HATCHET",
+    "level": 8,
+    "class": "ALL",
+    "power": 10,
+    "defence": 0,
+    "stats": {
+      "STR": 2,
+      "AGI": 0,
+      "WIS": 5,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet1",
+    "url": "https://idleontoolbox.com/wiki/item/iron-hatchet"
+  },
+  "goldenaxe": {
+    "name": "Golden Axe",
+    "type": "HATCHET",
+    "level": 15,
+    "class": "ALL",
+    "power": 14,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 8,
+      "LUK": 4
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet2",
+    "url": "https://idleontoolbox.com/wiki/item/golden-axe"
+  },
+  "plathatchet": {
+    "name": "Plat Hatchet",
+    "type": "HATCHET",
+    "level": 20,
+    "class": "ALL",
+    "power": 18,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 5,
+      "WIS": 14,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet4",
+    "url": "https://idleontoolbox.com/wiki/item/plat-hatchet"
+  },
+  "dementiadicer": {
+    "name": "Dementia Dicer",
+    "type": "HATCHET",
+    "level": 25,
+    "class": "ALL",
+    "power": 23,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 6,
+      "WIS": 17,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet5",
+    "url": "https://idleontoolbox.com/wiki/item/dementia-dicer"
+  },
+  "voidimperiumaxe": {
+    "name": "Void Imperium Axe",
+    "type": "HATCHET",
+    "level": 30,
+    "class": "ALL",
+    "power": 26,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 7,
+      "WIS": 20,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet7",
+    "url": "https://idleontoolbox.com/wiki/item/void-imperium-axe"
+  },
+  "lustrelogger": {
+    "name": "Lustre Logger",
+    "type": "HATCHET",
+    "level": 40,
+    "class": "ALL",
+    "power": 29,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 24,
+      "LUK": 8
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet6",
+    "url": "https://idleontoolbox.com/wiki/item/lustre-logger"
+  },
+  "starfirehatchet": {
+    "name": "Starfire Hatchet",
+    "type": "HATCHET",
+    "level": 50,
+    "class": "ALL",
+    "power": 35,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 9,
+      "WIS": 28,
+      "LUK": 3
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet8",
+    "url": "https://idleontoolbox.com/wiki/item/starfire-hatchet"
+  },
+  "dreadlohatchet": {
+    "name": "Dreadlo Hatchet",
+    "type": "HATCHET",
+    "level": 65,
+    "class": "ALL",
+    "power": 40,
+    "defence": 0,
+    "stats": {
+      "STR": 4,
+      "AGI": 4,
+      "WIS": 32,
+      "LUK": 4
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet9",
+    "url": "https://idleontoolbox.com/wiki/item/dreadlo-hatchet"
+  },
+  "marbiglasshatchet": {
+    "name": "Marbiglass Hatchet",
+    "type": "HATCHET",
+    "level": 75,
+    "class": "ALL",
+    "power": 50,
+    "defence": 0,
+    "stats": {
+      "STR": 5,
+      "AGI": 5,
+      "WIS": 40,
+      "LUK": 5
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 5
+      },
+      {
+        "label": "%_MONEY",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet12",
+    "url": "https://idleontoolbox.com/wiki/item/marbiglass-hatchet"
+  },
+  "annihilatoroftheyggdrasil": {
+    "name": "Annihilator of the Yggdrasil",
+    "type": "HATCHET",
+    "level": 90,
+    "class": "ALL",
+    "power": 62,
+    "defence": 0,
+    "stats": {
+      "STR": 8,
+      "AGI": 8,
+      "WIS": 50,
+      "LUK": 8
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 12
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet10",
+    "url": "https://idleontoolbox.com/wiki/item/annihilator-of-the-yggdrasil"
+  },
+  "prehistoricchoppah": {
+    "name": "Prehistoric Choppah",
+    "type": "HATCHET",
+    "level": 100,
+    "class": "ALL",
+    "power": 75,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 100,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 25
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 2
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentToolsHatchet13",
+    "url": "https://idleontoolbox.com/wiki/item/prehistoric-choppah"
+  },
+  "brimstonechoppah": {
+    "name": "Brimstone Choppah",
+    "type": "HATCHET",
+    "level": 130,
+    "class": "ALL",
+    "power": 90,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 120,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CHOP_EFFICIENCY",
+        "value": 50
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 10
+      }
+    ],
+    "art": "tracker",
+    "id": "EquipmentToolsHatchet14",
+    "url": "https://idleontoolbox.com/wiki/item/brimstone-choppah"
+  },
+  "paperboat": {
+    "name": "Paper Boat",
+    "type": "HELMET",
+    "level": 30,
+    "class": "ALL",
+    "power": 0,
+    "defence": 12,
+    "stats": {
+      "STR": 4,
+      "AGI": 0,
+      "WIS": 10,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats27",
+    "url": "https://idleontoolbox.com/wiki/item/paper-boat"
+  },
+  "studdedhide": {
+    "name": "Studded Hide",
+    "type": "SHIRT",
+    "level": 40,
+    "class": "WARRIOR",
+    "power": 0,
+    "defence": 25,
+    "stats": {
+      "STR": 10,
+      "AGI": 0,
+      "WIS": 4,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts5",
+    "url": "https://idleontoolbox.com/wiki/item/studded-hide"
+  },
+  "fishingoveralls": {
+    "name": "Fishing Overalls",
+    "type": "PANTS",
+    "level": 35,
+    "class": "ALL",
+    "power": 0,
+    "defence": 15,
+    "stats": {
+      "STR": 8,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 12
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants22",
+    "url": "https://idleontoolbox.com/wiki/item/fishing-overalls"
+  },
+  "anglerboots": {
+    "name": "Angler Boots",
+    "type": "SHOES",
+    "level": 30,
+    "class": "ALL",
+    "power": 0,
+    "defence": 8,
+    "stats": {
+      "STR": 6,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes18",
+    "url": "https://idleontoolbox.com/wiki/item/angler-boots"
+  },
+  "deepseagaloshes": {
+    "name": "Deep Sea Galoshes",
+    "type": "SHOES",
+    "level": 110,
+    "class": "ALL",
+    "power": 0,
+    "defence": 29,
+    "stats": {
+      "STR": 12,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 35
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes28",
+    "url": "https://idleontoolbox.com/wiki/item/deep-sea-galoshes"
+  },
+  "woodfishingrod": {
+    "name": "Wood Fishing Rod",
+    "type": "FISHING_ROD",
+    "level": 2,
+    "class": "ALL",
+    "power": 3,
+    "defence": 0,
+    "stats": {
+      "STR": 1,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod1",
+    "url": "https://idleontoolbox.com/wiki/item/wood-fishing-rod"
+  },
+  "copperfishrod": {
+    "name": "Copper Fish Rod",
+    "type": "FISHING_ROD",
+    "level": 4,
+    "class": "ALL",
+    "power": 8,
+    "defence": 0,
+    "stats": {
+      "STR": 2,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod2",
+    "url": "https://idleontoolbox.com/wiki/item/copper-fish-rod"
+  },
+  "ironfishingrod": {
+    "name": "Iron Fishing Rod",
+    "type": "FISHING_ROD",
+    "level": 9,
+    "class": "ALL",
+    "power": 13,
+    "defence": 0,
+    "stats": {
+      "STR": 4,
+      "AGI": 0,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod3",
+    "url": "https://idleontoolbox.com/wiki/item/iron-fishing-rod"
+  },
+  "goldfishingrod": {
+    "name": "Gold Fishing Rod",
+    "type": "FISHING_ROD",
+    "level": 15,
+    "class": "ALL",
+    "power": 19,
+    "defence": 0,
+    "stats": {
+      "STR": 6,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 4
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod4",
+    "url": "https://idleontoolbox.com/wiki/item/gold-fishing-rod"
+  },
+  "platfishingrod": {
+    "name": "Plat Fishing Rod",
+    "type": "FISHING_ROD",
+    "level": 25,
+    "class": "ALL",
+    "power": 25,
+    "defence": 0,
+    "stats": {
+      "STR": 9,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod5",
+    "url": "https://idleontoolbox.com/wiki/item/plat-fishing-rod"
+  },
+  "dementiarodforfishing": {
+    "name": "Dementia Rod for Fishing",
+    "type": "FISHING_ROD",
+    "level": 33,
+    "class": "ALL",
+    "power": 30,
+    "defence": 0,
+    "stats": {
+      "STR": 12,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod6",
+    "url": "https://idleontoolbox.com/wiki/item/dementia-rod-for-fishing"
+  },
+  "voidimperiumrod": {
+    "name": "Void Imperium Rod",
+    "type": "FISHING_ROD",
+    "level": 40,
+    "class": "ALL",
+    "power": 36,
+    "defence": 0,
+    "stats": {
+      "STR": 15,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod7",
+    "url": "https://idleontoolbox.com/wiki/item/void-imperium-rod"
+  },
+  "lustrerod": {
+    "name": "Lustre Rod",
+    "type": "FISHING_ROD",
+    "level": 45,
+    "class": "ALL",
+    "power": 43,
+    "defence": 0,
+    "stats": {
+      "STR": 20,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod8",
+    "url": "https://idleontoolbox.com/wiki/item/lustre-rod"
+  },
+  "starfirerod": {
+    "name": "Starfire Rod",
+    "type": "FISHING_ROD",
+    "level": 50,
+    "class": "ALL",
+    "power": 50,
+    "defence": 0,
+    "stats": {
+      "STR": 25,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod9",
+    "url": "https://idleontoolbox.com/wiki/item/starfire-rod"
+  },
+  "dreadlorod": {
+    "name": "Dreadlo Rod",
+    "type": "FISHING_ROD",
+    "level": 60,
+    "class": "ALL",
+    "power": 60,
+    "defence": 0,
+    "stats": {
+      "STR": 35,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "FishingRod10",
+    "url": "https://idleontoolbox.com/wiki/item/dreadlo-rod"
+  },
+  "marbiglassrod": {
+    "name": "Marbiglass Rod",
+    "type": "FISHING_ROD",
+    "level": 75,
+    "class": "ALL",
+    "power": 72,
+    "defence": 0,
+    "stats": {
+      "STR": 50,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 5
+      },
+      {
+        "label": "%_MONEY",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "FishingRod11",
+    "url": "https://idleontoolbox.com/wiki/item/marbiglass-rod"
+  },
+  "angleroftheiliunne": {
+    "name": "Angler of the Iliunne",
+    "type": "FISHING_ROD",
+    "level": 90,
+    "class": "ALL",
+    "power": 85,
+    "defence": 0,
+    "stats": {
+      "STR": 75,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 12
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "FishingRod12",
+    "url": "https://idleontoolbox.com/wiki/item/angler-of-the-iliunne"
+  },
+  "prehistoricrod": {
+    "name": "Prehistoric Rod",
+    "type": "FISHING_ROD",
+    "level": 100,
+    "class": "ALL",
+    "power": 110,
+    "defence": 0,
+    "stats": {
+      "STR": 100,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 25
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 2
+      }
+    ],
+    "art": "profile",
+    "id": "FishingRod13",
+    "url": "https://idleontoolbox.com/wiki/item/prehistoric-rod"
+  },
+  "brimstonerod": {
+    "name": "Brimstone Rod",
+    "type": "FISHING_ROD",
+    "level": 130,
+    "class": "ALL",
+    "power": 140,
+    "defence": 0,
+    "stats": {
+      "STR": 125,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_FISHIN_EFFICINCY",
+        "value": 50
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 10
+      }
+    ],
+    "art": "tracker",
+    "id": "FishingRod14",
+    "url": "https://idleontoolbox.com/wiki/item/brimstone-rod"
+  },
+  "sleekcoif": {
+    "name": "Sleek Coif",
+    "type": "HELMET",
+    "level": 40,
+    "class": "ARCHER",
+    "power": 0,
+    "defence": 18,
+    "stats": {
+      "STR": 4,
+      "AGI": 12,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats41",
+    "url": "https://idleontoolbox.com/wiki/item/sleek-coif"
+  },
+  "feralleathering": {
+    "name": "Feral Leathering",
+    "type": "SHIRT",
+    "level": 40,
+    "class": "ALL",
+    "power": 0,
+    "defence": 19,
+    "stats": {
+      "STR": 2,
+      "AGI": 12,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts23",
+    "url": "https://idleontoolbox.com/wiki/item/feral-leathering"
+  },
+  "banditopantaloon": {
+    "name": "Bandito Pantaloon",
+    "type": "PANTS",
+    "level": 35,
+    "class": "ALL",
+    "power": 0,
+    "defence": 14,
+    "stats": {
+      "STR": 0,
+      "AGI": 9,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 12
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants23",
+    "url": "https://idleontoolbox.com/wiki/item/bandito-pantaloon"
+  },
+  "banditoboots": {
+    "name": "Bandito Boots",
+    "type": "SHOES",
+    "level": 30,
+    "class": "ALL",
+    "power": 0,
+    "defence": 8,
+    "stats": {
+      "STR": 0,
+      "AGI": 6,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes19",
+    "url": "https://idleontoolbox.com/wiki/item/bandito-boots"
+  },
+  "spaggywesterados": {
+    "name": "Spaggy Westerados",
+    "type": "SHOES",
+    "level": 110,
+    "class": "ALL",
+    "power": 0,
+    "defence": 29,
+    "stats": {
+      "STR": 0,
+      "AGI": 13,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 35
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes29",
+    "url": "https://idleontoolbox.com/wiki/item/spaggy-westerados"
+  },
+  "bugnet": {
+    "name": "Bug Net",
+    "type": "BUG_CATCHING_NET",
+    "level": 2,
+    "class": "ALL",
+    "power": 4,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 2,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet1",
+    "url": "https://idleontoolbox.com/wiki/item/bug-net"
+  },
+  "coppernettednet": {
+    "name": "Copper Netted Net",
+    "type": "BUG_CATCHING_NET",
+    "level": 4,
+    "class": "ALL",
+    "power": 9,
+    "defence": 0,
+    "stats": {
+      "STR": 1,
+      "AGI": 3,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet2",
+    "url": "https://idleontoolbox.com/wiki/item/copper-netted-net"
+  },
+  "reinforcednet": {
+    "name": "Reinforced Net",
+    "type": "BUG_CATCHING_NET",
+    "level": 10,
+    "class": "ALL",
+    "power": 14,
+    "defence": 0,
+    "stats": {
+      "STR": 2,
+      "AGI": 4,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet3",
+    "url": "https://idleontoolbox.com/wiki/item/reinforced-net"
+  },
+  "goldennet": {
+    "name": "Golden Net",
+    "type": "BUG_CATCHING_NET",
+    "level": 15,
+    "class": "ALL",
+    "power": 20,
+    "defence": 0,
+    "stats": {
+      "STR": 2,
+      "AGI": 6,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet4",
+    "url": "https://idleontoolbox.com/wiki/item/golden-net"
+  },
+  "platinet": {
+    "name": "Platinet",
+    "type": "BUG_CATCHING_NET",
+    "level": 20,
+    "class": "ALL",
+    "power": 26,
+    "defence": 0,
+    "stats": {
+      "STR": 3,
+      "AGI": 7,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet5",
+    "url": "https://idleontoolbox.com/wiki/item/platinet"
+  },
+  "dementianet": {
+    "name": "Dementia Net",
+    "type": "BUG_CATCHING_NET",
+    "level": 25,
+    "class": "ALL",
+    "power": 31,
+    "defence": 0,
+    "stats": {
+      "STR": 4,
+      "AGI": 9,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet6",
+    "url": "https://idleontoolbox.com/wiki/item/dementia-net"
+  },
+  "voidimperiumnet": {
+    "name": "Void Imperium Net",
+    "type": "BUG_CATCHING_NET",
+    "level": 30,
+    "class": "ALL",
+    "power": 37,
+    "defence": 0,
+    "stats": {
+      "STR": 6,
+      "AGI": 12,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet7",
+    "url": "https://idleontoolbox.com/wiki/item/void-imperium-net"
+  },
+  "lustrenetting": {
+    "name": "Lustre Netting",
+    "type": "BUG_CATCHING_NET",
+    "level": 40,
+    "class": "ALL",
+    "power": 45,
+    "defence": 0,
+    "stats": {
+      "STR": 8,
+      "AGI": 15,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet8",
+    "url": "https://idleontoolbox.com/wiki/item/lustre-netting"
+  },
+  "starfiretrimnetting": {
+    "name": "Starfire Trim Netting",
+    "type": "BUG_CATCHING_NET",
+    "level": 50,
+    "class": "ALL",
+    "power": 55,
+    "defence": 0,
+    "stats": {
+      "STR": 10,
+      "AGI": 20,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet9",
+    "url": "https://idleontoolbox.com/wiki/item/starfire-trim-netting"
+  },
+  "dreadlomattednetting": {
+    "name": "Dreadlo Matted Netting",
+    "type": "BUG_CATCHING_NET",
+    "level": 65,
+    "class": "ALL",
+    "power": 65,
+    "defence": 0,
+    "stats": {
+      "STR": 13,
+      "AGI": 25,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "CatchingNet10",
+    "url": "https://idleontoolbox.com/wiki/item/dreadlo-matted-netting"
+  },
+  "marbiglassnetting": {
+    "name": "Marbiglass Netting",
+    "type": "BUG_CATCHING_NET",
+    "level": 80,
+    "class": "ALL",
+    "power": 78,
+    "defence": 0,
+    "stats": {
+      "STR": 15,
+      "AGI": 32,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 5
+      },
+      {
+        "label": "%_MONEY",
+        "value": 15
+      }
+    ],
+    "art": "profile",
+    "id": "CatchingNet11",
+    "url": "https://idleontoolbox.com/wiki/item/marbiglass-netting"
+  },
+  "wrangleroftheqoxzul": {
+    "name": "Wrangler of the Qoxzul",
+    "type": "BUG_CATCHING_NET",
+    "level": 95,
+    "class": "ALL",
+    "power": 92,
+    "defence": 0,
+    "stats": {
+      "STR": 20,
+      "AGI": 45,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 12
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "CatchingNet12",
+    "url": "https://idleontoolbox.com/wiki/item/wrangler-of-the-qoxzul"
+  },
+  "prehistoricnetting": {
+    "name": "Prehistoric Netting",
+    "type": "BUG_CATCHING_NET",
+    "level": 105,
+    "class": "ALL",
+    "power": 110,
+    "defence": 0,
+    "stats": {
+      "STR": 25,
+      "AGI": 70,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 25
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 2
+      }
+    ],
+    "art": "profile",
+    "id": "CatchingNet13",
+    "url": "https://idleontoolbox.com/wiki/item/prehistoric-netting"
+  },
+  "brimstonenetting": {
+    "name": "Brimstone Netting",
+    "type": "BUG_CATCHING_NET",
+    "level": 130,
+    "class": "ALL",
+    "power": 110,
+    "defence": 0,
+    "stats": {
+      "STR": 25,
+      "AGI": 70,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CATCH_EFFICINCY",
+        "value": 50
+      },
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 10
+      }
+    ],
+    "art": "tracker",
+    "id": "CatchingNet14",
+    "url": "https://idleontoolbox.com/wiki/item/brimstone-netting"
+  },
+  "woodenspear": {
+    "name": "Wooden Spear",
+    "type": "SPEAR",
+    "level": 4,
+    "class": "ALL",
+    "power": 10,
+    "defence": 0,
+    "stats": {
+      "STR": 3,
+      "AGI": 0,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "TestObj1",
+    "url": "https://idleontoolbox.com/wiki/item/wooden-spear"
+  },
+  "steelaxe": {
+    "name": "Steel Axe",
+    "type": "SPEAR",
+    "level": 11,
+    "class": "WARRIOR",
+    "power": 15,
+    "defence": 0,
+    "stats": {
+      "STR": 7,
+      "AGI": 0,
+      "WIS": 3,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "TestObj7",
+    "url": "https://idleontoolbox.com/wiki/item/steel-axe"
+  },
+  "royalbayonet": {
+    "name": "Royal Bayonet",
+    "type": "SPEAR",
+    "level": 30,
+    "class": "WARRIOR",
+    "power": 20,
+    "defence": 0,
+    "stats": {
+      "STR": 10,
+      "AGI": 0,
+      "WIS": 2,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "TestObj3",
+    "url": "https://idleontoolbox.com/wiki/item/royal-bayonet"
+  },
+  "enforcedslasher": {
+    "name": "Enforced Slasher",
+    "type": "SPEAR",
+    "level": 50,
+    "class": "WARRIOR",
+    "power": 26,
+    "defence": 0,
+    "stats": {
+      "STR": 11,
+      "AGI": 0,
+      "WIS": 4,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentSword1",
+    "url": "https://idleontoolbox.com/wiki/item/enforced-slasher"
+  },
+  "theicebreaker": {
+    "name": "The Ice Breaker",
+    "type": "SPEAR",
+    "level": 75,
+    "class": "WARRIOR",
+    "power": 33,
+    "defence": 0,
+    "stats": {
+      "STR": 13,
+      "AGI": 0,
+      "WIS": 6,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CRIT_DAMAGE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword2",
+    "url": "https://idleontoolbox.com/wiki/item/the-ice-breaker"
+  },
+  "deuscythe": {
+    "name": "Deuscythe",
+    "type": "SPEAR",
+    "level": 90,
+    "class": "WARRIOR",
+    "power": 40,
+    "defence": 0,
+    "stats": {
+      "STR": 20,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CRIT_DAMAGE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword3",
+    "url": "https://idleontoolbox.com/wiki/item/deuscythe"
+  },
+  "slimsharpfin": {
+    "name": "Slimsharp Fin",
+    "type": "SPEAR",
+    "level": 110,
+    "class": "WARRIOR",
+    "power": 48,
+    "defence": 0,
+    "stats": {
+      "STR": 24,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword4",
+    "url": "https://idleontoolbox.com/wiki/item/slimsharp-fin"
+  },
+  "diabolicalfleshripper": {
+    "name": "Diabolical Flesh Ripper",
+    "type": "SPEAR",
+    "level": 130,
+    "class": "WARRIOR",
+    "power": 58,
+    "defence": 0,
+    "stats": {
+      "STR": 30,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 8
+      },
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword5",
+    "url": "https://idleontoolbox.com/wiki/item/diabolical-flesh-ripper"
+  },
+  "magmamaul": {
+    "name": "Magma Maul",
+    "type": "SPEAR",
+    "level": 160,
+    "class": "WARRIOR",
+    "power": 70,
+    "defence": 0,
+    "stats": {
+      "STR": 40,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 12
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword6",
+    "url": "https://idleontoolbox.com/wiki/item/magma-maul"
+  },
+  "skulllance": {
+    "name": "Skull Lance",
+    "type": "SPEAR",
+    "level": 250,
+    "class": "WARRIOR",
+    "power": 85,
+    "defence": 0,
+    "stats": {
+      "STR": 52,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 15
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 12
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword7",
+    "url": "https://idleontoolbox.com/wiki/item/skull-lance"
+  },
+  "elegantspear": {
+    "name": "Elegant Spear",
+    "type": "SPEAR",
+    "level": 375,
+    "class": "WARRIOR",
+    "power": 97,
+    "defence": 0,
+    "stats": {
+      "STR": 65,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 25
+      },
+      {
+        "label": "%_MONEY",
+        "value": 30
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword8",
+    "url": "https://idleontoolbox.com/wiki/item/elegant-spear"
+  },
+  "massivegodbreaker": {
+    "name": "Massive Godbreaker",
+    "type": "SPEAR",
+    "level": 525,
+    "class": "WARRIOR",
+    "power": 112,
+    "defence": 0,
+    "stats": {
+      "STR": 80,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 60
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword9",
+    "url": "https://idleontoolbox.com/wiki/item/massive-godbreaker"
+  },
+  "sabertoothedgorehacker": {
+    "name": "Sabertoothed Gorehacker",
+    "type": "SPEAR",
+    "level": 650,
+    "class": "WARRIOR",
+    "power": 140,
+    "defence": 0,
+    "stats": {
+      "STR": 120,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 30
+      },
+      {
+        "label": "%_CLASS_EXP_MULTI",
+        "value": 25
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentSword10",
+    "url": "https://idleontoolbox.com/wiki/item/sabertoothed-gorehacker"
+  },
+  "woodenbow": {
+    "name": "Wooden Bow",
+    "type": "BOW",
+    "level": 1,
+    "class": "ALL",
+    "power": 10,
+    "defence": 0,
+    "stats": {
+      "STR": 2,
+      "AGI": 3,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentBows1",
+    "url": "https://idleontoolbox.com/wiki/item/wooden-bow"
+  },
+  "birchlongbow": {
+    "name": "Birch Longbow",
+    "type": "BOW",
+    "level": 12,
+    "class": "ARCHER",
+    "power": 15,
+    "defence": 0,
+    "stats": {
+      "STR": 4,
+      "AGI": 5,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentBows3",
+    "url": "https://idleontoolbox.com/wiki/item/birch-longbow"
+  },
+  "carrotlauncher": {
+    "name": "Carrot Launcher",
+    "type": "BOW",
+    "level": 18,
+    "class": "ARCHER",
+    "power": 22,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 8,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentBows4",
+    "url": "https://idleontoolbox.com/wiki/item/carrot-launcher"
+  },
+  "spikedmenace": {
+    "name": "Spiked Menace",
+    "type": "BOW",
+    "level": 30,
+    "class": "ARCHER",
+    "power": 17,
+    "defence": 0,
+    "stats": {
+      "STR": 5,
+      "AGI": 8,
+      "WIS": 0,
+      "LUK": 3
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentBows5",
+    "url": "https://idleontoolbox.com/wiki/item/spiked-menace"
+  },
+  "pharaohbow": {
+    "name": "Pharaoh Bow",
+    "type": "BOW",
+    "level": 50,
+    "class": "ARCHER",
+    "power": 23,
+    "defence": 0,
+    "stats": {
+      "STR": 1,
+      "AGI": 13,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentBows6",
+    "url": "https://idleontoolbox.com/wiki/item/pharaoh-bow"
+  },
+  "blizzardbow": {
+    "name": "Blizzard Bow",
+    "type": "BOW",
+    "level": 75,
+    "class": "ARCHER",
+    "power": 30,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 15,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CRIT_DAMAGE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows7",
+    "url": "https://idleontoolbox.com/wiki/item/blizzard-bow"
+  },
+  "blackholebow": {
+    "name": "Blackhole Bow",
+    "type": "BOW",
+    "level": 90,
+    "class": "ARCHER",
+    "power": 36,
+    "defence": 0,
+    "stats": {
+      "STR": 10,
+      "AGI": 13,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_CRIT_DAMAGE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows8",
+    "url": "https://idleontoolbox.com/wiki/item/blackhole-bow"
+  },
+  "shardsureleif": {
+    "name": "Shardsure Leif",
+    "type": "BOW",
+    "level": 110,
+    "class": "ARCHER",
+    "power": 44,
+    "defence": 0,
+    "stats": {
+      "STR": 12,
+      "AGI": 16,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows9",
+    "url": "https://idleontoolbox.com/wiki/item/shardsure-leif"
+  },
+  "diabolicalcontinuit": {
+    "name": "Diabolical Continuit",
+    "type": "BOW",
+    "level": 130,
+    "class": "ARCHER",
+    "power": 54,
+    "defence": 0,
+    "stats": {
+      "STR": 14,
+      "AGI": 20,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 8
+      },
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows10",
+    "url": "https://idleontoolbox.com/wiki/item/diabolical-continuit"
+  },
+  "sedimentcoregrunkler": {
+    "name": "Sediment Core Grunkler",
+    "type": "BOW",
+    "level": 160,
+    "class": "ARCHER",
+    "power": 65,
+    "defence": 0,
+    "stats": {
+      "STR": 20,
+      "AGI": 30,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 12
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows11",
+    "url": "https://idleontoolbox.com/wiki/item/sediment-core-grunkler"
+  },
+  "spinetinglersniper": {
+    "name": "Spine Tingler Sniper",
+    "type": "BOW",
+    "level": 250,
+    "class": "ARCHER",
+    "power": 80,
+    "defence": 0,
+    "stats": {
+      "STR": 25,
+      "AGI": 41,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 15
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 12
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows12",
+    "url": "https://idleontoolbox.com/wiki/item/spine-tingler-sniper"
+  },
+  "pristinelongbow": {
+    "name": "Pristine Longbow",
+    "type": "BOW",
+    "level": 375,
+    "class": "ARCHER",
+    "power": 95,
+    "defence": 0,
+    "stats": {
+      "STR": 30,
+      "AGI": 52,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 25
+      },
+      {
+        "label": "%_MONEY",
+        "value": 30
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows13",
+    "url": "https://idleontoolbox.com/wiki/item/pristine-longbow"
+  },
+  "doublestringgodshooter": {
+    "name": "Doublestring Godshooter",
+    "type": "BOW",
+    "level": 525,
+    "class": "ARCHER",
+    "power": 110,
+    "defence": 0,
+    "stats": {
+      "STR": 37,
+      "AGI": 70,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 60
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows14",
+    "url": "https://idleontoolbox.com/wiki/item/doublestring-godshooter"
+  },
+  "raptorshardslinger": {
+    "name": "Raptor Shardslinger",
+    "type": "BOW",
+    "level": 650,
+    "class": "ARCHER",
+    "power": 140,
+    "defence": 0,
+    "stats": {
+      "STR": 50,
+      "AGI": 115,
+      "WIS": 0,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 30
+      },
+      {
+        "label": "%_CLASS_EXP_MULTI",
+        "value": 25
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentBows15",
+    "url": "https://idleontoolbox.com/wiki/item/raptor-shardslinger"
+  },
+  "gnarledwand": {
+    "name": "Gnarled Wand",
+    "type": "WAND",
+    "level": 4,
+    "class": "ALL",
+    "power": 10,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 4,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentWands1",
+    "url": "https://idleontoolbox.com/wiki/item/gnarled-wand"
+  },
+  "quarterstaff": {
+    "name": "Quarterstaff",
+    "type": "WAND",
+    "level": 12,
+    "class": "MAGE",
+    "power": 16,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 9,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentWands2",
+    "url": "https://idleontoolbox.com/wiki/item/quarterstaff"
+  },
+  "starlight": {
+    "name": "Starlight",
+    "type": "WAND",
+    "level": 30,
+    "class": "MAGE",
+    "power": 23,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 1,
+      "WIS": 11,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentWands5",
+    "url": "https://idleontoolbox.com/wiki/item/starlight"
+  },
+  "crowsnest": {
+    "name": "Crows Nest",
+    "type": "WAND",
+    "level": 50,
+    "class": "MAGE",
+    "power": 30,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 5,
+      "WIS": 9,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MOVEMENT_SPEED",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands6",
+    "url": "https://idleontoolbox.com/wiki/item/crows-nest"
+  },
+  "sprigglystorm": {
+    "name": "Spriggly Storm",
+    "type": "WAND",
+    "level": 75,
+    "class": "MAGE",
+    "power": 36,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 15,
+      "LUK": 1
+    },
+    "bonuses": [
+      {
+        "label": "%_CRIT_DAMAGE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands3",
+    "url": "https://idleontoolbox.com/wiki/item/spriggly-storm"
+  },
+  "greygatsby": {
+    "name": "Grey Gatsby",
+    "type": "WAND",
+    "level": 90,
+    "class": "MAGE",
+    "power": 43,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 10,
+      "WIS": 13,
+      "LUK": 1
+    },
+    "bonuses": [
+      {
+        "label": "%_CRIT_DAMAGE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands7",
+    "url": "https://idleontoolbox.com/wiki/item/grey-gatsby"
+  },
+  "skullsliphallow": {
+    "name": "Skullslip Hallow",
+    "type": "WAND",
+    "level": 110,
+    "class": "MAGE",
+    "power": 51,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 12,
+      "WIS": 18,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands8",
+    "url": "https://idleontoolbox.com/wiki/item/skullslip-hallow"
+  },
+  "diabolicalopticule": {
+    "name": "Diabolical Opticule",
+    "type": "WAND",
+    "level": 130,
+    "class": "MAGE",
+    "power": 61,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 13,
+      "WIS": 25,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 8
+      },
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands9",
+    "url": "https://idleontoolbox.com/wiki/item/diabolical-opticule"
+  },
+  "cattlecoresoothsayerstaff": {
+    "name": "Cattle Core Soothsayer Staff",
+    "type": "WAND",
+    "level": 160,
+    "class": "MAGE",
+    "power": 75,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 20,
+      "WIS": 35,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 12
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands10",
+    "url": "https://idleontoolbox.com/wiki/item/cattle-core-soothsayer-staff"
+  },
+  "staffoftheundeadplague": {
+    "name": "Staff of the Undead Plague",
+    "type": "WAND",
+    "level": 250,
+    "class": "MAGE",
+    "power": 94,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 23,
+      "WIS": 54,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 15
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 12
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands11",
+    "url": "https://idleontoolbox.com/wiki/item/staff-of-the-undead-plague"
+  },
+  "sparkymarblestaff": {
+    "name": "Sparky Marble Staff",
+    "type": "WAND",
+    "level": 375,
+    "class": "MAGE",
+    "power": 108,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 30,
+      "WIS": 70,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 25
+      },
+      {
+        "label": "%_MONEY",
+        "value": 30
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands12",
+    "url": "https://idleontoolbox.com/wiki/item/sparky-marble-staff"
+  },
+  "magnifiquegodcaster": {
+    "name": "Magnifique Godcaster",
+    "type": "WAND",
+    "level": 525,
+    "class": "MAGE",
+    "power": 125,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 40,
+      "WIS": 80,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 60
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands13",
+    "url": "https://idleontoolbox.com/wiki/item/magnifique-godcaster"
+  },
+  "beastlyorblauncher": {
+    "name": "Beastly Orblauncher",
+    "type": "WAND",
+    "level": 650,
+    "class": "MAGE",
+    "power": 152,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 50,
+      "WIS": 140,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 30
+      },
+      {
+        "label": "%_CLASS_EXP_MULTI",
+        "value": 25
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentWands14",
+    "url": "https://idleontoolbox.com/wiki/item/beastly-orblauncher"
+  },
+  "boxinggloves": {
+    "name": "Boxing Gloves",
+    "type": "FISTICUFF",
+    "level": 2,
+    "class": "ALL",
+    "power": 4,
+    "defence": 0,
+    "stats": {
+      "STR": 2,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 2
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPunching1",
+    "url": "https://idleontoolbox.com/wiki/item/boxing-gloves"
+  },
+  "thestingers": {
+    "name": "The Stingers",
+    "type": "FISTICUFF",
+    "level": 6,
+    "class": "ALL",
+    "power": 11,
+    "defence": 0,
+    "stats": {
+      "STR": 5,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 5
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPunching2",
+    "url": "https://idleontoolbox.com/wiki/item/the-stingers"
+  },
+  "bandagewraps": {
+    "name": "Bandage Wraps",
+    "type": "FISTICUFF",
+    "level": 25,
+    "class": "BEGINNER",
+    "power": 20,
+    "defence": 0,
+    "stats": {
+      "STR": 6,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 10
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPunching3",
+    "url": "https://idleontoolbox.com/wiki/item/bandage-wraps"
+  },
+  "uninflatedglove": {
+    "name": "Uninflated Glove",
+    "type": "FISTICUFF",
+    "level": 50,
+    "class": "BEGINNER",
+    "power": 27,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 13
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPunching4",
+    "url": "https://idleontoolbox.com/wiki/item/uninflated-glove"
+  },
+  "eclecticordeal": {
+    "name": "Eclectic Ordeal",
+    "type": "FISTICUFF",
+    "level": 85,
+    "class": "BEGINNER",
+    "power": 32,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 17
+    },
+    "bonuses": [
+      {
+        "label": "%_CRIT_CHANCE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching5",
+    "url": "https://idleontoolbox.com/wiki/item/eclectic-ordeal"
+  },
+  "knucklesabers": {
+    "name": "Knuckle Sabers",
+    "type": "FISTICUFF",
+    "level": 110,
+    "class": "BEGINNER",
+    "power": 38,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 21
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 8
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching6",
+    "url": "https://idleontoolbox.com/wiki/item/knuckle-sabers"
+  },
+  "diabolicalgauntlet": {
+    "name": "Diabolical Gauntlet",
+    "type": "FISTICUFF",
+    "level": 130,
+    "class": "BEGINNER",
+    "power": 45,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 30
+    },
+    "bonuses": [
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching7",
+    "url": "https://idleontoolbox.com/wiki/item/diabolical-gauntlet"
+  },
+  "moltencoreknucklers": {
+    "name": "Molten Core Knucklers",
+    "type": "FISTICUFF",
+    "level": 160,
+    "class": "BEGINNER",
+    "power": 55,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 40
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 10
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching8",
+    "url": "https://idleontoolbox.com/wiki/item/molten-core-knucklers"
+  },
+  "crackledskulldestroyer": {
+    "name": "Crackled Skull Destroyer",
+    "type": "FISTICUFF",
+    "level": 270,
+    "class": "BEGINNER",
+    "power": 66,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 52
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 15
+      },
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 15
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching9",
+    "url": "https://idleontoolbox.com/wiki/item/crackled-skull-destroyer"
+  },
+  "pentastudslapper": {
+    "name": "Pentastud Slapper",
+    "type": "FISTICUFF",
+    "level": 360,
+    "class": "BEGINNER",
+    "power": 75,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 65
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 25
+      },
+      {
+        "label": "%_MONEY",
+        "value": 60
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching10",
+    "url": "https://idleontoolbox.com/wiki/item/pentastud-slapper"
+  },
+  "mittensofthegods": {
+    "name": "Mittens of the Gods",
+    "type": "FISTICUFF",
+    "level": 510,
+    "class": "BEGINNER",
+    "power": 90,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 82
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 120
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 40
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching11",
+    "url": "https://idleontoolbox.com/wiki/item/mittens-of-the-gods"
+  },
+  "talonofthehawk": {
+    "name": "Talon of the Hawk",
+    "type": "FISTICUFF",
+    "level": 650,
+    "class": "BEGINNER",
+    "power": 110,
+    "defence": 0,
+    "stats": {
+      "STR": 0,
+      "AGI": 0,
+      "WIS": 0,
+      "LUK": 100
+    },
+    "bonuses": [
+      {
+        "label": "%_DAMAGE_BONUS",
+        "value": 50
+      },
+      {
+        "label": "%_CLASS_EXP_MULTI",
+        "value": 30
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPunching12",
+    "url": "https://idleontoolbox.com/wiki/item/talon-of-the-hawk"
+  },
+  "copperhelmet": {
+    "name": "Copper Helmet",
+    "type": "HELMET",
+    "level": 8,
+    "class": "ALL",
+    "power": 0,
+    "defence": 7,
+    "stats": {
+      "STR": 3,
+      "AGI": 3,
+      "WIS": 3,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentHats17",
+    "url": "https://idleontoolbox.com/wiki/item/copper-helmet"
+  },
+  "copperplatebody": {
+    "name": "Copper Platebody",
+    "type": "SHIRT",
+    "level": 8,
+    "class": "ALL",
+    "power": 0,
+    "defence": 10,
+    "stats": {
+      "STR": 3,
+      "AGI": 3,
+      "WIS": 3,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentShirts11",
+    "url": "https://idleontoolbox.com/wiki/item/copper-platebody"
+  },
+  "copperplatelegs": {
+    "name": "Copper Platelegs",
+    "type": "PANTS",
+    "level": 8,
+    "class": "ALL",
+    "power": 0,
+    "defence": 6,
+    "stats": {
+      "STR": 2,
+      "AGI": 2,
+      "WIS": 2,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPants2",
+    "url": "https://idleontoolbox.com/wiki/item/copper-platelegs"
+  },
+  "ironhelmet": {
+    "name": "Iron Helmet",
+    "type": "HELMET",
+    "level": 15,
+    "class": "ALL",
+    "power": 0,
+    "defence": 10,
+    "stats": {
+      "STR": 5,
+      "AGI": 5,
+      "WIS": 5,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentHats18",
+    "url": "https://idleontoolbox.com/wiki/item/iron-helmet"
+  },
+  "ironplatebody": {
+    "name": "Iron Platebody",
+    "type": "SHIRT",
+    "level": 15,
+    "class": "ALL",
+    "power": 0,
+    "defence": 16,
+    "stats": {
+      "STR": 4,
+      "AGI": 4,
+      "WIS": 4,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentShirts12",
+    "url": "https://idleontoolbox.com/wiki/item/iron-platebody"
+  },
+  "ironplatelegs": {
+    "name": "Iron Platelegs",
+    "type": "PANTS",
+    "level": 15,
+    "class": "ALL",
+    "power": 0,
+    "defence": 11,
+    "stats": {
+      "STR": 3,
+      "AGI": 3,
+      "WIS": 3,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPants3",
+    "url": "https://idleontoolbox.com/wiki/item/iron-platelegs"
+  },
+  "amarokhelmet": {
+    "name": "Amarok Helmet",
+    "type": "HELMET",
+    "level": 38,
+    "class": "ALL",
+    "power": 0,
+    "defence": 20,
+    "stats": {
+      "STR": 4,
+      "AGI": 4,
+      "WIS": 4,
+      "LUK": 4
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentHats22",
+    "url": "https://idleontoolbox.com/wiki/item/amarok-helmet"
+  },
+  "amarokbodyplate": {
+    "name": "Amarok Bodyplate",
+    "type": "SHIRT",
+    "level": 35,
+    "class": "ALL",
+    "power": 3,
+    "defence": 25,
+    "stats": {
+      "STR": 7,
+      "AGI": 7,
+      "WIS": 7,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentShirts18",
+    "url": "https://idleontoolbox.com/wiki/item/amarok-bodyplate"
+  },
+  "amarokhinds": {
+    "name": "Amarok Hinds",
+    "type": "PANTS",
+    "level": 40,
+    "class": "ALL",
+    "power": 0,
+    "defence": 18,
+    "stats": {
+      "STR": 2,
+      "AGI": 2,
+      "WIS": 2,
+      "LUK": 0
+    },
+    "bonuses": [],
+    "art": "profile",
+    "id": "EquipmentPants17",
+    "url": "https://idleontoolbox.com/wiki/item/amarok-hinds"
+  },
+  "amarokpaws": {
+    "name": "Amarok Paws",
+    "type": "SHOES",
+    "level": 35,
+    "class": "ALL",
+    "power": 0,
+    "defence": 10,
+    "stats": {
+      "STR": 1,
+      "AGI": 1,
+      "WIS": 1,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_DEFENCE",
+        "value": 3
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes20",
+    "url": "https://idleontoolbox.com/wiki/item/amarok-paws"
+  },
+  "efaunthelmet": {
+    "name": "Efaunt Helmet",
+    "type": "HELMET",
+    "level": 80,
+    "class": "ALL",
+    "power": 1,
+    "defence": 38,
+    "stats": {
+      "STR": 8,
+      "AGI": 8,
+      "WIS": 8,
+      "LUK": 8
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats52",
+    "url": "https://idleontoolbox.com/wiki/item/efaunt-helmet"
+  },
+  "efauntribcage": {
+    "name": "Efaunt Ribcage",
+    "type": "SHIRT",
+    "level": 80,
+    "class": "ALL",
+    "power": 0,
+    "defence": 50,
+    "stats": {
+      "STR": 5,
+      "AGI": 5,
+      "WIS": 5,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MASTERY",
+        "value": 4
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts26",
+    "url": "https://idleontoolbox.com/wiki/item/efaunt-ribcage"
+  },
+  "efaunthipilium": {
+    "name": "Efaunt Hipilium",
+    "type": "PANTS",
+    "level": 75,
+    "class": "ALL",
+    "power": 0,
+    "defence": 32,
+    "stats": {
+      "STR": 4,
+      "AGI": 4,
+      "WIS": 4,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_DEFENCE",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants20",
+    "url": "https://idleontoolbox.com/wiki/item/efaunt-hipilium"
+  },
+  "efauntsbrokenankles": {
+    "name": "Efaunts Broken Ankles",
+    "type": "SHOES",
+    "level": 70,
+    "class": "ALL",
+    "power": 0,
+    "defence": 18,
+    "stats": {
+      "STR": 2,
+      "AGI": 2,
+      "WIS": 2,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MOVEMENT_SPEED",
+        "value": 2
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes21",
+    "url": "https://idleontoolbox.com/wiki/item/efaunts-broken-ankles"
+  },
+  "chizoarhelmet": {
+    "name": "Chizoar Helmet",
+    "type": "HELMET",
+    "level": 110,
+    "class": "ALL",
+    "power": 3,
+    "defence": 60,
+    "stats": {
+      "STR": 20,
+      "AGI": 20,
+      "WIS": 20,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 15
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats68",
+    "url": "https://idleontoolbox.com/wiki/item/chizoar-helmet"
+  },
+  "chizoarbodyplate": {
+    "name": "Chizoar Bodyplate",
+    "type": "SHIRT",
+    "level": 105,
+    "class": "ALL",
+    "power": 0,
+    "defence": 70,
+    "stats": {
+      "STR": 15,
+      "AGI": 15,
+      "WIS": 15,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MASTERY",
+        "value": 7
+      },
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 3
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts6",
+    "url": "https://idleontoolbox.com/wiki/item/chizoar-bodyplate"
+  },
+  "chizoarscaledleggings": {
+    "name": "Chizoar Scaled Leggings",
+    "type": "PANTS",
+    "level": 100,
+    "class": "ALL",
+    "power": 0,
+    "defence": 52,
+    "stats": {
+      "STR": 13,
+      "AGI": 13,
+      "WIS": 13,
+      "LUK": 0
+    },
+    "bonuses": [
+      {
+        "label": "%_MASTERY",
+        "value": 7
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants9",
+    "url": "https://idleontoolbox.com/wiki/item/chizoar-scaled-leggings"
+  },
+  "chizoarwalkers": {
+    "name": "Chizoar Walkers",
+    "type": "SHOES",
+    "level": 95,
+    "class": "ALL",
+    "power": 0,
+    "defence": 48,
+    "stats": {
+      "STR": 12,
+      "AGI": 12,
+      "WIS": 12,
+      "LUK": 12
+    },
+    "bonuses": [
+      {
+        "label": "%_MASTERY",
+        "value": 5
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes23",
+    "url": "https://idleontoolbox.com/wiki/item/chizoar-walkers"
+  },
+  "thinveilofthetroll": {
+    "name": "Thin Veil of The Troll",
+    "type": "HELMET",
+    "level": 180,
+    "class": "ALL",
+    "power": 7,
+    "defence": 100,
+    "stats": {
+      "STR": 35,
+      "AGI": 35,
+      "WIS": 35,
+      "LUK": 35
+    },
+    "bonuses": [
+      {
+        "label": "%_ALL_STATS",
+        "value": 4
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats74",
+    "url": "https://idleontoolbox.com/wiki/item/thin-veil-of-the-troll"
+  },
+  "trollishgarb": {
+    "name": "Trollish Garb",
+    "type": "SHIRT",
+    "level": 190,
+    "class": "ALL",
+    "power": 3,
+    "defence": 100,
+    "stats": {
+      "STR": 24,
+      "AGI": 24,
+      "WIS": 24,
+      "LUK": 24
+    },
+    "bonuses": [
+      {
+        "label": "%_ALL_STATS",
+        "value": 3
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts34",
+    "url": "https://idleontoolbox.com/wiki/item/trollish-garb"
+  },
+  "twistedscales": {
+    "name": "Twisted Scales",
+    "type": "PANTS",
+    "level": 180,
+    "class": "ALL",
+    "power": 3,
+    "defence": 70,
+    "stats": {
+      "STR": 25,
+      "AGI": 25,
+      "WIS": 25,
+      "LUK": 25
+    },
+    "bonuses": [
+      {
+        "label": "%_ALL_STATS",
+        "value": 3
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants8",
+    "url": "https://idleontoolbox.com/wiki/item/twisted-scales"
+  },
+  "solesofthetroll": {
+    "name": "Soles of the Troll",
+    "type": "SHOES",
+    "level": 185,
+    "class": "ALL",
+    "power": 2,
+    "defence": 65,
+    "stats": {
+      "STR": 22,
+      "AGI": 22,
+      "WIS": 22,
+      "LUK": 22
+    },
+    "bonuses": [
+      {
+        "label": "%_ALL_STATS",
+        "value": 3
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes34",
+    "url": "https://idleontoolbox.com/wiki/item/soles-of-the-troll"
+  },
+  "skulledhelmetofthedivine": {
+    "name": "Skulled Helmet of the Divine",
+    "type": "HELMET",
+    "level": 300,
+    "class": "ALL",
+    "power": 12,
+    "defence": 160,
+    "stats": {
+      "STR": 50,
+      "AGI": 50,
+      "WIS": 50,
+      "LUK": 50
+    },
+    "bonuses": [
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 30
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 10
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats83",
+    "url": "https://idleontoolbox.com/wiki/item/skulled-helmet-of-the-divine"
+  },
+  "serratedchestofthedivine": {
+    "name": "Serrated Chest of the Divine",
+    "type": "SHIRT",
+    "level": 280,
+    "class": "ALL",
+    "power": 8,
+    "defence": 135,
+    "stats": {
+      "STR": 40,
+      "AGI": 40,
+      "WIS": 40,
+      "LUK": 40
+    },
+    "bonuses": [
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 8
+      },
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts36",
+    "url": "https://idleontoolbox.com/wiki/item/serrated-chest-of-the-divine"
+  },
+  "spikedleggingsofthedivine": {
+    "name": "Spiked Leggings of the Divine",
+    "type": "PANTS",
+    "level": 260,
+    "class": "ALL",
+    "power": 5,
+    "defence": 112,
+    "stats": {
+      "STR": 45,
+      "AGI": 45,
+      "WIS": 45,
+      "LUK": 45
+    },
+    "bonuses": [
+      {
+        "label": "%_MOB_RESPAWN",
+        "value": 4
+      },
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 6
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants27",
+    "url": "https://idleontoolbox.com/wiki/item/spiked-leggings-of-the-divine"
+  },
+  "deviousslippersofthedivine": {
+    "name": "Devious Slippers of the Divine",
+    "type": "SHOES",
+    "level": 240,
+    "class": "ALL",
+    "power": 5,
+    "defence": 100,
+    "stats": {
+      "STR": 38,
+      "AGI": 38,
+      "WIS": 38,
+      "LUK": 38
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 15
+      },
+      {
+        "label": "%_TOTAL_DAMAGE",
+        "value": 8
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes36",
+    "url": "https://idleontoolbox.com/wiki/item/devious-slippers-of-the-divine"
+  },
+  "eternalflamesofthedivine": {
+    "name": "Eternal Flames of The Divine",
+    "type": "CAPE",
+    "level": 1,
+    "class": "ALL",
+    "power": 5,
+    "defence": 25,
+    "stats": {
+      "STR": 11,
+      "AGI": 11,
+      "WIS": 11,
+      "LUK": 11
+    },
+    "bonuses": [
+      {
+        "label": "%_SKILL_EXP",
+        "value": 40
+      },
+      {
+        "label": "%_ALL_AFK_GAIN",
+        "value": 3
+      }
+    ],
+    "art": "",
+    "id": "EquipmentCape13",
+    "url": "https://idleontoolbox.com/wiki/item/eternal-flames-of-the-divine"
+  },
+  "crownofthegods": {
+    "name": "Crown of the Gods",
+    "type": "HELMET",
+    "level": 510,
+    "class": "ALL",
+    "power": 18,
+    "defence": 210,
+    "stats": {
+      "STR": 65,
+      "AGI": 65,
+      "WIS": 65,
+      "LUK": 65
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 15
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 22
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats106",
+    "url": "https://idleontoolbox.com/wiki/item/crown-of-the-gods"
+  },
+  "robeofthegods": {
+    "name": "Robe of the Gods",
+    "type": "SHIRT",
+    "level": 500,
+    "class": "ALL",
+    "power": 15,
+    "defence": 220,
+    "stats": {
+      "STR": 60,
+      "AGI": 60,
+      "WIS": 60,
+      "LUK": 60
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 30
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 16
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts38",
+    "url": "https://idleontoolbox.com/wiki/item/robe-of-the-gods"
+  },
+  "tattersofthegods": {
+    "name": "Tatters of the Gods",
+    "type": "PANTS",
+    "level": 500,
+    "class": "ALL",
+    "power": 10,
+    "defence": 190,
+    "stats": {
+      "STR": 55,
+      "AGI": 55,
+      "WIS": 55,
+      "LUK": 55
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 25
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 14
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants30",
+    "url": "https://idleontoolbox.com/wiki/item/tatters-of-the-gods"
+  },
+  "dripofthegods": {
+    "name": "Drip of the Gods",
+    "type": "SHOES",
+    "level": 500,
+    "class": "ALL",
+    "power": 5,
+    "defence": 120,
+    "stats": {
+      "STR": 57,
+      "AGI": 57,
+      "WIS": 57,
+      "LUK": 57
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 30
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 12
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes38",
+    "url": "https://idleontoolbox.com/wiki/item/drip-of-the-gods"
+  },
+  "emperorkabuto": {
+    "name": "Emperor Kabuto",
+    "type": "HELMET",
+    "level": 600,
+    "class": "ALL",
+    "power": 25,
+    "defence": 270,
+    "stats": {
+      "STR": 80,
+      "AGI": 80,
+      "WIS": 80,
+      "LUK": 80
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 25
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 30
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentHats119",
+    "url": "https://idleontoolbox.com/wiki/item/emperor-kabuto"
+  },
+  "emperorsokutaiho": {
+    "name": "Emperor Sokutai Ho",
+    "type": "SHIRT",
+    "level": 600,
+    "class": "ALL",
+    "power": 20,
+    "defence": 300,
+    "stats": {
+      "STR": 75,
+      "AGI": 75,
+      "WIS": 75,
+      "LUK": 75
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 40
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 25
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShirts39",
+    "url": "https://idleontoolbox.com/wiki/item/emperor-sokutai-ho"
+  },
+  "emperorzubon": {
+    "name": "Emperor Zubon",
+    "type": "PANTS",
+    "level": 600,
+    "class": "ALL",
+    "power": 13,
+    "defence": 250,
+    "stats": {
+      "STR": 65,
+      "AGI": 65,
+      "WIS": 65,
+      "LUK": 65
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 35
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentPants31",
+    "url": "https://idleontoolbox.com/wiki/item/emperor-zubon"
+  },
+  "emperorgeta": {
+    "name": "Emperor Geta",
+    "type": "SHOES",
+    "level": 600,
+    "class": "ALL",
+    "power": 5,
+    "defence": 150,
+    "stats": {
+      "STR": 70,
+      "AGI": 70,
+      "WIS": 70,
+      "LUK": 70
+    },
+    "bonuses": [
+      {
+        "label": "%_DROP_RATE",
+        "value": 40
+      },
+      {
+        "label": "%_MULTIKILL_PER_TIER",
+        "value": 20
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentShoes40",
+    "url": "https://idleontoolbox.com/wiki/item/emperor-geta"
+  },
+  "dementedemperoropal": {
+    "name": "Demented Emperor Opal",
+    "type": "RING",
+    "level": 500,
+    "class": "ALL",
+    "power": 12,
+    "defence": 15,
+    "stats": {
+      "STR": 50,
+      "AGI": 50,
+      "WIS": 50,
+      "LUK": 50
+    },
+    "bonuses": [
+      {
+        "label": "%_ALL_STATS",
+        "value": 10
+      },
+      {
+        "label": "%_DAMAGE_MULTI",
+        "value": 1
+      }
+    ],
+    "art": "profile",
+    "id": "EquipmentRings36",
+    "url": "https://idleontoolbox.com/wiki/item/demented-emperor-opal"
+  },
+  "gildedemperorwings": {
+    "name": "Gilded Emperor Wings",
+    "type": "CAPE",
+    "level": 1,
+    "class": "ALL",
+    "power": 8,
+    "defence": 0,
+    "stats": {
+      "STR": 15,
+      "AGI": 15,
+      "WIS": 15,
+      "LUK": 15
+    },
+    "bonuses": [
+      {
+        "label": "%_CLASS_EXP_MULTI",
+        "value": 25
+      },
+      {
+        "label": "%_DROP_RATE",
+        "value": 10
+      }
+    ],
+    "art": "",
+    "id": "EquipmentCape17",
+    "url": "https://idleontoolbox.com/wiki/item/gilded-emperor-wings"
+  }
+}

@@ -14,9 +14,9 @@ function effectText(description:string,bonus:number){
 }
 export function OreMuncherTracker({progress,update}:TrackerProps){
  const c=progress.collections||emptyCollections(),p=c.oreMunchers;
- const [tab,setTab]=useState(-1),[additional,setAdditional]=useState(5);
+ const [tab,setTab]=useState(0),[additional,setAdditional]=useState(5);
  const change=(fn:(p:OreMuncherProgress)=>OreMuncherProgress)=>update(x=>({...x,oreMunchers:fn(x.oreMunchers)}));
- const visible=oreMunchers.filter(m=>tab<0||m.index===tab);
+ const visible=oreMunchers.filter(m=>m.index===tab);
  const totals=new Map<string,{name:string;amount:number}>();
  for(const m of visible)for(const [u,up] of m.upgrades.entries()){
   if(!up.bonus||(p.ranks[m.index]||0)<up.rank)continue;
@@ -33,7 +33,7 @@ export function OreMuncherTracker({progress,update}:TrackerProps){
    </div>
    <p className="muted">EXP rate · {formatAmount(expRate)} per AFK hour. Include companion, Arcade and Research bonuses in the external multiplier. Event Shop bonus adjusts feed costs.</p>
   </section>
-  <div className="tabs petfilters"><button className={tab===-1?'chosen':''} onClick={()=>setTab(-1)}>All</button>
+  <div className="tabs petfilters" aria-label="Ore Munchers">
    {oreMunchers.map(m=><button key={m.index} className={tab===m.index?'chosen':''} onClick={()=>setTab(m.index)}>{m.name.replace(' Ore Muncher','')}</button>)}</div>
   {visible.map(m=>{
    const rank=p.ranks[m.index]||0,exp=p.experience[m.index]||0,required=muncherExpRequired(rank);
@@ -54,7 +54,7 @@ export function OreMuncherTracker({progress,update}:TrackerProps){
        {!unlocked&&<small>Requires rank {u.rank}</small>}</td>
        <td><NumberField aria-label={u.name+' level'} value={level} max={10000} onValue={n=>change(v=>({...v,levels:{...v.levels,[m.index*5+j]:n}}))}/></td>
        <td><span className="orecost"><OreArt ore={u.ore}/>{formatAmount(muncherCost(p,m.index,j))}</span><small>{u.oreName}</small></td>
-       <td>{unlocked&&u.bonus?formatAmount(muncherPlanCost(p,m.index,j,additional)):'—'}</td>
+       <td>{unlocked&&u.bonus?<><span className="orecost"><OreArt ore={u.ore}/>{formatAmount(muncherPlanCost(p,m.index,j,additional))}</span><small>{u.oreName}</small></>:'—'}</td>
       </tr>;
      })}
     </tbody></table></div>

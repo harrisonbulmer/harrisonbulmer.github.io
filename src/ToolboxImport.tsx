@@ -13,8 +13,8 @@ export function ToolboxImport({progress,entries,apply}:{progress:Progress;entrie
  };
  return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Bring your Idleon progress into this local workspace.</p></div>
   <section className="panel systemsettings"><h2>Import JSON locally</h2>
-   <p className="muted">In Toolbox, open Data and copy the Raw Game JSON or Copy for Support export. Paste it below or select a JSON file. The data stays on this device.</p>
-   <textarea className="toolboxjson" value={json} onChange={e=>setJson(e.target.value)} placeholder="Paste Toolbox JSON here"/>
+   <p className="muted">In Toolbox, open Data and choose Copy for Support. This includes character names and pets. Paste it below or select a JSON file. The data stays on this device.</p>
+   <textarea className="toolboxjson" value={json} onChange={e=>{const value=e.target.value;setJson(value);setPreview(null);if(value.trim()){try{inspect(JSON.parse(value));}catch{}}}} placeholder="Paste Toolbox JSON here"/>
    <div className="toolbar"><button className="primary" disabled={!json.trim()} onClick={()=>{try{inspect(JSON.parse(json));}catch{setPreview(null);setMessage('Invalid JSON. Check that the full export was copied.');}}}>Preview import</button>
     <button className="secondary" onClick={()=>file.current?.click()}><Icon name="upload" size={16}/> Select JSON</button>
     <input type="file" hidden ref={file} accept=".json,application/json" onChange={async e=>{const f=e.target.files?.[0];if(f){try{const text=await f.text();setJson(text);inspect(JSON.parse(text));}catch{setPreview(null);setMessage('Could not read that JSON file.');}}e.target.value='';}}/></div>

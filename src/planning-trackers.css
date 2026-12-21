@@ -33,3 +33,38 @@ html[data-theme=dark] :is(.recipechoice small,.petentry small,.planningtable sma
 .petmissing .trackerart{filter:grayscale(1);opacity:.65}
 html[data-theme=dark] .fundcell{background:#293a30;border-color:#435b49;color:#dce8dc}
 html[data-theme=dark] .fundcell.purchased{background:#294d32;border-color:#719c6a;color:#e1f5dc}
+.petgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));align-items:stretch}
+.petentry,.armourcard{min-width:0;box-sizing:border-box;overflow-wrap:anywhere}
+.petentry .artrow{min-width:0}
+.petentry .artrow b{min-width:0}
+.petentry label{flex-wrap:wrap}
+.petentry label input[type=number]{width:76px;max-width:100%;box-sizing:border-box}
+.petentry .petupgrade{margin-top:0;justify-content:flex-start}
+.petentry .petupgrade input{width:16px;height:16px;accent-color:#547a50}
+.fundmatrix thead th{position:sticky;top:0;background:#eef3e8;z-index:1}
+.fundmatrix thead small{white-space:nowrap}
+.vaultmax{display:flex;align-items:center;gap:5px;font-size:12px;margin-top:5px}
+html[data-theme=dark] .fundmatrix thead th{background:#293a30}
+.armourgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr));gap:12px;margin-top:14px}
+.armourcard{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;padding:14px;border:1px solid #cbd7c8;border-radius:12px;background:#f1f4e9;color:inherit;cursor:pointer}
+.armourcard.handed{border-color:#7eaa72;background:#d9ebcf}
+.armourcard span,.armourcard small{font-size:13px}
+.armourart{display:flex;gap:4px;flex-wrap:wrap;min-height:32px}
+.armourprogress,.armourprogress i{display:block;border-radius:8px}
+.armourprogress{width:100%;height:6px;background:#cdd9c9;margin-top:auto}
+.armourprogress i{height:100%;background:#598652}
+.armourpieces{margin:16px 0}
+.armourpieces h3{font-size:16px;margin:0 0 8px}
+.armourpiece,.armourhanded{display:flex;align-items:center;gap:10px;padding:8px;border-bottom:1px solid #d5ded1;cursor:pointer}
+.armourpiece input,.armourhanded input{width:18px;height:18px;accent-color:#547a50}
+.pieceplaceholder{display:inline-grid;place-items:center;width:32px;height:32px;flex-shrink:0}
+.armourbonus{padding:10px;border-radius:8px;background:#e1ebd6}
+.bubblerecommendations{padding-left:24px}
+.bubblerecommendations li{padding:4px}
+.bubblerecommendations button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:1px solid #d5ded1;border-radius:8px;background:#f1f4e9;padding:8px;color:inherit;cursor:pointer}
+.bubblerecommendations img{image-rendering:pixelated;object-fit:contain}
+.bubblerecommendations button>span:first-of-type{flex:1}
+.bubblerecommendations small{display:block;color:#657669}
+html[data-theme=dark] :is(.armourcard,.bubblerecommendations button,.armourbonus){background:#293a30;border-color:#435b49;color:#dce8dc}
+html[data-theme=dark] .armourcard.handed{background:#294d32;border-color:#719c6a}
+html[data-theme=dark] .bubblerecommendations small{color:#a9bcae}

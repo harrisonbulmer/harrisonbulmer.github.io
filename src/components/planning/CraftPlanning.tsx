@@ -17,12 +17,12 @@ export function CraftPlanning({progress,update}:TrackerProps){
  const c=progress.collections||emptyCollections();
  const [tab,setTab]=useState(1),[query,setQuery]=useState('');
  const selected=catalog.recipes.filter(r=>(c.crafts[r.id]||0)>0);
- const available=catalog.recipes.filter(r=>r.station==='Anvil'&&(query.trim()||r.tab===tab)&&r.name.toLowerCase().includes(query.trim().toLowerCase()));
+ const available=catalog.recipes.filter(r=>r.station!=='Forge'&&(query.trim()||r.tab===tab)&&r.name.toLowerCase().includes(query.trim().toLowerCase()));
  const totals=useMemo(()=>craftTotals(c.crafts),[c.crafts]);
  const set=(id:string,n:number)=>update(p=>({...p,crafts:{...p.crafts,[id]:n}}));
  return <><PlanningHeading title="Craft Planning" description="Choose items and quantities to see their recipe trees and combined raw materials."/>
   <section className="panel planningpanel"><h2>Anvil recipes</h2>
-   <div className="tabs">{[1,2,3,4,5,6,7,8].map(t=><button key={t} className={tab===t&&!query?'chosen':''} onClick={()=>{setTab(t);setQuery('');}}>Anvil {t}</button>)}</div>
+   <div className="tabs">{[1,2,3,4,5,6,7,0].map(t=><button key={t} className={tab===t&&!query?'chosen':''} onClick={()=>{setTab(t);setQuery('');}}>{t?'Anvil '+t:'Other recipes'}</button>)}</div>
    <input className="listsearch planningsearch" placeholder="Search all anvil recipes…" value={query} onChange={e=>setQuery(e.target.value)}/>
    <div className="recipechoices">{available.map(r=><button key={r.id} className={'recipechoice '+(c.crafts[r.id]?'chosen':'')} onClick={()=>set(r.id,c.crafts[r.id]||1)}>
     <TrackerArt name={'recipe-'+r.id}/><span>{r.name}{!!c.crafts[r.id]&&<small>Selected</small>}</span></button>)}</div>

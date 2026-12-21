@@ -5,6 +5,7 @@ import { NumberField } from './NumberField';
 import { Icon } from './icons';
 import { getPrinterGrid, PrinterGridView } from './PrinterGrid';
 import { AlchemyUpgradeTracker } from './PlanningTrackers';
+import { AlchemyRecommendations } from './components/AlchemyRecommendations';
 import type { CollectionProgress } from './schema';
 import data from './data/alchemy-construction.json';
 import './systems-workspace.css';
@@ -63,13 +64,16 @@ function SystemCollection({kind,entries,levels,setLevel,items}:{kind:string;entr
 }
 export function AlchemyWorkspace({progress,update,items,updateCollections}:Props&{updateCollections:(fn:(c:CollectionProgress)=>CollectionProgress)=>void}){
  const s=progress.systems||emptySystems();
- const [tab,setTab]=useState<'Bubbles'|'Vials'|'Upgrades'>('Bubbles');
+ const [tab,setTab]=useState<'Bubbles'|'Vials'|'Upgrades'|'Upgrade order'>('Bubbles');
+ const [recommended,setRecommended]=useState<SystemEntry|null>(null);
  const key=tab==='Bubbles'?'bubbles':'vials';
  return <><div className="pagehead"><div className="eyebrow">WORLD 2</div><h1>Alchemy</h1><p>Track cauldron bubbles and vials, and see the materials needed to unlock them.</p></div>
-  <div className="tabs systemtabs">{(['Bubbles','Vials','Upgrades'] as const).map(t=><button key={t} className={tab===t?'chosen':''} onClick={()=>setTab(t)}>{t}</button>)}</div>
+  <div className="tabs systemtabs">{(['Bubbles','Vials','Upgrades','Upgrade order'] as const).map(t=><button key={t} className={tab===t?'chosen':''} onClick={()=>setTab(t)}>{t}</button>)}</div>
   {tab==='Bubbles'&&<p className="muted">Bubbles unlock in cauldron order. Materials shown are for upgrading the bubble.</p>}
   {tab==='Vials'&&<p className="muted">Select a vial to see its unlock material and liquid. Vial tiles show the associated material.</p>}
-  {tab==='Upgrades'?<AlchemyUpgradeTracker progress={progress} update={updateCollections}/>:<SystemCollection key={key} kind={tab} entries={catalog[key]} levels={s[key]} items={items} setLevel={(id,n)=>update(p=>({...p,[key]:{...p[key],[id]:n}}))}/>}
+  {tab==='Upgrade order'?<AlchemyRecommendations levels={s.bubbles} onSelect={setRecommended}/>:tab==='Upgrades'?<AlchemyUpgradeTracker progress={progress} update={updateCollections}/>:<SystemCollection key={key} kind={tab} entries={catalog[key]} levels={s[key]} items={items} setLevel={(id,n)=>update(p=>({...p,[key]:{...p[key],[id]:n}}))}/>}
+  {recommended&&<EntryEditor entry={recommended} kind="Bubbles" level={s.bubbles[recommended.id]||0} items={items}
+   close={()=>setRecommended(null)} save={n=>update(p=>({...p,bubbles:{...p.bubbles,[recommended.id]:n}}))}/>}
  </>;
 }
 export function ConstructionWorkspace({progress,update,items}:Props){

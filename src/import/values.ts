@@ -29,7 +29,7 @@ export function readEnvelope(input:unknown){
  let envelope=record(input);
  if(envelope.profile)envelope=record(envelope.profile);
  const raw=record(envelope.data??envelope);
- const names=[envelope.charNames,envelope.playerNames,envelope.playernames,envelope.PlayerNames,raw.PlayerNames,raw.playerNames,raw.playernames]
-  .map(list).find(a=>a.length>0)||[];
+ const names=[envelope.charNames,envelope.characterNames,envelope.playerNames,envelope.playernames,envelope.PlayerNames,raw.charNames,raw.PlayerNames,raw.playerNames,raw.playernames]
+  .map(list).find(a=>a.some(v=>typeof v==='string'&&v.trim()||!!record(v).name))||[];
  return {envelope,raw,names};
 }

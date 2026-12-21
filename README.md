@@ -62,7 +62,7 @@ The printer board shows five standard held samples, two active prints and up to 
 
 ### Craft planning and account trackers
 
-**Craft Planning** selects recipes by Anvil tab, expands intermediate recipes and base Forge ore costs, and totals shared materials. The totals exclude existing inventory and cost reductions. **Upgrade Vault** estimates copper coin costs using the recorded levels and current discount. Future discount changes can affect the total.
+**Craft Planning** selects recipes by Anvil tab, expands intermediate recipes and base Forge ore costs, and totals shared materials. The totals exclude existing inventory and cost reductions. Anvil tabs use the published game tool mapping and [DigitalTQ's anvil reference](https://www.digitaltq.com/wiki/idleon/anvil-tab-1). Unmatched recipes remain under Other recipes. Refresh the reference with `node scripts/ingest-anvil-tabs.mjs --refresh` before regenerating the planning catalog.
 
 **Resource Fund**, **Armour Smithy**, and **Pet Collection** record purchases, handed-in sets, and companion counts. Alchemy includes an **Upgrades** view for cauldron, liquid, vial and player upgrades. Toolbox JSON import reads these fields when present. Companion groups and bundle labels come from the Toolbox catalog. Pets without a known group appear under Other pets.
 
@@ -70,7 +70,7 @@ The bundled planning catalog is derived from [Idleon Toolbox](https://github.com
 
 ### Toolbox JSON import
 
-Open **Toolbox import** and paste or select the Raw Game JSON or Copy for Support export from [Idleon Toolbox](https://idleontoolbox.com/). Review the preview before applying. Matching character levels, stamps, statues, cards, bubbles, vials, buildings and printer samples are imported where their fields are recognized. Existing unrelated characters and notes remain.
+Open **Toolbox import** and paste or select the **Copy for Support** export from [Idleon Toolbox](https://idleontoolbox.com/). This includes character names and companion data. Raw Game JSON can omit both. Review the preview before applying. Matching character levels, stamps, statues, cards, bubbles, vials, buildings and printer samples are imported where their fields are recognized. Existing unrelated characters and notes remain.
 
 The app does not sign in to Toolbox or continuously sync. Printer rates imported from the save are base sample rates and can differ from boosted in-game output. Some special card bonuses and Zenith statue grades require manual review.
 

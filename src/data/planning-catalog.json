@@ -1,6 +1,6 @@
 {
  "source": "https://raw.githubusercontent.com/Morta1/IdleonToolbox/main/data/website-data/",
- "fetchedAt": "2026-12-20T18:31:08.180Z",
+ "fetchedAt": "2026-12-21T01:15:32.754Z",
  "recipes": [
   {
    "id": "EquipmentPunching1",
@@ -605,7 +605,7 @@
   {
    "id": "EquipmentShirts2",
    "name": "Blue Tee",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -629,7 +629,7 @@
   {
    "id": "EquipmentPendant10",
    "name": "Sleek Shank",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -658,7 +658,7 @@
   {
    "id": "EquipmentShoes15",
    "name": "Iron Boots",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -682,7 +682,7 @@
   {
    "id": "EquipmentRings3",
    "name": "Steel Band",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -696,7 +696,7 @@
   {
    "id": "EquipmentHats8",
    "name": "Purple Tupacband",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -720,7 +720,7 @@
   {
    "id": "FoodMining1",
    "name": "Icing Ironbite",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -739,7 +739,7 @@
   {
    "id": "FoodChoppin1",
    "name": "Saucy Logfries",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -758,7 +758,7 @@
   {
    "id": "EquipmentShoes7",
    "name": "Goo Galoshes",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -782,7 +782,7 @@
   {
    "id": "EquipmentShirts10",
    "name": "Fur Shirt",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -801,7 +801,7 @@
   {
    "id": "EquipmentShirts20",
    "name": "Hide Shirt",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -825,7 +825,7 @@
   {
    "id": "OilBarrel5",
    "name": "Eco Friendly Oil",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -844,7 +844,7 @@
   {
    "id": "EquipmentRings14",
    "name": "Dooble Goopi",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -868,7 +868,7 @@
   {
    "id": "EquipmentPants15",
    "name": "Bleached Designer Wode Patch Pants",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -892,7 +892,7 @@
   {
    "id": "EquipmentPants18",
    "name": "Dirty Coal Miner Baggy Soot Pants",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -911,7 +911,7 @@
   {
    "id": "Peanut",
    "name": "Peanut",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -935,7 +935,7 @@
   {
    "id": "PeanutG",
    "name": "Golden Peanut",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -954,7 +954,7 @@
   {
    "id": "InvBag102",
    "name": "Blunderbag",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -978,7 +978,7 @@
   {
    "id": "EquipmentShirts25",
    "name": "Purple Tee",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1002,7 +1002,7 @@
   {
    "id": "EquipmentShirts24",
    "name": "Green Tee",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1026,7 +1026,7 @@
   {
    "id": "EquipmentShirts3",
    "name": "Black Tee",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1055,7 +1055,7 @@
   {
    "id": "BadgeG1",
    "name": "Blunderhills NPC Completion Token",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1079,7 +1079,7 @@
   {
    "id": "BadgeG2",
    "name": "Blunder Skills Completion Token",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1103,7 +1103,7 @@
   {
    "id": "BadgeG3",
    "name": "Blunderhills Misc Completion Token",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1132,7 +1132,7 @@
   {
    "id": "EquipmentHats67",
    "name": "Acorn Topper",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1151,7 +1151,7 @@
   {
    "id": "NPCtoken1",
    "name": "Easy Blunderhills NPC Token",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1180,7 +1180,7 @@
   {
    "id": "NPCtoken2",
    "name": "Med Blunderhills NPC Token",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1209,7 +1209,7 @@
   {
    "id": "NPCtoken3",
    "name": "Hard Blunderhills NPC Token",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1238,7 +1238,7 @@
   {
    "id": "EquipmentRings26",
    "name": "Serrated Rex Ring",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1353,7 +1353,7 @@
   {
    "id": "EquipmentPants22",
    "name": "Fishing Overalls",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1372,7 +1372,7 @@
   {
    "id": "EquipmentPants23",
    "name": "Bandito Pantaloon",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1391,7 +1391,7 @@
   {
    "id": "EquipmentPendant34",
    "name": "Charred Pendant",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1410,7 +1410,7 @@
   {
    "id": "EquipmentPendant17",
    "name": "Chaotic Amarok Pendant",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1434,7 +1434,7 @@
   {
    "id": "FishingRod2",
    "name": "Copper Fish Rod",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1453,7 +1453,7 @@
   {
    "id": "MaxCapBagFi1",
    "name": "Cramped Fish Pouch",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1467,7 +1467,7 @@
   {
    "id": "CatchingNet2",
    "name": "Copper Netted Net",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1486,7 +1486,7 @@
   {
    "id": "MaxCapBagB1",
    "name": "Cramped Bug Pouch",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1500,7 +1500,7 @@
   {
    "id": "FishingRod3",
    "name": "Iron Fishing Rod",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1524,7 +1524,7 @@
   {
    "id": "MaxCapBagFi2",
    "name": "Small Fish Pouch",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1543,7 +1543,7 @@
   {
    "id": "CatchingNet3",
    "name": "Reinforced Net",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1567,7 +1567,7 @@
   {
    "id": "MaxCapBagB2",
    "name": "Small Bug Pouch",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1586,7 +1586,7 @@
   {
    "id": "TrapBoxSet2",
    "name": "Silkskin Traps",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1605,7 +1605,7 @@
   {
    "id": "MaxCapBagTr1",
    "name": "Small Critter Pouch",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1624,7 +1624,7 @@
   {
    "id": "WorshipSkull2",
    "name": "Ceramic Skull",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -1643,7 +1643,7 @@
   {
    "id": "MaxCapBagS1",
    "name": "Small Soul Pouch",
-   "tab": 2,
+   "tab": 1,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2503,7 +2503,7 @@
   {
    "id": "Quest13",
    "name": "Empty Box",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2527,7 +2527,7 @@
   {
    "id": "Quest35",
    "name": "Googley Eyes",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2551,7 +2551,7 @@
   {
    "id": "Bullet",
    "name": "Bullet",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2570,7 +2570,7 @@
   {
    "id": "BulletB",
    "name": "FMJ Bullet",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2589,7 +2589,7 @@
   {
    "id": "EquipmentHats64",
    "name": "Nuget Cake Fedora",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2613,7 +2613,7 @@
   {
    "id": "TestObj13",
    "name": "Viking Cap",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2637,7 +2637,7 @@
   {
    "id": "EquipmentHats41",
    "name": "Sleek Coif",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2661,7 +2661,7 @@
   {
    "id": "EquipmentHats26",
    "name": "Witch Hat",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2685,7 +2685,7 @@
   {
    "id": "EquipmentShirts40",
    "name": "Mining Overalls",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2709,7 +2709,7 @@
   {
    "id": "EquipmentShirts5",
    "name": "Studded Hide",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2733,7 +2733,7 @@
   {
    "id": "EquipmentShirts23",
    "name": "Feral Leathering",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2757,7 +2757,7 @@
   {
    "id": "EquipmentShirts22",
    "name": "Furled Robes",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2781,7 +2781,7 @@
   {
    "id": "EquipmentShoes16",
    "name": "Cavern Trekkers",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2810,7 +2810,7 @@
   {
    "id": "EquipmentShoes18",
    "name": "Angler Boots",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2839,7 +2839,7 @@
   {
    "id": "EquipmentShoes19",
    "name": "Bandito Boots",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2868,7 +2868,7 @@
   {
    "id": "EquipmentShoes17",
    "name": "Logger Heels",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2897,7 +2897,7 @@
   {
    "id": "FoodFish1",
    "name": "Slurpin Herm",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2916,7 +2916,7 @@
   {
    "id": "FoodCatch1",
    "name": "Buttered Toasted Butter",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2935,7 +2935,7 @@
   {
    "id": "Quest36",
    "name": "Dootjat Eye",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2959,7 +2959,7 @@
   {
    "id": "InvBag103",
    "name": "Sandy Satchel",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -2983,7 +2983,7 @@
   {
    "id": "EquipmentHats52",
    "name": "Efaunt Helmet",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3012,7 +3012,7 @@
   {
    "id": "EquipmentShirts26",
    "name": "Efaunt Ribcage",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3036,7 +3036,7 @@
   {
    "id": "EquipmentPants20",
    "name": "Efaunt Hipilium",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3060,7 +3060,7 @@
   {
    "id": "EquipmentShoes21",
    "name": "Efaunts Broken Ankles",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3084,7 +3084,7 @@
   {
    "id": "EquipmentRings16",
    "name": "Efaunt Trunculus",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3113,7 +3113,7 @@
   {
    "id": "EquipmentRings27",
    "name": "Protectors Pride",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3137,7 +3137,7 @@
   {
    "id": "EquipmentPendant27",
    "name": "Skullfish Pendant",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3156,7 +3156,7 @@
   {
    "id": "EquipmentPendant36",
    "name": "Butterfly Pendant",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3175,7 +3175,7 @@
   {
    "id": "TrapBoxSet3",
    "name": "Wooden Traps",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3194,7 +3194,7 @@
   {
    "id": "MaxCapBagTr3",
    "name": "Sizable Critter Pouch",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3213,7 +3213,7 @@
   {
    "id": "WorshipSkull3",
    "name": "Horned Skull",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3232,7 +3232,7 @@
   {
    "id": "MaxCapBagS3",
    "name": "Sizable Soul Pouch",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3251,7 +3251,7 @@
   {
    "id": "BadgeD1",
    "name": "Yumyum Desert NPC Completion Token",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3275,7 +3275,7 @@
   {
    "id": "BadgeD2",
    "name": "Yumyum Skills Completion Token",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3299,7 +3299,7 @@
   {
    "id": "BadgeD3",
    "name": "Yumyum Misc Completion Token",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3328,7 +3328,7 @@
   {
    "id": "ResetCompletedS",
    "name": "Star Talent Reset Potion",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3347,7 +3347,7 @@
   {
    "id": "NPCtoken28",
    "name": "Easy Yumyum Dez NPC Token",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3376,7 +3376,7 @@
   {
    "id": "NPCtoken29",
    "name": "Med Yumyum Dez NPC Token",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3405,7 +3405,7 @@
   {
    "id": "NPCtoken30",
    "name": "Hard Yumyum Dez NPC Token",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -3434,7 +3434,7 @@
   {
    "id": "EquipmentRings38",
    "name": "Starstrut Ring",
-   "tab": 3,
+   "tab": 2,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4486,7 +4486,7 @@
   {
    "id": "EquipmentHats61",
    "name": "Mark of Member",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4510,7 +4510,7 @@
   {
    "id": "EquipmentHats58",
    "name": "Murmillo Helm",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4529,7 +4529,7 @@
   {
    "id": "EquipmentHats59",
    "name": "Conquistador Plume",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4548,7 +4548,7 @@
   {
    "id": "EquipmentHats60",
    "name": "Adornment of the High Priest",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4567,7 +4567,7 @@
   {
    "id": "EquipmentShirts31",
    "name": "Member Hoodie",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4591,7 +4591,7 @@
   {
    "id": "EquipmentShirts28",
    "name": "Damascus Plates",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4610,7 +4610,7 @@
   {
    "id": "EquipmentShirts29",
    "name": "Evergreen Wraps",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4629,7 +4629,7 @@
   {
    "id": "EquipmentShirts30",
    "name": "Elegantine Robes",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4648,7 +4648,7 @@
   {
    "id": "FoodTrapping1",
    "name": "Critter Numnums",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4667,7 +4667,7 @@
   {
    "id": "FoodWorship1",
    "name": "Soulble Gum",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4686,7 +4686,7 @@
   {
    "id": "InvBag109",
    "name": "Shivering Sack",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4710,7 +4710,7 @@
   {
    "id": "EquipmentHats66",
    "name": "Honker Hat",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4734,7 +4734,7 @@
   {
    "id": "BadgeI1",
    "name": "Tundra NPC Completion Token",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4758,7 +4758,7 @@
   {
    "id": "BadgeI2",
    "name": "Tundra Skills Completion Token",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4782,7 +4782,7 @@
   {
    "id": "BadgeI3",
    "name": "Tundra Misc Completion Token",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4811,7 +4811,7 @@
   {
    "id": "Quest68",
    "name": "Bucket of Slush",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4835,7 +4835,7 @@
   {
    "id": "NPCtoken39",
    "name": "Easy FB Tundra NPC Token",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4859,7 +4859,7 @@
   {
    "id": "NPCtoken40",
    "name": "Med FB Tundra NPC Token",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4883,7 +4883,7 @@
   {
    "id": "NPCtoken41",
    "name": "Hard FB Tundra NPC Token",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4902,7 +4902,7 @@
   {
    "id": "EquipmentPendant25",
    "name": "Chizoars Caustic Scarf",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4926,7 +4926,7 @@
   {
    "id": "EquipmentHats68",
    "name": "Chizoar Helmet",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4955,7 +4955,7 @@
   {
    "id": "EquipmentShirts6",
    "name": "Chizoar Bodyplate",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -4984,7 +4984,7 @@
   {
    "id": "EquipmentPants9",
    "name": "Chizoar Scaled Leggings",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -5013,7 +5013,7 @@
   {
    "id": "EquipmentShoes23",
    "name": "Chizoar Walkers",
-   "tab": 4,
+   "tab": 3,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6236,7 +6236,7 @@
   {
    "id": "InvBag111",
    "name": "Peeper Pouch",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6265,7 +6265,7 @@
   {
    "id": "DNAgun1",
    "name": "Bolstered DNA Splicer",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6284,7 +6284,7 @@
   {
    "id": "DNAgun2",
    "name": "Double Barreled DNA Splicer",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6303,7 +6303,7 @@
   {
    "id": "DNAgun3",
    "name": "Ergonomic DNA Splicer",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6322,7 +6322,7 @@
   {
    "id": "Timecandy2",
    "name": "2 HR Time Candy",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6336,7 +6336,7 @@
   {
    "id": "Timecandy3",
    "name": "4 HR Time Candy",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6350,7 +6350,7 @@
   {
    "id": "Timecandy4",
    "name": "12 HR Time Candy",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6364,7 +6364,7 @@
   {
    "id": "Timecandy5",
    "name": "24 HR Time Candy",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6378,7 +6378,7 @@
   {
    "id": "EquipmentHats74",
    "name": "Thin Veil of The Troll",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6407,7 +6407,7 @@
   {
    "id": "EquipmentShirts34",
    "name": "Trollish Garb",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6436,7 +6436,7 @@
   {
    "id": "EquipmentPants8",
    "name": "Twisted Scales",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6465,7 +6465,7 @@
   {
    "id": "EquipmentShoes34",
    "name": "Soles of the Troll",
-   "tab": 5,
+   "tab": 4,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -6981,7 +6981,7 @@
   {
    "id": "EquipmentHats83",
    "name": "Skulled Helmet of the Divine",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7005,7 +7005,7 @@
   {
    "id": "EquipmentShirts36",
    "name": "Serrated Chest of the Divine",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7024,7 +7024,7 @@
   {
    "id": "EquipmentPants27",
    "name": "Spiked Leggings of the Divine",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7043,7 +7043,7 @@
   {
    "id": "EquipmentShoes36",
    "name": "Devious Slippers of the Divine",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7062,7 +7062,7 @@
   {
    "id": "EquipmentPunching9",
    "name": "Crackled Skull Destroyer",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7091,7 +7091,7 @@
   {
    "id": "EquipmentSword7",
    "name": "Skull Lance",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7120,7 +7120,7 @@
   {
    "id": "EquipmentBows12",
    "name": "Spine Tingler Sniper",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7149,7 +7149,7 @@
   {
    "id": "EquipmentWands11",
    "name": "Staff of the Undead Plague",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7178,7 +7178,7 @@
   {
    "id": "EquipmentPendant30",
    "name": "The Divine Scarf",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7207,7 +7207,7 @@
   {
    "id": "EquipmentHats107",
    "name": "Shiny Bored Beanie",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7231,7 +7231,7 @@
   {
    "id": "EquipmentShoes39",
    "name": "Divvy Slippers",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7255,7 +7255,7 @@
   {
    "id": "EquipmentRings35",
    "name": "Zero Point Stopwatch",
-   "tab": 6,
+   "tab": 5,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7737,7 +7737,7 @@
   {
    "id": "EquipmentRings36",
    "name": "Demented Emperor Opal",
-   "tab": 6,
+   "tab": 7,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -7756,7 +7756,7 @@
   {
    "id": "EquipmentPendant35",
    "name": "Bramble of the Emperor",
-   "tab": 6,
+   "tab": 7,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -8307,7 +8307,7 @@
   {
    "id": "EquipmentHats119",
    "name": "Emperor Kabuto",
-   "tab": 7,
+   "tab": 6,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -8326,7 +8326,7 @@
   {
    "id": "EquipmentShirts39",
    "name": "Emperor Sokutai Ho",
-   "tab": 7,
+   "tab": 6,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -8345,7 +8345,7 @@
   {
    "id": "EquipmentPants31",
    "name": "Emperor Zubon",
-   "tab": 7,
+   "tab": 6,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -8364,7 +8364,7 @@
   {
    "id": "EquipmentShoes40",
    "name": "Emperor Geta",
-   "tab": 7,
+   "tab": 6,
    "station": "Anvil",
    "output": 1,
    "materials": [
@@ -8824,29 +8824,10 @@
    ]
   },
   {
-   "id": "EquipmentHats151",
-   "name": "",
-   "tab": 7,
-   "station": "Anvil",
-   "output": 1,
-   "materials": [
-    {
-     "id": "EquipmentHats119",
-     "name": "Emperor Kabuto",
-     "amount": 1
-    },
-    {
-     "id": "PrehistriumBar",
-     "name": "Prehistrium Bar",
-     "amount": 150000
-    }
-   ]
-  },
-  {
    "id": "EquipmentShirts42",
    "name": "Brimstone Armament",
-   "tab": 7,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -8869,8 +8850,8 @@
   {
    "id": "EquipmentPants33",
    "name": "Brimstone Stronguards",
-   "tab": 7,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -8893,8 +8874,8 @@
   {
    "id": "EquipmentShoes42",
    "name": "Brimstone Battleboots",
-   "tab": 7,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -8917,8 +8898,8 @@
   {
    "id": "EquipmentPunching13",
    "name": "Brimstone Bruisers ",
-   "tab": 7,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -8936,8 +8917,8 @@
   {
    "id": "EquipmentSword11",
    "name": "Brimstone Warraxe",
-   "tab": 7,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -8960,8 +8941,8 @@
   {
    "id": "EquipmentBows16",
    "name": "Brimstone Launcher",
-   "tab": 7,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -8984,8 +8965,8 @@
   {
    "id": "EquipmentWands15",
    "name": "Brimstone Aegistaff",
-   "tab": 7,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9132,8 +9113,8 @@
   {
    "id": "EquipmentPendant19",
    "name": "Cedar Pendant",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9146,8 +9127,8 @@
   {
    "id": "EquipmentPendant20",
    "name": "Fishhead Pendant",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9160,8 +9141,8 @@
   {
    "id": "EquipmentPendant21",
    "name": "Deathly Cluster Pendant",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9174,8 +9155,8 @@
   {
    "id": "EquipmentPendant22",
    "name": "Hallowed Tail Pendant",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9188,8 +9169,8 @@
   {
    "id": "EquipmentPendant23",
    "name": "Persephones Bouquet",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9202,8 +9183,8 @@
   {
    "id": "EquipmentRings21",
    "name": "Elf Twist Ring",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9216,8 +9197,8 @@
   {
    "id": "EquipmentRings20",
    "name": "Rex Ring",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9230,8 +9211,8 @@
   {
    "id": "EquipmentRings19",
    "name": "Bejeweled Ring",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9244,8 +9225,8 @@
   {
    "id": "EquipmentRings22",
    "name": "Tenacity Ring",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -9258,8 +9239,8 @@
   {
    "id": "EquipmentRings18",
    "name": "The Emperor's Opal",
-   "tab": 8,
-   "station": "Anvil",
+   "tab": 0,
+   "station": "Other",
    "output": 1,
    "materials": [
     {
@@ -13017,7 +12998,9 @@
    "group": "Legacy Pets",
    "bundle": "KING DOOT PACK",
    "effect": "All Divinities from World 5 count as Active",
-   "upgradedEffect": "All Divinities count as Active, and 1.25x Divinity PTS gain"
+   "upgradedEffect": "All Divinities count as Active, and 1.25x Divinity PTS gain",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 1,
@@ -13025,7 +13008,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "+25 Lv for all Talents",
-   "upgradedEffect": "+35 Lv for all Talents"
+   "upgradedEffect": "+35 Lv for all Talents",
+   "bonus": 25,
+   "upgradedBonus": 35
   },
   {
    "index": 2,
@@ -13033,7 +13018,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "You can use Storage Chest anywhere in Quickref",
-   "upgradedEffect": "Use Storage Chest from anywhere, and +30% Carry Capacity"
+   "upgradedEffect": "Use Storage Chest from anywhere, and +30% Carry Capacity",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 3,
@@ -13041,7 +13028,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "{100% Drop Rate and Class Exp",
-   "upgradedEffect": "{130% Drop Rate and Class Exp"
+   "upgradedEffect": "{130% Drop Rate and Class Exp",
+   "bonus": 100,
+   "upgradedBonus": 130
   },
   {
    "index": 4,
@@ -13049,7 +13038,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "All big bubbles in Alchemy count as equipped",
-   "upgradedEffect": "All big bubbles in Alchemy count as equipped"
+   "upgradedEffect": "All big bubbles in Alchemy count as equipped",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 5,
@@ -13057,7 +13048,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "{5% All Skill Efficiency",
-   "upgradedEffect": "{8% All Skill Efficiency"
+   "upgradedEffect": "{8% All Skill Efficiency",
+   "bonus": 5,
+   "upgradedBonus": 8
   },
   {
    "index": 6,
@@ -13065,7 +13058,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "{5% AFK Gains Rate for Fighting and Skills",
-   "upgradedEffect": "{8% AFK Gains Rate for Fighting and Skills"
+   "upgradedEffect": "{8% AFK Gains Rate for Fighting and Skills",
+   "bonus": 5,
+   "upgradedBonus": 8
   },
   {
    "index": 7,
@@ -13073,7 +13068,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "+25% Golden Balls earned in Arcade for Upgrades",
-   "upgradedEffect": "+50% Golden Balls earned in Arcade for Upgrades"
+   "upgradedEffect": "+50% Golden Balls earned in Arcade for Upgrades",
+   "bonus": 1,
+   "upgradedBonus": 2
   },
   {
    "index": 8,
@@ -13081,7 +13078,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "+15 Base All Stats (STR/AGI/WIS/LUK)",
-   "upgradedEffect": "+20 Base All Stats (STR/AGI/WIS/LUK)"
+   "upgradedEffect": "+20 Base All Stats (STR/AGI/WIS/LUK)",
+   "bonus": 15,
+   "upgradedBonus": 20
   },
   {
    "index": 9,
@@ -13089,7 +13088,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "+20% All Skill EXP",
-   "upgradedEffect": "+30% All Skill EXP"
+   "upgradedEffect": "+30% All Skill EXP",
+   "bonus": 20,
+   "upgradedBonus": 30
   },
   {
    "index": 10,
@@ -13097,7 +13098,9 @@
    "group": "Legacy Pets",
    "bundle": "",
    "effect": "+10% Total Damage",
-   "upgradedEffect": "+15% Total Damage"
+   "upgradedEffect": "+15% Total Damage",
+   "bonus": 10,
+   "upgradedBonus": 15
   },
   {
    "index": 11,
@@ -13105,7 +13108,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Only 100 of these exist in IdleOn...",
-   "upgradedEffect": "Only 100 of these exist in IdleOn..."
+   "upgradedEffect": "Only 100 of these exist in IdleOn...",
+   "bonus": 10,
+   "upgradedBonus": 10
   },
   {
    "index": 12,
@@ -13113,7 +13118,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "10x Total Damage",
-   "upgradedEffect": "15x Total Damage"
+   "upgradedEffect": "15x Total Damage",
+   "bonus": 9,
+   "upgradedBonus": 14
   },
   {
    "index": 13,
@@ -13121,7 +13128,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "3x Villager EXP and +25 Opals",
-   "upgradedEffect": "4x Villager EXP and +33 Opals"
+   "upgradedEffect": "4x Villager EXP and +33 Opals",
+   "bonus": 1,
+   "upgradedBonus": 1.34
   },
   {
    "index": 14,
@@ -13129,7 +13138,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "2x Kills for Opening Portals and Deathnote",
-   "upgradedEffect": "3x Kills for Opening Portals and Deathnote"
+   "upgradedEffect": "3x Kills for Opening Portals and Deathnote",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 15,
@@ -13137,7 +13148,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "3.50x faster Equinox Bar Fill Rate",
-   "upgradedEffect": "5.00x faster Equinox Bar Fill Rate"
+   "upgradedEffect": "5.00x faster Equinox Bar Fill Rate",
+   "bonus": 2.5,
+   "upgradedBonus": 4
   },
   {
    "index": 16,
@@ -13145,7 +13158,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "1.75x Lab EXP and Divinity EXP Gain",
-   "upgradedEffect": "2.00x Lab EXP and Divinity EXP Gain"
+   "upgradedEffect": "2.00x Lab EXP and Divinity EXP Gain",
+   "bonus": 0.75,
+   "upgradedBonus": 1
   },
   {
    "index": 17,
@@ -13153,7 +13168,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "3d Printer samples grow {1%/day for 100 days",
-   "upgradedEffect": "3d Printer samples grow {2%/day for 100 days"
+   "upgradedEffect": "3d Printer samples grow {2%/day for 100 days",
+   "bonus": 1,
+   "upgradedBonus": 2
   },
   {
    "index": 18,
@@ -13161,7 +13178,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "{25% Carry Capacity for all item types",
-   "upgradedEffect": "{35% Carry Capacity for all item types"
+   "upgradedEffect": "{35% Carry Capacity for all item types",
+   "bonus": 25,
+   "upgradedBonus": 35
   },
   {
    "index": 19,
@@ -13169,7 +13188,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "{5% Ballot Bonus Multi (World 2 feature)",
-   "upgradedEffect": "{8% Ballot Bonus Multi (World 2 feature)"
+   "upgradedEffect": "{8% Ballot Bonus Multi (World 2 feature)",
+   "bonus": 5,
+   "upgradedBonus": 8
   },
   {
    "index": 20,
@@ -13177,7 +13198,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "{30 Talent Points for all classes",
-   "upgradedEffect": "{40 Talent Points for all classes"
+   "upgradedEffect": "{40 Talent Points for all classes",
+   "bonus": 30,
+   "upgradedBonus": 40
   },
   {
    "index": 21,
@@ -13185,7 +13208,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "+15% Defence",
-   "upgradedEffect": "+20% Defence"
+   "upgradedEffect": "+20% Defence",
+   "bonus": 15,
+   "upgradedBonus": 20
   },
   {
    "index": 22,
@@ -13193,7 +13218,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "+15% Drop Rate",
-   "upgradedEffect": "+20% Drop Rate"
+   "upgradedEffect": "+20% Drop Rate",
+   "bonus": 15,
+   "upgradedBonus": 20
   },
   {
    "index": 23,
@@ -13201,7 +13228,9 @@
    "group": "Fallen Spirits",
    "bundle": "",
    "effect": "+15% Accuracy",
-   "upgradedEffect": "+20% Accuracy"
+   "upgradedEffect": "+20% Accuracy",
+   "bonus": 15,
+   "upgradedBonus": 20
   },
   {
    "index": 24,
@@ -13209,7 +13238,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "4x Coins from Mobs",
-   "upgradedEffect": "6x Coins from Mobs"
+   "upgradedEffect": "6x Coins from Mobs",
+   "bonus": 3,
+   "upgradedBonus": 5
   },
   {
    "index": 25,
@@ -13217,7 +13248,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{50% AFK Gains",
-   "upgradedEffect": "{70% AFK Gains"
+   "upgradedEffect": "{70% AFK Gains",
+   "bonus": 50,
+   "upgradedBonus": 70
   },
   {
    "index": 26,
@@ -13225,7 +13258,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "1.30x Drop Rate",
-   "upgradedEffect": "1.50x Drop Rate"
+   "upgradedEffect": "1.50x Drop Rate",
+   "bonus": 0.3,
+   "upgradedBonus": 0.5
   },
   {
    "index": 27,
@@ -13233,7 +13268,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2.00x Gold Ball Shop Bonuses",
-   "upgradedEffect": "2.50x Gold Ball Shop Bonuses"
+   "upgradedEffect": "2.50x Gold Ball Shop Bonuses",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 28,
@@ -13241,7 +13278,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{30% AFK gains for World 7 skills, and {1 Worldclass Showcase Slot in Gallery",
-   "upgradedEffect": "{40% AFK gains for World 7 skills, and {2 Worldclass Showcase Slots in Gallery"
+   "upgradedEffect": "{40% AFK gains for World 7 skills, and {2 Worldclass Showcase Slots in Gallery",
+   "bonus": 30,
+   "upgradedBonus": 40
   },
   {
    "index": 29,
@@ -13249,7 +13288,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "1.50x Kills for Opening Portals and Deathnote",
-   "upgradedEffect": "1.75x Kills for Opening Portals and Deathnote"
+   "upgradedEffect": "1.75x Kills for Opening Portals and Deathnote",
+   "bonus": 0.5,
+   "upgradedBonus": 0.75
   },
   {
    "index": 30,
@@ -13257,7 +13298,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2x Friend Bonuses, {2 Friend Bonus Slots, Auto Loot, Storage Quickref Usage, Infinite Teleporting",
-   "upgradedEffect": "2.5x Friend Bonuses, {3 Friend Bonus Slots, Auto Loot, Storage Quickref Usage, Infinite Teleporting"
+   "upgradedEffect": "2.5x Friend Bonuses, {3 Friend Bonus Slots, Auto Loot, Storage Quickref Usage, Infinite Teleporting",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 31,
@@ -13265,7 +13308,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{15% Hat Rack Bonus Multi",
-   "upgradedEffect": "{25% Hat Rack Bonus Multi"
+   "upgradedEffect": "{25% Hat Rack Bonus Multi",
+   "bonus": 15,
+   "upgradedBonus": 25
   },
   {
    "index": 32,
@@ -13273,7 +13318,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2x Class EXP gain and 2x All Skill EXP gain",
-   "upgradedEffect": "2.5x Class EXP gain and 2.5x All Skill EXP gain"
+   "upgradedEffect": "2.5x Class EXP gain and 2.5x All Skill EXP gain",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 33,
@@ -13281,7 +13328,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2x Total Damage, and 2x Class EXP gain",
-   "upgradedEffect": "2.5x Total Damage, and 2.5x Class EXP gain"
+   "upgradedEffect": "2.5x Total Damage, and 2.5x Class EXP gain",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 34,
@@ -13289,7 +13338,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "3x Class EXP gain",
-   "upgradedEffect": "4x Class EXP gain"
+   "upgradedEffect": "4x Class EXP gain",
+   "bonus": 2,
+   "upgradedBonus": 3
   },
   {
    "index": 35,
@@ -13297,7 +13348,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2x Refinery Salts produced (affects POW produced in Refinery)",
-   "upgradedEffect": "3x Refinery Salts produced (affects POW produced in Refinery)"
+   "upgradedEffect": "3x Refinery Salts produced (affects POW produced in Refinery)",
+   "bonus": 1,
+   "upgradedBonus": 2
   },
   {
    "index": 36,
@@ -13305,7 +13358,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{200% Gold Balls gained from the Arcade,",
-   "upgradedEffect": "{300% Gold Balls gained from the Arcade,"
+   "upgradedEffect": "{300% Gold Balls gained from the Arcade,",
+   "bonus": 200,
+   "upgradedBonus": 300
   },
   {
    "index": 37,
@@ -13313,7 +13368,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "10x Class EXP and {10 Legend Talent PTS",
-   "upgradedEffect": "15x Class EXP and {15 Legend Talent PTS"
+   "upgradedEffect": "15x Class EXP and {15 Legend Talent PTS",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 38,
@@ -13321,7 +13378,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "4x Coins from monsters, and 4x Masterclass drops",
-   "upgradedEffect": "6x Coins from monsters, and 6x Masterclass drops"
+   "upgradedEffect": "6x Coins from monsters, and 6x Masterclass drops",
+   "bonus": 3,
+   "upgradedBonus": 5
   },
   {
    "index": 39,
@@ -13329,7 +13388,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "+50% Meritocracy Bonus Multi (World 7 feature)",
-   "upgradedEffect": "+75% Meritocracy Bonus Multi (World 7 feature)"
+   "upgradedEffect": "+75% Meritocracy Bonus Multi (World 7 feature)",
+   "bonus": 50,
+   "upgradedBonus": 75
   },
   {
    "index": 40,
@@ -13337,7 +13398,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "1.75x Daily Reef Coral (World 7 feature)",
-   "upgradedEffect": "2.00x Daily Reef Coral (World 7 feature)"
+   "upgradedEffect": "2.00x Daily Reef Coral (World 7 feature)",
+   "bonus": 0.75,
+   "upgradedBonus": 1
   },
   {
    "index": 41,
@@ -13345,7 +13408,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "{40% Ballot Bonus Multi (World 2 feature)",
-   "upgradedEffect": "{50% Ballot Bonus Multi (World 2 feature)"
+   "upgradedEffect": "{50% Ballot Bonus Multi (World 2 feature)",
+   "bonus": 40,
+   "upgradedBonus": 50
   },
   {
    "index": 42,
@@ -13353,7 +13418,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "{1 Grade for 2 Gallery Showcases (World 7 feature)",
-   "upgradedEffect": "{1 Grade for 3 Gallery Showcases (World 7 feature)"
+   "upgradedEffect": "{1 Grade for 3 Gallery Showcases (World 7 feature)",
+   "bonus": 2,
+   "upgradedBonus": 3
   },
   {
    "index": 43,
@@ -13361,7 +13428,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "1.25x Artifact Find chance (World 5 feature)",
-   "upgradedEffect": "1.50x Artifact Find chance (World 5 feature)"
+   "upgradedEffect": "1.50x Artifact Find chance (World 5 feature)",
+   "bonus": 0.25,
+   "upgradedBonus": 0.5
   },
   {
    "index": 44,
@@ -13369,7 +13438,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "{1 Friend Bonus slot",
-   "upgradedEffect": "{1 Friend Bonus slot and {25% Friend Bonuses"
+   "upgradedEffect": "{1 Friend Bonus slot and {25% Friend Bonuses",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 45,
@@ -13377,7 +13448,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "1.50x Coins from monsters",
-   "upgradedEffect": "2.50x Coins from monsters"
+   "upgradedEffect": "2.50x Coins from monsters",
+   "bonus": 0.5,
+   "upgradedBonus": 1.5
   },
   {
    "index": 46,
@@ -13385,7 +13458,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "+15% faster Alchemy Brew Speed",
-   "upgradedEffect": "+25% faster Alchemy Brew Speed"
+   "upgradedEffect": "+25% faster Alchemy Brew Speed",
+   "bonus": 15,
+   "upgradedBonus": 25
   },
   {
    "index": 47,
@@ -13393,7 +13468,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "+10% Class EXP",
-   "upgradedEffect": "+15% Class EXP"
+   "upgradedEffect": "+15% Class EXP",
+   "bonus": 10,
+   "upgradedBonus": 15
   },
   {
    "index": 48,
@@ -13401,7 +13478,9 @@
    "group": "Shallow Waters",
    "bundle": "",
    "effect": "+5% Golden Food bonus",
-   "upgradedEffect": "+7% Golden Food bonus"
+   "upgradedEffect": "+7% Golden Food bonus",
+   "bonus": 5,
+   "upgradedBonus": 7
   },
   {
    "index": 49,
@@ -13409,7 +13488,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{30% Gallery Bonus Multi (World 7 feature)",
-   "upgradedEffect": "{50% Gallery Bonus Multi (World 7 feature)"
+   "upgradedEffect": "{50% Gallery Bonus Multi (World 7 feature)",
+   "bonus": 30,
+   "upgradedBonus": 50
   },
   {
    "index": 50,
@@ -13417,7 +13498,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{25% Class EXP, {25% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate",
-   "upgradedEffect": "{50% Class EXP, {50% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate"
+   "upgradedEffect": "{50% Class EXP, {50% Drop Rate, 1.01x Class EXP, and 1.01x Drop Rate",
+   "bonus": 25,
+   "upgradedBonus": 50
   },
   {
    "index": 51,
@@ -13425,7 +13508,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "3x bonuses from Orion, Poppy, and Bubba (and all future Clickers)",
-   "upgradedEffect": "5x bonuses from Orion, Poppy, and Bubba (and all future Clickers)"
+   "upgradedEffect": "5x bonuses from Orion, Poppy, and Bubba (and all future Clickers)",
+   "bonus": 2,
+   "upgradedBonus": 4
   },
   {
    "index": 52,
@@ -13433,7 +13518,9 @@
    "group": "Exclusive Pets",
    "bundle": "JELLY JOY PACK",
    "effect": "1.50x Research EXP gain (World 7 feature)",
-   "upgradedEffect": "1.80x Research EXP gain (World 7 feature)"
+   "upgradedEffect": "1.80x Research EXP gain (World 7 feature)",
+   "bonus": 0.5,
+   "upgradedBonus": 0.8
   },
   {
    "index": 53,
@@ -13441,7 +13528,9 @@
    "group": "Exclusive Pets",
    "bundle": "KOISOME PACK",
    "effect": "100x Gaming Bits gained (World 5 feature)",
-   "upgradedEffect": "500x Gaming Bits gained (World 5 feature)"
+   "upgradedEffect": "500x Gaming Bits gained (World 5 feature)",
+   "bonus": 99,
+   "upgradedBonus": 499
   },
   {
    "index": 54,
@@ -13449,7 +13538,9 @@
    "group": "Exclusive Pets",
    "bundle": "NEONSCALE PACK",
    "effect": "{1 new Research Shape, shows up after you get Research LV. 20",
-   "upgradedEffect": "{1 Research Shape, and a new 1.50x Research EXP multi"
+   "upgradedEffect": "{1 Research Shape, and a new 1.50x Research EXP multi",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 55,
@@ -13457,7 +13548,9 @@
    "group": "Exclusive Pets",
    "bundle": "PIRATE PACK",
    "effect": "Multiplies ALL Research Grid bonuses by 1.15x (World 7 feature)",
-   "upgradedEffect": "Multiplies ALL Research Grid bonuses by 1.25x (World 7 feature)"
+   "upgradedEffect": "Multiplies ALL Research Grid bonuses by 1.25x (World 7 feature)",
+   "bonus": 15,
+   "upgradedBonus": 25
   },
   {
    "index": 56,
@@ -13465,7 +13558,9 @@
    "group": "Exclusive Pets",
    "bundle": "MAGNIFISH PACK",
    "effect": "25x Sailing Loot, 100x Captain EXP, and 5x Artifact Find Chance",
-   "upgradedEffect": "100x Sailing Loot, 400x Captain EXP, and 20x Artifact Find Chance"
+   "upgradedEffect": "100x Sailing Loot, 400x Captain EXP, and 20x Artifact Find Chance",
+   "bonus": 25,
+   "upgradedBonus": 100
   },
   {
    "index": 57,
@@ -13473,7 +13568,9 @@
    "group": "Exclusive Pets",
    "bundle": "DREADNAUGHT PACK",
    "effect": "Glimbo's Swap Meet's prices are 5.00x cheaper (World 7 feature)",
-   "upgradedEffect": "Glimbo's Swap Meet's prices are 15.00x cheaper (World 7 feature)"
+   "upgradedEffect": "Glimbo's Swap Meet's prices are 15.00x cheaper (World 7 feature)",
+   "bonus": 80,
+   "upgradedBonus": 93.34
   },
   {
    "index": 58,
@@ -13481,7 +13578,9 @@
    "group": "Other pets",
    "bundle": "SUPADUPA BUBBA",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 59,
@@ -13489,7 +13588,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 60,
@@ -13497,7 +13598,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 61,
@@ -13505,7 +13608,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 62,
@@ -13513,7 +13618,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 63,
@@ -13521,7 +13628,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 64,
@@ -13529,7 +13638,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 65,
@@ -13537,7 +13648,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 66,
@@ -13545,7 +13658,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 67,
@@ -13553,7 +13668,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 68,
@@ -13561,7 +13678,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 69,
@@ -13569,7 +13688,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 70,
@@ -13577,7 +13698,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 71,
@@ -13585,7 +13708,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 72,
@@ -13593,7 +13718,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 73,
@@ -13601,7 +13728,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 74,
@@ -13609,7 +13738,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 75,
@@ -13617,7 +13748,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 76,
@@ -13625,7 +13758,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 77,
@@ -13633,7 +13768,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 78,
@@ -13641,7 +13778,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 79,
@@ -13649,7 +13788,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 80,
@@ -13657,7 +13798,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 81,
@@ -13665,7 +13808,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 82,
@@ -13673,7 +13818,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 83,
@@ -13681,7 +13828,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 84,
@@ -13689,7 +13838,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 85,
@@ -13697,7 +13848,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 86,
@@ -13705,7 +13858,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 87,
@@ -13713,7 +13868,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "3x Cooking Mastery EXP gain and {5 PTS for Cooking Mastery",
-   "upgradedEffect": "4x Cooking Mastery EXP gain and {7 PTS for Cooking Mastery"
+   "upgradedEffect": "4x Cooking Mastery EXP gain and {7 PTS for Cooking Mastery",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 88,
@@ -13721,7 +13878,9 @@
    "group": "Exclusive Pets",
    "bundle": "HIVEMIND PACK",
    "effect": "{50% Prisma Bubble bonus multi and {5 Prisma Bubbles",
-   "upgradedEffect": "{75% Prisma Bubble bonus multi and {7 Prisma Bubbles"
+   "upgradedEffect": "{75% Prisma Bubble bonus multi and {7 Prisma Bubbles",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 89,
@@ -13729,7 +13888,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 90,
@@ -13737,7 +13898,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 91,
@@ -13745,7 +13908,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 92,
@@ -13753,7 +13918,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 94,
@@ -13761,7 +13928,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 95,
@@ -13769,7 +13938,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 96,
@@ -13777,7 +13948,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 98,
@@ -13785,7 +13958,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 99,
@@ -13793,7 +13968,9 @@
    "group": "Exclusive Pets",
    "bundle": "CRYOLOGY PACK",
    "effect": "All Upgrade Vault upgrades are 50% cheaper!",
-   "upgradedEffect": "All Upgrade Vault upgrades are 75% cheaper!"
+   "upgradedEffect": "All Upgrade Vault upgrades are 75% cheaper!",
+   "bonus": 50,
+   "upgradedBonus": 75
   },
   {
    "index": 100,
@@ -13801,7 +13978,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 101,
@@ -13809,7 +13988,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 102,
@@ -13817,7 +13998,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 103,
@@ -13825,7 +14008,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 104,
@@ -13833,7 +14018,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 105,
@@ -13841,7 +14028,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{10% Cape Vine Bonus Multi",
-   "upgradedEffect": "{20% Cape Vine Bonus Multi"
+   "upgradedEffect": "{20% Cape Vine Bonus Multi",
+   "bonus": 10,
+   "upgradedBonus": 20
   },
   {
    "index": 106,
@@ -13849,7 +14038,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 107,
@@ -13857,7 +14048,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 108,
@@ -13865,7 +14058,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 109,
@@ -13873,7 +14068,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "10x Farming Sticker find chance",
-   "upgradedEffect": "20x Farming Sticker find chance"
+   "upgradedEffect": "20x Farming Sticker find chance",
+   "bonus": 9,
+   "upgradedBonus": 19
   },
   {
    "index": 110,
@@ -13881,7 +14078,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 111,
@@ -13889,7 +14088,9 @@
    "group": "Exclusive Pets",
    "bundle": "CLAMMIE PACK",
    "effect": "{100% Class EXP and Drop Rate",
-   "upgradedEffect": "{150% Class EXP and Drop Rate"
+   "upgradedEffect": "{150% Class EXP and Drop Rate",
+   "bonus": 100,
+   "upgradedBonus": 150
   },
   {
    "index": 112,
@@ -13897,7 +14098,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 113,
@@ -13905,7 +14108,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 114,
@@ -13913,7 +14118,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 115,
@@ -13921,7 +14128,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 116,
@@ -13929,7 +14138,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{30% Lumi Hourly Gains for the Luminous Menagerie",
-   "upgradedEffect": "+80% Lumi Hourly Gains for the Luminous Menagerie"
+   "upgradedEffect": "+80% Lumi Hourly Gains for the Luminous Menagerie",
+   "bonus": 30,
+   "upgradedBonus": 80
   },
   {
    "index": 117,
@@ -13937,7 +14148,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 118,
@@ -13945,7 +14158,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 119,
@@ -13953,7 +14168,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 120,
@@ -13961,7 +14178,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 121,
@@ -13969,7 +14188,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 122,
@@ -13977,7 +14198,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 123,
@@ -13985,7 +14208,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 124,
@@ -13993,7 +14218,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 125,
@@ -14001,7 +14228,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 126,
@@ -14009,7 +14238,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "4x Summoning EXP gain",
-   "upgradedEffect": "7x Summoning EXP gain"
+   "upgradedEffect": "7x Summoning EXP gain",
+   "bonus": 3,
+   "upgradedBonus": 6
   },
   {
    "index": 127,
@@ -14017,7 +14248,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 128,
@@ -14025,7 +14258,9 @@
    "group": "Exclusive Pets",
    "bundle": "BABY TROLL PACK",
    "effect": "{100% Class EXP and 1.50x Class EXP Multi",
-   "upgradedEffect": "{300% Class EXP and 1.75x Class EXP Multi"
+   "upgradedEffect": "{300% Class EXP and 1.75x Class EXP Multi",
+   "bonus": 100,
+   "upgradedBonus": 300
   },
   {
    "index": 129,
@@ -14033,7 +14268,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 130,
@@ -14041,7 +14278,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 131,
@@ -14049,7 +14288,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 132,
@@ -14057,7 +14298,9 @@
    "group": "Exclusive Pets",
    "bundle": "MAMA TROLL PACK",
    "effect": "{100% Drop Rate and 1.50x Drop Rate Multi",
-   "upgradedEffect": "{300% Drop Rate and 1.70x Drop Rate Multi"
+   "upgradedEffect": "{300% Drop Rate and 1.70x Drop Rate Multi",
+   "bonus": 100,
+   "upgradedBonus": 300
   },
   {
    "index": 133,
@@ -14065,7 +14308,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 134,
@@ -14073,7 +14318,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 135,
@@ -14081,7 +14328,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2x LVs for Monuments Bonuses when selecting Rewards!",
-   "upgradedEffect": "3x LVs for Monuments Bonuses when selecting Rewards!"
+   "upgradedEffect": "3x LVs for Monuments Bonuses when selecting Rewards!",
+   "bonus": 100,
+   "upgradedBonus": 200
   },
   {
    "index": 136,
@@ -14089,7 +14338,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 137,
@@ -14097,7 +14348,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 138,
@@ -14105,7 +14358,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 139,
@@ -14113,7 +14368,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 140,
@@ -14121,7 +14378,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 141,
@@ -14129,7 +14388,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "3x Resources from Outposts for Royal Guardian",
-   "upgradedEffect": "5x Resources from Outposts for Royal Guardian"
+   "upgradedEffect": "5x Resources from Outposts for Royal Guardian",
+   "bonus": 2,
+   "upgradedBonus": 4
   },
   {
    "index": 142,
@@ -14137,7 +14398,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 143,
@@ -14145,7 +14408,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "20x total Spelunking POW, and 2x Minehead Currency Gain!",
-   "upgradedEffect": "30x total Spelunking POW, and 3x Minehead Currency Gain!"
+   "upgradedEffect": "30x total Spelunking POW, and 3x Minehead Currency Gain!",
+   "bonus": 20,
+   "upgradedBonus": 30
   },
   {
    "index": 144,
@@ -14153,7 +14418,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 145,
@@ -14161,7 +14428,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "3x Class EXP gain",
-   "upgradedEffect": "4x Class EXP gain"
+   "upgradedEffect": "4x Class EXP gain",
+   "bonus": 2,
+   "upgradedBonus": 3
   },
   {
    "index": 146,
@@ -14169,7 +14438,9 @@
    "group": "Other pets",
    "bundle": "",
    "effect": "Not officially in the game and may never be",
-   "upgradedEffect": "Not officially in the game and may never be"
+   "upgradedEffect": "Not officially in the game and may never be",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 147,
@@ -14177,7 +14448,9 @@
    "group": "Exclusive Pets",
    "bundle": "MANTA RAY PACK",
    "effect": "All bonuses from The Button in W7 are 1.50x bigger",
-   "upgradedEffect": "All bonuses from The Button in W7 are 1.75x bigger"
+   "upgradedEffect": "All bonuses from The Button in W7 are 1.75x bigger",
+   "bonus": 50,
+   "upgradedBonus": 75
   },
   {
    "index": 148,
@@ -14185,7 +14458,9 @@
    "group": "Exclusive Pets",
    "bundle": "GLOWING PACK",
    "effect": "Both {200 and 1.20x Max Stamina for Spelunking!",
-   "upgradedEffect": "Both +500 and 1.50x Max Stamina for Spelunking!"
+   "upgradedEffect": "Both +500 and 1.50x Max Stamina for Spelunking!",
+   "bonus": 20,
+   "upgradedBonus": 50
   },
   {
    "index": 149,
@@ -14193,7 +14468,9 @@
    "group": "Exclusive Pets",
    "bundle": "ANCIENT PACK",
    "effect": "{1 Minehead Doubler, {1 Sushi Doubler, and {1 Jelly Operator Doubler",
-   "upgradedEffect": "{2 Minehead Doublers, {2 Sushi Doublers, and {2 Jelly Operator Doublers"
+   "upgradedEffect": "{2 Minehead Doublers, {2 Sushi Doublers, and {2 Jelly Operator Doublers",
+   "bonus": 1,
+   "upgradedBonus": 2
   },
   {
    "index": 150,
@@ -14201,7 +14478,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 151,
@@ -14209,7 +14488,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 152,
@@ -14217,7 +14498,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 153,
@@ -14225,7 +14508,9 @@
    "group": "Exclusive Pets",
    "bundle": "NIGHTMARE PACK",
    "effect": "{10 Research PTS, {20% Research AFK Gains, 2x Research EXP Gain, and {1 Magnifier",
-   "upgradedEffect": "{15 Research PTS, {30% Research AFK Gains, 3x Research EXP Gain, and {1 Magnifier"
+   "upgradedEffect": "{15 Research PTS, {30% Research AFK Gains, 3x Research EXP Gain, and {1 Magnifier",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 154,
@@ -14233,7 +14518,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "1.60x Kills multi, and 2x Artifact Find Chance for Sailing!",
-   "upgradedEffect": "2x Kills multi, and 3x Artifact Find Chance for Sailing!"
+   "upgradedEffect": "2x Kills multi, and 3x Artifact Find Chance for Sailing!",
+   "bonus": 0.6,
+   "upgradedBonus": 1
   },
   {
    "index": 155,
@@ -14241,7 +14528,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{2500% additive Gold Food bonus effect",
-   "upgradedEffect": "{4000% additive Gold Food bonus effect"
+   "upgradedEffect": "{4000% additive Gold Food bonus effect",
+   "bonus": 2500,
+   "upgradedBonus": 4000
   },
   {
    "index": 156,
@@ -14249,7 +14538,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{15% Total Damage",
-   "upgradedEffect": "{25% Total Damage"
+   "upgradedEffect": "{25% Total Damage",
+   "bonus": 15,
+   "upgradedBonus": 25
   },
   {
    "index": 157,
@@ -14257,7 +14548,9 @@
    "group": "Exclusive Pets",
    "bundle": "MECHANIC PACK",
    "effect": "2x Construction Build Speed",
-   "upgradedEffect": "3x Construction Build Speed"
+   "upgradedEffect": "3x Construction Build Speed",
+   "bonus": 100,
+   "upgradedBonus": 200
   },
   {
    "index": 158,
@@ -14265,7 +14558,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{15% Drop Rate",
-   "upgradedEffect": "{20% Drop Rate"
+   "upgradedEffect": "{20% Drop Rate",
+   "bonus": 15,
+   "upgradedBonus": 20
   },
   {
    "index": 159,
@@ -14273,7 +14568,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2.5x Coins from Mobs",
-   "upgradedEffect": "4x Coins from Mobs"
+   "upgradedEffect": "4x Coins from Mobs",
+   "bonus": 1.5,
+   "upgradedBonus": 3
   },
   {
    "index": 160,
@@ -14281,7 +14578,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "3x Total Damage, 5x Class EXP gain, 1.5x Drop Rate",
-   "upgradedEffect": "5x Total Damage, 9x Class EXP gain, 2x Drop Rate"
+   "upgradedEffect": "5x Total Damage, 9x Class EXP gain, 2x Drop Rate",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 161,
@@ -14289,7 +14588,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "2x bonuses from Bonus Ballot and Multi Meritocracy",
-   "upgradedEffect": "2.5x bonuses from Bonus Ballot and Multi Meritocracy"
+   "upgradedEffect": "2.5x bonuses from Bonus Ballot and Multi Meritocracy",
+   "bonus": 100,
+   "upgradedBonus": 150
   },
   {
    "index": 162,
@@ -14297,7 +14598,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "All meals are 5x cheaper to level up, and give 1.25x higher bonuses!",
-   "upgradedEffect": "All meals are 8x cheaper to level up, and give 1.40x higher bonuses!"
+   "upgradedEffect": "All meals are 8x cheaper to level up, and give 1.40x higher bonuses!",
+   "bonus": 1,
+   "upgradedBonus": 1.6
   },
   {
    "index": 163,
@@ -14305,7 +14608,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "100x Jade Gain, 40x Ninja Stealth, and 2.50x Sneaking EXP",
-   "upgradedEffect": "150x Jade Gain, 60x Ninja Stealth, and 3.25x Sneaking EXP"
+   "upgradedEffect": "150x Jade Gain, 60x Ninja Stealth, and 3.25x Sneaking EXP",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 164,
@@ -14313,7 +14618,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 165,
@@ -14321,7 +14628,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 166,
@@ -14329,7 +14638,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 167,
@@ -14337,7 +14648,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "Thanks a million for rescuing me from the Fortune Mill!",
-   "upgradedEffect": "Thanks a million for rescuing me from the Fortune Mill, for real!"
+   "upgradedEffect": "Thanks a million for rescuing me from the Fortune Mill, for real!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 168,
@@ -14345,7 +14658,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "1.50x Damage, 1.40x Class EXP, 1.30x Drop Rate, and 1.20x extra Kills",
-   "upgradedEffect": "1.75x Damage, 1.60x Class EXP, 1.45x Drop Rate, and 1.30x extra Kills"
+   "upgradedEffect": "1.75x Damage, 1.60x Class EXP, 1.45x Drop Rate, and 1.30x extra Kills",
+   "bonus": 1,
+   "upgradedBonus": 1.5
   },
   {
    "index": 169,
@@ -14353,7 +14668,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "All daily ribbons have a 50% chance to be +1 Tier, 40% for +3 Tiers, and 10% for +5 Tiers",
-   "upgradedEffect": "All daily ribbons have a 50% chance to be +1 Tier, 40% for +4 Tiers, and 10% for +8 Tiers"
+   "upgradedEffect": "All daily ribbons have a 50% chance to be +1 Tier, 40% for +4 Tiers, and 10% for +8 Tiers",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 170,
@@ -14361,7 +14678,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "1.25x Total Damage",
-   "upgradedEffect": "1.35x Total Damage"
+   "upgradedEffect": "1.35x Total Damage",
+   "bonus": 0.25,
+   "upgradedBonus": 0.35
   },
   {
    "index": 171,
@@ -14369,7 +14688,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{100% additive Crystal Monster Spawn chance",
-   "upgradedEffect": "{175% additive Crystal Monster Spawn chance"
+   "upgradedEffect": "{175% additive Crystal Monster Spawn chance",
+   "bonus": 100,
+   "upgradedBonus": 175
   },
   {
    "index": 172,
@@ -14377,7 +14698,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "{20% Marble and Parchment drop rate for Royal Guardians",
-   "upgradedEffect": "{35% Marble and Parchment drop rate for Royal Guardians"
+   "upgradedEffect": "{35% Marble and Parchment drop rate for Royal Guardians",
+   "bonus": 20,
+   "upgradedBonus": 35
   },
   {
    "index": 173,
@@ -14385,7 +14708,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Get +2 Omnijade. Each one now gives +2 LVs daily without raising cost.",
-   "upgradedEffect": "Get +3 Omnijade. Each now gives +3 LVs daily without raising cost."
+   "upgradedEffect": "Get +3 Omnijade. Each now gives +3 LVs daily without raising cost.",
+   "bonus": 2,
+   "upgradedBonus": 3
   },
   {
    "index": 174,
@@ -14393,7 +14718,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "+10000% additive Gold Food bonus effect and 1.50x multiplier to Gold Food",
-   "upgradedEffect": "+20000% additive Gold Food bonus effect and 2x multiplier to Gold Food"
+   "upgradedEffect": "+20000% additive Gold Food bonus effect and 2x multiplier to Gold Food",
+   "bonus": 1,
+   "upgradedBonus": 2
   },
   {
    "index": 175,
@@ -14401,7 +14728,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 176,
@@ -14409,7 +14738,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 177,
@@ -14417,7 +14748,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Congratulations on winning the Tournament!",
-   "upgradedEffect": "Congratulations on winning the Tournament!"
+   "upgradedEffect": "Congratulations on winning the Tournament!",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 178,
@@ -14425,7 +14758,9 @@
    "group": "Special Pets",
    "bundle": "",
    "effect": "Guppy got memory of goldfish... Guppy forgot what his bonus is, for now...",
-   "upgradedEffect": "Bonus still unknown... for now..."
+   "upgradedEffect": "Bonus still unknown... for now...",
+   "bonus": 1,
+   "upgradedBonus": 1
   },
   {
    "index": 179,
@@ -14433,7 +14768,9 @@
    "group": "Exclusive Pets",
    "bundle": "",
    "effect": "2x all Ore Muncher EXP Gain",
-   "upgradedEffect": "3.5x all Ore Muncher EXP Gain"
+   "upgradedEffect": "3.5x all Ore Muncher EXP Gain",
+   "bonus": 100,
+   "upgradedBonus": 250
   }
  ],
  "vault": [

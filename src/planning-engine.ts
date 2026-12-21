@@ -25,16 +25,22 @@ export function craftTotals(chosen:Record<string,number>){
  }
  return {raw:raw.sort((a,b)=>a.name.localeCompare(b.name)),cycles:[...cycles]};
 }
-export function vaultCost(index:number,level:number,levels:Record<string,number>,discount:number){
+type VaultDiscounts={vaultDiscount:number;vaultDarts:number;vaultCompanion:number;vaultMax?:Record<string,number>};
+export function vaultCost(index:number,level:number,levels:Record<string,number>,discounts:VaultDiscounts){
  const u=catalog.vault[index];if(!u)return 0;
- const vaultReduction=1/(1+(levels['13']||0)*catalog.vault[13].bonus/100);
- const other=Math.max(0.01,1-discount/100);
- const factor=index<33?Math.max(0.001,vaultReduction*other):other*Math.pow(1.1,Math.max(0,index-61));
+ // Toolbox applies the vault discount only to upgrades 0–32.
+ const vaultLevel=index===13?level:levels['13']||0;
+ const vaultReduction=1/(1+vaultLevel*catalog.vault[13].bonus/100);
+ const darts=1/(1+discounts.vaultDarts/100);
+ const companion=Math.max(0.1,1-discounts.vaultCompanion/100);
+ const sushi=Math.max(0.1,1-discounts.vaultDiscount/100);
+ const factor=(index<33?Math.max(0.001,vaultReduction*darts):Math.max(0.01,darts)*Math.pow(1.1,Math.max(0,index-61)))*companion*sushi;
  return factor*(level+(u.base+level)*Math.pow(u.scale,level));
 }
-export function vaultRemaining(index:number,levels:Record<string,number>,discount:number){
+export function vaultRemaining(index:number,levels:Record<string,number>,discounts:VaultDiscounts){
  const u=catalog.vault[index];let total=0;
- for(let l=Math.min(levels[index]||0,u.max);l<u.max;l++)total+=vaultCost(index,l,levels,discount);
+ const max=discounts.vaultMax?.[index]||u.max;
+ for(let l=Math.min(levels[index]||0,max);l<max;l++)total+=vaultCost(index,l,levels,discounts);
  return total;
 }
 export const formatAmount=(n:number)=>Number.isFinite(n)?(n>=1e9? n.toExponential(3):new Intl.NumberFormat(undefined,{maximumFractionDigits:2}).format(n)):'—';

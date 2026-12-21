@@ -61,9 +61,37 @@ export function importAccountCollections(raw:Record<string,any>,envelope:Record<
  if(options[379]!==undefined){const handed=new Set(String(options[379]).split(','));
   for(const set of planning.sets){c.armorSets[set.id]=handed.has(set.id);sets++;}
  }
- const companion=record(envelope.companion??raw.Companions??raw.Companion);
- if(companion.l!==undefined){c.pets={};for(const copy of list(companion.l)){
-  const ix=String(copy).split(',')[0];if(/^\d+$/.test(ix)&&planning.pets.some(p=>p.index===Number(ix))){c.pets[ix]=(c.pets[ix]||0)+1;pets++;}
- }}
- return {vault,fund,sets,pets,hasPets:companion.l!==undefined};
+ if(options[437]!==undefined)c.vaultDarts=level(options[437]);
+ const sushi=list(raw.Sushi);
+ if(sushi.length){
+  const discovered=list(sushi[5]);
+  let unique=0;
+  while(unique<64&&discovered[unique]!==undefined&&Number(discovered[unique])>=0)unique++;
+  // Toolbox's sushi bonuses 38 and 47 unlock at 39 and 48 unique sushi.
+  c.vaultDiscount=unique>47?50:unique>38?25:0;
+ }
+ const companion=record(envelope.companion??envelope.companions??raw.Companions??raw.Companion);
+ const copies=companion.l??companion.list;
+ const hasPets=copies!==undefined;
+ if(hasPets){
+  const counts:Record<string,number>={},upgraded:Record<string,boolean>={};
+  for(const copy of list(copies)){
+   const obj=record(copy);
+   const fields=typeof copy==='string'?copy.split(','):[];
+   const ix=String(fields[0]??obj.index??'');
+   if(!/^\d+$/.test(ix)||!planning.pets.some(p=>p.index===Number(ix)))continue;
+   const count=fields.length?1:level(obj.copies??obj.count??(obj.acquired?1:0));
+   if(!count)continue;
+   counts[ix]=(counts[ix]||0)+count;pets+=count;
+   if(level(fields[4]??obj.level)>0)upgraded[ix]=true;
+  }
+  c.pets=counts;c.petUpgraded=upgraded;
+  const snake=planning.pets.find(p=>p.index===99);
+  const tokensOwned=[605,615,674].reduce((n,i)=>n+Math.min(1,level(options[i])),0);
+  const tokenText=String(options[606]??'');
+  const tokens=tokenText&&tokenText!=='0'?tokenText.split(','):[];
+  const snakeToken=tokens.length<=tokensOwned&&tokens.includes('99');
+  c.vaultCompanion=snake&&(counts['99']||snakeToken)?(upgraded['99']?snake.upgradedBonus:snake.bonus):0;
+ }
+ return {vault,fund,sets,pets,hasPets};
 }

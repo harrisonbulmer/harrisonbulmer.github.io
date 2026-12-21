@@ -2,7 +2,7 @@ import type { Character, Progress } from '../schema';
 import index from '../data/toolbox-index.json';
 import locations from '../data/source-locations.json';
 import talentCatalog from '../data/talent-catalog.json';
-import { decode as decoded, list, normalize as norm, level } from './values';
+import { decode as decoded, list, record, normalize as norm, level } from './values';
 const talents=talentCatalog as Record<string,{name:string;group:string;description:string}>;
 const skillNames=['','Mining','Smithing','Chopping','Fishing','Alchemy','Catching','Trapping','Construction','Worship','Cooking','Breeding','Laboratory','Sailing','Divinity','Gaming','Farming','Sneaking','Summoning','Spelunking','Research'];
 export function importCharacters(raw:Record<string,any>,names:unknown[],charSlots:number[],progress:Progress,cardIdByRaw:Map<string,string>,warnings:string[]){
@@ -12,7 +12,8 @@ export function importCharacters(raw:Record<string,any>,names:unknown[],charSlot
  for(const i of charSlots){
   const lv=list(raw['Lv0_'+i]);
   const rawName=names[i];
-  const importedName=typeof rawName==='string'&&rawName.trim()?rawName.trim():'';
+  const nameValue=typeof rawName==='string'?rawName:record(rawName).name;
+  const importedName=typeof nameValue==='string'?nameValue.trim():'';
   const old=progress.characters.find(c=>!usedIds.has(c.id)&&new RegExp('^toolbox-(?:slot-)?'+i+'(?:-|$)').test(c.id))
    ||progress.characters.find(c=>!usedIds.has(c.id)&&!!importedName&&norm(c.name)===norm(importedName))
    ||(progress.characters[i]&&!usedIds.has(progress.characters[i].id)?progress.characters[i]:undefined);

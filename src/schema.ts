@@ -22,9 +22,12 @@ export const characterSchema = z.object({
 const amountSchema=z.number().finite().nonnegative();
 const levelMap=z.record(z.number().int().nonnegative());
 export const collectionProgressSchema=z.object({
- crafts:levelMap.default({}),vault:levelMap.default({}),resourceFund:z.record(z.boolean()).default({}),
- armorSets:z.record(z.boolean()).default({}),pets:levelMap.default({}),alchemyUpgrades:levelMap.default({}),
- vaultDiscount:z.number().finite().min(0).max(100).default(0)
+ crafts:levelMap.default({}),vault:levelMap.default({}),vaultMax:levelMap.default({}),resourceFund:z.record(z.boolean()).default({}),
+ armorSets:z.record(z.boolean()).default({}),armorPieces:z.record(z.boolean()).default({}),
+ pets:levelMap.default({}),petUpgraded:z.record(z.boolean()).default({}),alchemyUpgrades:levelMap.default({}),
+ vaultDiscount:z.number().finite().min(0).max(100).default(0),
+ vaultDarts:z.number().finite().nonnegative().default(0),
+ vaultCompanion:z.number().finite().min(0).max(100).default(0)
 });
 export type CollectionProgress=z.infer<typeof collectionProgressSchema>;
 export const emptyCollections=():CollectionProgress=>collectionProgressSchema.parse({});

@@ -62,8 +62,9 @@ const sharedCraft=craftTotals({'EquipmentHats17':2,'EquipmentHats20':1});
 assert.ok(sharedCraft.raw.some(r=>r.id==='Copper'&&r.amount===140));
 assert.ok(sharedCraft.raw.some(r=>r.id==='Iron'&&r.amount===60));
 assert.equal(sharedCraft.cycles.length,0);
-assert.equal(vaultRemaining(0,{},0)>vaultRemaining(0,{'0':1},0),true);
-assert.ok(vaultCost(0,1,{},0)>vaultCost(0,0,{},0));
+const vaultDiscounts={vaultDiscount:0,vaultDarts:0,vaultCompanion:0};
+assert.equal(vaultRemaining(0,{},vaultDiscounts)>vaultRemaining(0,{'0':1},vaultDiscounts),true);
+assert.ok(vaultCost(0,1,{},vaultDiscounts)>vaultCost(0,0,{},vaultDiscounts));
 assert.ok(systemsCatalog.bubbles.length>100&&systemsCatalog.vials.length>70&&systemsCatalog.buildings.length>20);
 assert.equal(systemsCatalog.vialCosts.length,13);
 for(const list of [systemsCatalog.bubbles,systemsCatalog.vials,systemsCatalog.buildings]){

@@ -76,6 +76,7 @@ export function importToolbox(input:unknown,current:Progress,entries:Entry[],now
  const account=importAccountCollections(raw,envelope,alchemyCollections);
  progress.collections=alchemyCollections;
  if(charCount&&!names.length)warnings.push('This export has no character names. Copy the complete Toolbox support export to include them.');
+ if(!account.hasPets)warnings.push('This export has no companion data. Use Toolbox’s Copy for Support export to import pets. Existing pets were kept.');
  const summary=[charCount+' characters',stampCount+' stamps',statueCount+' statue levels',bubbleCount+' bubbles',vialCount+' vials',alchemy.upgrades+' alchemy upgrades',account.vault+' vault levels',account.fund+' resource fund entries',account.sets+' armour sets',account.pets+' pets',buildingCount+' buildings',cardCount+' cards',printCount+' active prints'].filter(s=>!s.startsWith('0 '));
  return {progress,summary,warnings:[...new Set(warnings)]};
 }

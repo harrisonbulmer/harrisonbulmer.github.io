@@ -38,9 +38,12 @@ try {
    if (!$request -or $request.Length -gt 8192) { continue }
    $parts = $request.Split(' ')
    if ($parts.Length -lt 2) { continue }
+   $requestHeaders = @{}
    for ($i = 0; $i -lt 100; $i++) {
     $line = $reader.ReadLine()
     if ([string]::IsNullOrEmpty($line)) { break }
+    $headerParts = $line -split ':', 2
+    if ($headerParts.Length -eq 2) { $requestHeaders[$headerParts[0].Trim()] = $headerParts[1].Trim() }
    }
    $status = '200 OK'
    $contentType = 'application/octet-stream'
@@ -51,6 +54,35 @@ try {
    } else {
     try {
      $path = [System.Uri]::UnescapeDataString(($parts[1] -split '\?')[0])
+     if ($path -in @('/api/toolbox/names','/api/toolbox/profile')) {
+      $contentType = 'application/json; charset=utf-8'
+      $body = [System.Text.Encoding]::UTF8.GetBytes('{"error":"Invalid request."}')
+      $status = '400 Bad Request'
+      $expectedKey = if ($path.EndsWith('/names')) { 'q' } else { 'name' }
+      $value = ''
+      foreach ($pair in (($parts[1] -split '\?', 2)[1] -split '&')) {
+       $kv = $pair -split '=', 2
+       if ($kv.Length -eq 2 -and $kv[0] -eq $expectedKey) { $value = [System.Uri]::UnescapeDataString($kv[1].Replace('+',' ')).Trim(); break }
+      }
+      $minimum = if ($expectedKey -eq 'q') { 2 } else { 1 }
+      $sameOrigin = !$requestHeaders.ContainsKey('Origin') -or $requestHeaders['Origin'] -in @("http://127.0.0.1:$port", "http://localhost:$port")
+      if (!$sameOrigin -or $requestHeaders['Sec-Fetch-Site'] -eq 'cross-site') {
+       $status = '403 Forbidden'; $body = [System.Text.Encoding]::UTF8.GetBytes('{"error":"Origin not allowed."}')
+      } elseif ($value.Length -ge $minimum -and $value.Length -le 64 -and $value -notmatch '[\x00-\x1f]') {
+       $encoded = [System.Uri]::EscapeDataString($value)
+       $upstream = if ($expectedKey -eq 'q') { "https://profiles.idleontoolbox.workers.dev/api/leaderboards/names?q=$encoded" } else { "https://profiles.idleontoolbox.workers.dev/api/profiles/?profile=$encoded" }
+       try {
+        $result = Invoke-WebRequest -Uri $upstream -Headers @{ Origin = 'https://idleontoolbox.com' } -UseBasicParsing -TimeoutSec 15 -MaximumRedirection 0
+        $body = $result.RawContentStream.ToArray(); $status = '200 OK'
+       } catch {
+        $code = 0
+        if ($_.Exception.Response) { $code = [int]$_.Exception.Response.StatusCode }
+        if ($code -eq 403) { $status = '403 Forbidden'; $body = [System.Text.Encoding]::UTF8.GetBytes('{"error":"This profile is private or unavailable on Toolbox."}') }
+        elseif ($code -eq 404) { $status = '404 Not Found'; $body = [System.Text.Encoding]::UTF8.GetBytes('{"error":"No shared profile was found."}') }
+        else { $status = '502 Bad Gateway'; $body = [System.Text.Encoding]::UTF8.GetBytes('{"error":"Could not reach Toolbox. Try again later."}') }
+       }
+      }
+     } else {
      if ($path -eq '/') { $path = '/index.html' }
      $relative = $path.TrimStart('/').Replace('/', [System.IO.Path]::DirectorySeparatorChar)
      $file = [System.IO.Path]::GetFullPath((Join-Path $root $relative))
@@ -61,6 +93,7 @@ try {
       $extension = [System.IO.Path]::GetExtension($file).ToLowerInvariant()
       if ($mime.ContainsKey($extension)) { $contentType = $mime[$extension] }
       $body = [System.IO.File]::ReadAllBytes($file)
+     }
      }
     } catch { $status = '400 Bad Request' }
    }

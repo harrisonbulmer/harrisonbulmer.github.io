@@ -9,7 +9,7 @@ $stream = [System.IO.File]::Open($output, [System.IO.FileMode]::Create)
 try {
  $archive = [System.IO.Compression.ZipArchive]::new($stream, [System.IO.Compression.ZipArchiveMode]::Create, $true)
  try {
-  $paths = @('src','public','scripts','portable','.github','.gitignore','AGENTS.md','index.html','package.json','package-lock.json','postcss.config.cjs','tailwind.config.cjs','tsconfig.json','vite.config.ts','README.md')
+  $paths = @('src','public','scripts','portable','relay','.github','.gitignore','AGENTS.md','index.html','package.json','package-lock.json','postcss.config.cjs','tailwind.config.cjs','tsconfig.json','vite.config.ts','README.md')
   foreach ($path in $paths) {
    $item = Get-Item -LiteralPath (Join-Path $project $path)
    $files = if ($item.PSIsContainer) { Get-ChildItem -LiteralPath $item.FullName -Recurse -File -Force } else { $item }

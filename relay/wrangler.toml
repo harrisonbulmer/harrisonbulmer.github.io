@@ -1,0 +1,6 @@
+name = "idleon-compass-toolbox-relay"
+main = "worker.mjs"
+compatibility_date = "2025-09-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://harrisonbulmer.github.io"

@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import type { Entry, Progress } from './schema';
 import { importToolbox, type ImportPreview } from './toolbox-import';
 import { Icon } from './icons';
+import { PublicToolboxImport } from './PublicToolboxImport';
 
 export function ToolboxImport({progress,entries,apply}:{progress:Progress;entries:Entry[];apply:(p:Progress)=>void}){
  const [json,setJson]=useState(''),[preview,setPreview]=useState<ImportPreview|null>(null);
@@ -12,6 +13,7 @@ export function ToolboxImport({progress,entries,apply}:{progress:Progress;entrie
   catch(e){setPreview(null);setMessage(e instanceof Error?e.message:'Could not read this export.');}
  };
  return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Bring your Idleon progress into this local workspace.</p></div>
+  <PublicToolboxImport onProfile={inspect} onReset={()=>{setPreview(null);setMessage('');}}/>
   <section className="panel systemsettings"><h2>Import JSON locally</h2>
    <p className="muted">Use Toolbox’s Copy for Support export to include character names and companion pets. Raw Game JSON may omit them. Paste it below or select a JSON file. The data stays on this device.</p>
    <textarea className="toolboxjson" value={json} onChange={e=>{const value=e.target.value;setJson(value);setPreview(null);if(value.trim()){try{inspect(JSON.parse(value));}catch{}}}} placeholder="Paste Toolbox JSON here"/>

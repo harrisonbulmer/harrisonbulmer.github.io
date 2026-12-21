@@ -5,6 +5,7 @@ import index from '../data/toolbox-index.json';
 import { list, normalize, level } from './values';
 import { statueIndex } from '../statue-index';
 import { importPets } from './pets';
+import { importOreMunchers } from './ore-munchers';
 
 export function importStampsAndStatues(raw:Record<string,any>,progress:Progress,entries:Entry[],slots:number[]){
  let stamps=0,statues=0;
@@ -52,6 +53,7 @@ export function importAlchemy(raw:Record<string,any>,systems:SystemsProgress,col
 
 export function importAccountCollections(raw:Record<string,any>,envelope:Record<string,any>,c:CollectionProgress){
  let vault=0,fund=0,sets=0,pets=0;
+ const munchers=importOreMunchers(raw,c.oreMunchers);
  const vaultRow=list(raw.UpgVault);
  for(const u of planning.vault)if(vaultRow[u.index]!==undefined){c.vault[u.index]=level(vaultRow[u.index]);vault++;}
  const fundRows=list(raw.ResFund);
@@ -82,5 +84,5 @@ export function importAccountCollections(raw:Record<string,any>,envelope:Record<
   const snakeToken=tokens.length<=tokensOwned&&tokens.includes('99');
   c.vaultCompanion=snake&&(c.pets['99']||snakeToken)?(c.petUpgraded['99']?snake.upgradedBonus:snake.bonus):0;
  }
- return {vault,fund,sets,pets,hasPets,unrecognizedPets:importedPets.unrecognized};
+ return {vault,fund,sets,pets,munchers,hasPets,unrecognizedPets:importedPets.unrecognized};
 }

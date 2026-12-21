@@ -1,0 +1,10 @@
+.oreart{object-fit:contain;image-rendering:pixelated;flex-shrink:0}
+.orecontrols{margin:12px 0}
+.orecontrols label{flex-wrap:wrap}
+.orecost,.oretotals,.oretotals>div{display:flex;align-items:center;gap:8px}
+.orecost{white-space:nowrap}
+.orelocked{opacity:.7}
+.oretable{min-width:560px}
+.oretable input[type=number]{width:76px}
+.oretotals{flex-wrap:wrap;margin:12px 0}
+.oretotals>div{padding:8px;border:1px solid #cbd7c8;border-radius:8px}

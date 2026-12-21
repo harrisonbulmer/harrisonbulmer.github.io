@@ -11,6 +11,8 @@ import { entryIcon, entryWorldLabel } from './entry-display';
 import { CharacterEditor } from './components/CharacterEditor';
 import { CharactersPage } from './pages/CharactersPage';
 import { GearGuidePage } from './pages/GearGuidePage';
+import { WorkspacePage } from './pages/WorkspacePage';
+import { OreMuncherTracker } from './components/planning/OreMuncherTracker';
 import { OverviewPage } from './pages/OverviewPage';
 import { navigation as nav, type Page } from './navigation';
 import type { Task } from './planner-engine';
@@ -86,7 +88,7 @@ export function App(){
  const current=progress.characters.find(c=>c.id===editing);
  const profileCharacter=progress.characters.find(c=>c.id===profileId);
  return <div className="app">
- <AppSidebar page={page} theme={theme} onNavigate={go} onTheme={()=>setTheme(t=>t==='dark'?'light':'dark')} onExport={exportJSON} onImport={f=>void importJSON(f)} onCookies={()=>setCookieSettings(true)}/>
+ <AppSidebar page={page} theme={theme} onNavigate={go} onTheme={()=>setTheme(t=>t==='dark'?'light':'dark')}/>
  <main>
  <header className="topbar"><div className="breadcrumb"><Icon name="compass" size={17}/><span>Workspace</span><Icon name="chevron" size={13}/><b>{page}</b></div>
  <div className="toptools"><div className="searchwrap"><Icon name="search" size={18}/><input ref={searchRef} placeholder="Search the field guide..." value={query} onFocus={()=>setSearchOpen(true)} onChange={e=>{setQuery(e.target.value);setSearchOpen(true);}}/><kbd>⌘ K</kbd>
@@ -94,6 +96,8 @@ export function App(){
  </div><span className={'connection '+(!online?'offline':'')}><Icon name="wifi" size={16}/>{online?'Online':'Offline'}</span></div></header>
  <div className="content">
  <CookieControls page={page} open={cookieSettings} onClose={()=>setCookieSettings(false)}/>
+ {page==='Workspace'&&<WorkspacePage onExport={exportJSON} onImport={f=>void importJSON(f)} onCookies={()=>setCookieSettings(true)} onToolbox={()=>go('Toolbox import')}/>}
+ {page==='Ore Munchers'&&<OreMuncherTracker progress={progress} update={updateCollections}/>}
  {page==='Overview'&&<OverviewPage progress={progress} entries={entries} snapshot={snapshot} onGo={go} onProfile={openProfile} onSearch={()=>{searchRef.current?.focus();setSearchOpen(true);}} onPlanner={savePlanner} onTask={openTask}/> }
  {page==='Next steps'&&<NextSteps progress={progress} entries={entries} onPlanner={savePlanner} onTask={openTask}/>}
  {page==='Cards'&&<CardCollection entries={entries} levels={progress.levels} onPick={setCardEditing}/>}

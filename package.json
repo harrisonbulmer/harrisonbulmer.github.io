@@ -18,6 +18,7 @@
     "ingest:toolbox-index": "tsx scripts/ingest-toolbox-index.ts",
     "ingest:planning": "node scripts/ingest-planning-data.mjs",
     "ingest:gear-guide": "node scripts/ingest-gear-guide.mjs",
+    "ingest:ore-munchers": "node scripts/ingest-ore-munchers.mjs",
     "ingest:tracker-art": "node scripts/ingest-tracker-art.mjs",
     "ingest:talents": "tsx scripts/ingest-talent-catalog.ts",
     "ingest:profile-art": "tsx scripts/ingest-profile-art.ts",

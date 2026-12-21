@@ -130,6 +130,12 @@ Location ingestion builds an index from world maps, the bestiary, quests and gat
 
 ## Project layout
 
+### Ore Munchers and workspace
+
+The sidebar groups pages into scrollable sections. **Toolbox import** imports game data, while **Workspace** contains Compass backup and cookie controls.
+
+**Ore Munchers** tracks ranks, EXP and upgrade levels from Toolbox JSON. It estimates next-level costs and totals for a chosen number of additional levels. Enter the Event Shop bonus and external EXP multiplier for your account to refine estimates. Planned totals use current discounts and exclude locked or unimplemented bonuses. The catalog can be refreshed with `npm run ingest:ore-munchers -- --refresh` after fetching the public Toolbox planning data.
+
 ### Gear guide
 
 Open **Gear guide** for combat, mining, chopping, fishing and catching loadouts. It uses the selected character’s class and levels and the account’s highest recorded world. Choose a progression stage or edit the preview levels to explore future gear. Preview changes never alter character progress. Recommendations are starting points and may require recipe, boss or task unlocks.

@@ -8,3 +8,4 @@
 .oretable input[type=number]{width:76px}
 .oretotals{flex-wrap:wrap;margin:12px 0}
 .oretotals>div{padding:8px;border:1px solid #cbd7c8;border-radius:8px}
+.oretotals>div>span{display:flex;flex-direction:column;gap:4px}

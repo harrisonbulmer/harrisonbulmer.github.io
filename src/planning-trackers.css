@@ -68,3 +68,7 @@ html[data-theme=dark] .fundmatrix thead th{background:#293a30}
 html[data-theme=dark] :is(.armourcard,.bubblerecommendations button,.armourbonus){background:#293a30;border-color:#435b49;color:#dce8dc}
 html[data-theme=dark] .armourcard.handed{background:#294d32;border-color:#719c6a}
 html[data-theme=dark] .bubblerecommendations small{color:#a9bcae}
+.craftitem{display:inline-flex;align-items:center;gap:8px;vertical-align:middle}
+.craftitemart{object-fit:contain;image-rendering:pixelated;flex-shrink:0}
+.craftitemfallback{display:inline-grid;place-items:center;flex-shrink:0;opacity:.65}
+.recipetree summary .craftitem{margin-left:3px}

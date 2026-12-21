@@ -62,6 +62,8 @@ The printer board shows five standard held samples, two active prints and up to 
 
 ### Craft planning and account trackers
 
+Craft trees and resource totals use bundled item sprites. Refresh the sprite mapping with `npm run ingest:craft-art` after updating the planning catalog and Toolbox sprite index.
+
 **Craft Planning** selects recipes by Anvil tab, expands intermediate recipes and base Forge ore costs, and totals shared materials. The totals exclude existing inventory and cost reductions. Anvil tabs use the published game tool mapping and [DigitalTQ's anvil reference](https://www.digitaltq.com/wiki/idleon/anvil-tab-1). Unmatched recipes remain under Other recipes. Refresh the reference with `node scripts/ingest-anvil-tabs.mjs --refresh` before regenerating the planning catalog.
 
 **Resource Fund**, **Armour Smithy**, and **Pet Collection** record purchases, handed-in sets, and companion counts. Alchemy includes an **Upgrades** view for cauldron, liquid, vial and player upgrades. Toolbox JSON import reads these fields when present. Companion groups and bundle labels come from the Toolbox catalog. Pets without a known group appear under Other pets.

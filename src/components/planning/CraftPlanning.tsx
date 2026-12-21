@@ -3,14 +3,15 @@ import { catalog, craftTotals, formatAmount, type Recipe } from '../../planning-
 import { NumberField } from '../../NumberField';
 import { emptyCollections } from '../../schema';
 import { TrackerArt } from '../TrackerArt';
+import { CraftItemArt } from './CraftItemArt';
 import { PlanningHeading, type TrackerProps } from './shared';
 
 function RecipeTree({recipe,amount,path=[]}:{recipe:Recipe;amount:number;path?:string[]}){
  if(path.includes(recipe.id))return <p className="muted">Circular recipe reference · {recipe.name}</p>;
  const batches=Math.ceil(amount/recipe.output);
- return <details className="recipetree" open={path.length===0||undefined}><summary>{recipe.name} × {formatAmount(amount)} · {recipe.station}</summary>
+ return <details className="recipetree" open={path.length===0||undefined}><summary><span className="craftitem"><CraftItemArt id={recipe.id}/>{recipe.name} × {formatAmount(amount)} · {recipe.station}</span></summary>
   <ul>{recipe.materials.map(m=>{const child=catalog.recipes.find(r=>r.id===m.id);const n=m.amount*batches;
-   return <li key={m.id}>{child?<RecipeTree recipe={child} amount={n} path={[...path,recipe.id]}/>:<span>{m.name} × {formatAmount(n)}</span>}</li>;
+   return <li key={m.id}>{child?<RecipeTree recipe={child} amount={n} path={[...path,recipe.id]}/>:<span className="craftitem"><CraftItemArt id={m.id}/>{m.name} × {formatAmount(n)}</span>}</li>;
   })}</ul></details>;
 }
 export function CraftPlanning({progress,update}:TrackerProps){
@@ -30,11 +31,11 @@ export function CraftPlanning({progress,update}:TrackerProps){
   </section>
   <section className="panel planningpanel"><h2>Chosen recipes</h2>
    {!selected.length&&<p className="muted">Select an anvil item above to add it to the plan.</p>}
-   {selected.map(r=><div className="chosenrecipe" key={r.id}><div className="planningrow"><b>{r.name}</b><label>Quantity <NumberField value={c.crafts[r.id]} min={1} onValue={n=>set(r.id,n)}/></label>
+   {selected.map(r=><div className="chosenrecipe" key={r.id}><div className="planningrow"><b className="craftitem"><CraftItemArt id={r.id}/>{r.name}</b><label>Quantity <NumberField value={c.crafts[r.id]} min={1} onValue={n=>set(r.id,n)}/></label>
     <button className="secondary" onClick={()=>set(r.id,0)}>Remove</button></div><RecipeTree recipe={r} amount={c.crafts[r.id]}/></div>)}
   </section>
   <section className="panel planningpanel"><h2>Total raw resources</h2><p className="muted">Includes anvil intermediates and base forge ore costs. Discounts and existing inventory are not deducted.</p>
-   <div className="planningtablewrap"><table className="planningtable"><thead><tr><th>Resource</th><th>Amount</th></tr></thead><tbody>{totals.raw.map(r=><tr key={r.id}><td>{r.name}</td><td>{formatAmount(r.amount)}</td></tr>)}</tbody></table></div>
+   <div className="planningtablewrap"><table className="planningtable"><thead><tr><th>Resource</th><th>Amount</th></tr></thead><tbody>{totals.raw.map(r=><tr key={r.id}><td><span className="craftitem"><CraftItemArt id={r.id}/>{r.name}</span></td><td>{formatAmount(r.amount)}</td></tr>)}</tbody></table></div>
    {!!totals.cycles.length&&<p>Some circular recipes are counted as raw resources.</p>}
   </section></>;
 }

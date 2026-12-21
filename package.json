@@ -19,6 +19,7 @@
     "ingest:planning": "node scripts/ingest-planning-data.mjs",
     "ingest:gear-guide": "node scripts/ingest-gear-guide.mjs",
     "ingest:ore-munchers": "node scripts/ingest-ore-munchers.mjs",
+    "ingest:craft-art": "node scripts/ingest-craft-art.mjs",
     "ingest:tracker-art": "node scripts/ingest-tracker-art.mjs",
     "ingest:talents": "tsx scripts/ingest-talent-catalog.ts",
     "ingest:profile-art": "tsx scripts/ingest-profile-art.ts",

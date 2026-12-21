@@ -13,6 +13,9 @@ export function sharedName(source: unknown): SharedName | undefined {
 export function sharedSnapshot(source: unknown, entries: Entry[]): Progress {
  const empty = progressSchema.parse({ version:1, characters:[], levels:{}, milestones:{}, checks:{}, notes:'' });
  const p = importToolbox(source, empty, entries).progress;
+ return publicProgress(p);
+}
+export function publicProgress(p:Progress):Progress {
  return progressSchema.parse({ ...p, notes:'', planner:undefined,
   characters:p.characters.map(c=>({...c,notes:'',preset:''})),
   systems:p.systems?{...p.systems,constructionNotes:''}:undefined });
@@ -28,7 +31,12 @@ export async function publishShared(source: unknown, entries: Entry[], token: st
  if (!sharedEndpoint || !name || !token) throw new Error('Sharing requires a configured service and publish key.');
  const progress = sharedSnapshot(source, entries);
  if (progress.characters[0]?.name.toLowerCase() !== name.toLowerCase()) throw new Error('The first character name could not be verified.');
+ await publishProgress(name,progress,token);
+}
+export async function publishProgress(name:SharedName, progress:Progress, token:string) {
+ if (!token.trim()) throw new Error('Enter the publish key first.');
+ if (progress.characters[0]?.name.toLowerCase() !== name.toLowerCase()) throw new Error('The first character must match this profile.');
  const response = await fetch(`${sharedEndpoint}/profiles/${name}`, { method:'PUT', credentials:'omit',
-  headers:{'Content-Type':'application/json',Authorization:`Bearer ${token}`}, body:JSON.stringify({progress}) });
+  headers:{'Content-Type':'application/json',Authorization:`Bearer ${token.trim()}`}, body:JSON.stringify({progress:publicProgress(progress)}) });
  if (!response.ok) throw new Error(response.status===401?'Publish key was rejected.':'Could not publish shared data.');
 }

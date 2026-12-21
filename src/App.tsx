@@ -102,7 +102,7 @@ export function App(){
  {searchOpen&&query.trim()&&<div className="searchresults"><div className="resultlabel">SEARCH RESULTS</div>{results.map(e=><button key={e.id} onClick={()=>{setSelected(e);setSearchOpen(false);setQuery('');searchRef.current?.blur();}}><span className="miniicon"><Icon name={entryIcon(e.kind)} size={17}/></span><span><b>{e.name}</b><small>{e.kind} · {entryWorldLabel(e)}</small></span><Icon name="chevron" size={15}/></button>)}{!results.length&&<p>No matching entries.</p>}</div>}
  </div><span className={'connection '+(!online?'offline':'')}><Icon name="wifi" size={16}/>{online?'Online':'Offline'}</span></div></header>
  <div className="content">
- <SharedProfiles active={shared?.name||null} onSelect={(name,p)=>{setShared(name&&p?{name,progress:p}:null);setProfileId(null);setEditing(null);setCardEditing(null);setCollectionEditing(null);setSelected(null);setPage('Overview');}}/>
+ <SharedProfiles active={shared?.name||null} localProgress={localProgress} onSelect={(name,p)=>{setShared(name&&p?{name,progress:p}:null);setProfileId(null);setEditing(null);setCardEditing(null);setCollectionEditing(null);setSelected(null);setPage('Overview');}}/>
  <CookieControls page={page} open={cookieSettings} onClose={()=>setCookieSettings(false)}/>
  {page==='Workspace'&&!shared&&<WorkspacePage onExport={exportJSON} onImport={f=>void importJSON(f)} onCookies={()=>setCookieSettings(true)} onToolbox={()=>go('Toolbox import')}/>}
  {page==='Ore Munchers'&&<OreMuncherTracker progress={progress} update={updateCollections}/>}

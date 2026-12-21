@@ -3,3 +3,5 @@ dist/
 release/
 .wiki-cache/
 *.tsbuildinfo
+.secrets/
+.wrangler/

@@ -4,7 +4,7 @@ import { importToolbox } from './toolbox-import';
 
 export const sharedNames = ['Hansen2002','Dlorrah','Windmillery'] as const;
 export type SharedName = typeof sharedNames[number];
-export const sharedEndpoint = (import.meta.env.VITE_SHARED_PROFILES_URL || '').replace(/\/$/, '');
+export const sharedEndpoint = (import.meta.env.VITE_SHARED_PROFILES_URL || 'https://idleon-compass-shared-profiles.idleon-compass.workers.dev').replace(/\/$/, '');
 export function sharedName(source: unknown): SharedName | undefined {
  const first = readEnvelope(source).names[0];
  const name = typeof first === 'string' ? first : record(first).name;

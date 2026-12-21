@@ -3,8 +3,8 @@ main = "worker.ts"
 compatibility_date = "2025-09-01"
 
 [vars]
-ALLOWED_ORIGINS = "https://harrisonbulmer.github.io"
+ALLOWED_ORIGINS = "https://harrisonbulmer.github.io,http://localhost:5173,http://127.0.0.1:5173,http://127.0.0.1:4179,http://localhost:4179"
 
 [[kv_namespaces]]
 binding = "PROFILES"
-id = "REPLACE_WITH_KV_NAMESPACE_ID"
+id = "bbfe506ceb1848a9856795517eef2433"

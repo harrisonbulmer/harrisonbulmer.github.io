@@ -134,7 +134,9 @@ Location ingestion builds an index from world maps, the bestiary, quests and gat
 
 Toolbox imports remain local by default. When the first character is Hansen2002, Dlorrah or Windmillery, the import preview offers public sharing. With sharing enabled and a valid publish key, applying the import publishes a normalized Compass snapshot. Notes are removed. The original Toolbox JSON stays local. Shared profile tabs are read-only and never replace local progress.
 
-Cloud sharing is disabled until a Cloudflare Worker and KV namespace are configured. The Worker is in `relay/worker.ts` and its configuration is in `relay/wrangler.toml`. Use your own Cloudflare account:
+Cloud sharing uses the deployed Cloudflare Worker and KV namespace. The Worker is in `relay/worker.ts` and its configuration is in `relay/wrangler.toml`. The default endpoint is bundled in the app. To publish, run `powershell -ExecutionPolicy Bypass -File scripts/copy-publish-key.ps1` on the Windows account used to configure Cloudflare, then paste the key into the import preview. Keep the key private. It is stored locally using Windows encryption and is excluded from source control and ZIPs. Other visitors can read published snapshots without the key.
+
+To deploy your own instance:
 
 1. Sign in with `npx wrangler login`.
 2. Create a KV namespace with `npx wrangler kv namespace create PROFILES` and put its ID in `relay/wrangler.toml`.

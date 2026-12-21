@@ -19,6 +19,7 @@ export default {
   headers['Access-Control-Allow-Methods']='GET, PUT, OPTIONS';
   headers['Access-Control-Allow-Headers']='Content-Type, Authorization';
   if(request.method==='OPTIONS')return new Response(null,{status:204,headers});
+  if(new URL(request.url).pathname==='/' && request.method==='GET')return json({service:'Idleon Compass shared profiles',message:'Open https://harrisonbulmer.github.io/ to import and view profiles.'},200,headers);
   const match=new URL(request.url).pathname.match(/^\/profiles\/([^/]+)$/);
   const name=names.find(n=>n===match?.[1]);
   if(!name)return json({error:'Unknown profile'},404,headers);

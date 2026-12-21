@@ -16,9 +16,11 @@ export function sharedSnapshot(source: unknown, entries: Entry[]): Progress {
  return publicProgress(p);
 }
 export function publicProgress(p:Progress):Progress {
- return progressSchema.parse({ ...p, notes:'', planner:undefined,
+ const result=progressSchema.safeParse({ ...p, notes:'', planner:undefined,
   characters:p.characters.map(c=>({...c,notes:'',preset:''})),
   systems:p.systems?{...p.systems,constructionNotes:''}:undefined });
+ if(!result.success)throw new Error('This workspace contains invalid data at '+(result.error.issues[0]?.path.join('.')||'the profile')+'. Re-import your Toolbox JSON and try again.');
+ return result.data;
 }
 export async function loadShared(name: SharedName): Promise<Progress> {
  if (!sharedEndpoint) throw new Error('Cloud sharing is not configured yet.');

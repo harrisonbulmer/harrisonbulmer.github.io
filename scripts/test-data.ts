@@ -207,4 +207,13 @@ assert.equal(filteredCollections(filterProgress,[multi],{...filter,world:2,activ
 assert.equal(filteredCollections({...filterProgress,levels:{multi:1}},[multi],filter).length,0);
 assert.equal(filteredCollections(filterProgress,[boss],{...filter,includeSpecial:false}).length,0);
 assert.equal(filteredCollections(filterProgress,[multi],{...filter,activity:'Woodcutting'}).length,0);
+// Toolbox can serialize sparse preset slots as numbered objects or nulls.
+const sparseImport=importToolbox({charNames:['Hansen2002'],data:{Lv0_0:[10],SL_0:{1:2},SLpre_0:{0:{1:2},8:{1:3}},CardPreset_0:{3:['mushG']}}},
+ progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:''}),snapshot.entries);
+assert.equal(sparseImport.progress.characters[0].talentPresets?.length,3);
+assert.equal(sparseImport.progress.characters[0].cardLoadouts?.length,1);
+assert.doesNotThrow(()=>progressSchema.parse(sparseImport.progress));
+const legacy=structuredClone(sparseImport.progress);
+legacy.characters[0].talentPresets=JSON.parse('[null,{"name":"Current","levels":{}}]');
+assert.equal(progressSchema.parse(legacy).characters[0].talentPresets?.length,1);
 console.log('Data, parser, calculator, backup and planner checks passed.');

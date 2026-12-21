@@ -51,12 +51,12 @@ export function importCharacters(raw:Record<string,any>,names:unknown[],charSlot
   const mainTalents=decoded(raw['SL_'+i]);
   const presets=list(raw['SLpre_'+i]);
   if(mainTalents&&typeof mainTalents==='object'){
-   c.talentPresets=[{name:'Current talents',levels:talentLevels(mainTalents)},...presets.map((p,j)=>({name:'Preset '+(j+1),levels:talentLevels(p)}))];
+   c.talentPresets=[{name:'Current talents',levels:talentLevels(mainTalents)},...presets.flatMap((p,j)=>p==null?[]:[{name:'Preset '+(j+1),levels:talentLevels(p)}])];
   }
   const cardPresets=list(raw['CardPreset_'+i]);
   const currentCards=list(raw['CardEquip_'+i]);
-  const cardIds=(v:unknown)=>list(v).slice(0,8).map(x=>cardIdByRaw.get(String(x))||'');
-  if(cardPresets.length)c.cardLoadouts=cardPresets.map((p,j)=>({name:'Preset '+(j+1),cardIds:cardIds(p)}));
+  const cardIds=(v:unknown)=>Array.from(list(v).slice(0,8),x=>cardIdByRaw.get(String(x))||'');
+  if(cardPresets.length)c.cardLoadouts=cardPresets.flatMap((p,j)=>p==null?[]:[{name:'Preset '+(j+1),cardIds:cardIds(p)}]);
   else if(currentCards.length)c.cardLoadouts=[{name:'Current cards',cardIds:cardIds(currentCards)}];
   if(!loc)warnings.push('World could not be inferred for '+name+'; review its world.');
   characters.push(c);charCount++;

@@ -17,7 +17,7 @@ export function ToolboxImport({progress,entries,apply}:{progress:Progress;entrie
  };
  return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Bring your Idleon progress into this local workspace.</p></div>
   <section className="panel systemsettings"><h2>Import JSON locally</h2>
-   <p className="muted">Use Toolbox’s Copy for Support export to include character names and companion pets. Raw Game JSON may omit them. Paste it below or select a JSON file. The data stays on this device.</p>
+   <p className="muted">Use Toolbox’s Copy for Support export to include character names and companion pets. Raw Game JSON may omit them. Paste it below or select a JSON file. Cloud sharing is optional.</p>
    <textarea className="toolboxjson" value={json} onChange={e=>{const value=e.target.value;setJson(value);setPreview(null);if(value.trim()){try{inspect(JSON.parse(value));}catch{}}}} placeholder="Paste Toolbox JSON here"/>
    <div className="toolbar"><button className="primary" disabled={!json.trim()} onClick={()=>{try{inspect(JSON.parse(json));}catch{setPreview(null);setMessage('Invalid JSON. Check that the full export was copied.');}}}>Preview import</button>
     <button className="secondary" onClick={()=>file.current?.click()}><Icon name="upload" size={16}/> Select JSON</button>
@@ -29,8 +29,9 @@ export function ToolboxImport({progress,entries,apply}:{progress:Progress;entrie
    <div className="columnchoices">{preview.summary.map(s=><span className="levelpill" key={s}>{s}</span>)}</div>
    {preview.warnings.map(w=><p className="muted" key={w}>{w}</p>)}
    <SharedPublish source={source} options={sharing} onChange={setSharing}/>
+   {!sharedName(source)&&<p className="muted">No shared profile name detected. To publish, use a Toolbox export with the first character named Hansen2002, Dlorrah or Windmillery.</p>}
    <p>Matching tracked levels and printer rows will be updated. Other characters and notes are kept. Export a backup first if you want to keep the current values.</p>
-   <div className="toolbar"><button className="primary" onClick={async()=>{apply(preview.progress);setPreview(null);setJson('');setMessage('Import applied and saved locally.');if(sharing.enabled&&sharedName(source)){try{await publishShared(source,entries,sharing.token);setMessage('Import applied and shared publicly.');}catch(e){setMessage('Import saved locally. '+(e instanceof Error?e.message:'Publishing failed.'));}}}}>Apply import</button>
+   <div className="toolbar"><button className="primary" disabled={sharing.enabled&&!!sharedName(source)&&!sharing.token.trim()} onClick={async()=>{apply(preview.progress);setPreview(null);setJson('');setMessage('Import applied and saved locally.');if(sharing.enabled&&sharedName(source)){try{await publishShared(source,entries,sharing.token);setMessage('Import applied and shared publicly.');}catch(e){setMessage('Import saved locally. '+(e instanceof Error?e.message:'Publishing failed.'));}}}}>Apply import</button>
     <button className="secondary" onClick={()=>setPreview(null)}>Cancel</button></div>
   </section>}
  </>;

@@ -11,13 +11,16 @@ export const entrySchema = z.object({
 export const snapshotSchema = z.object({fetchedAt:z.string().datetime().nullable(), sourceUrl:z.string().url(), entries:z.array(entrySchema)});
 export type Entry = z.infer<typeof entrySchema>;
 export type Snapshot = z.infer<typeof snapshotSchema>;
+// Older imports can contain sparse preset arrays. IndexedDB retains holes and
+// JSON backups turn them into null, so discard empty preset slots on read.
+const presentPresets=(value:unknown)=>Array.isArray(value)?Array.from(value).filter(v=>v!=null):value;
 export const characterSchema = z.object({
  id:z.string(),name:z.string(),className:z.string(),world:z.number().int().min(1).max(20),map:z.string(),
  combat:z.number().int().min(0),skills:z.record(z.number().int().min(0)),preset:z.string(),notes:z.string(),
  statValues:z.record(z.number().finite().nonnegative()).optional(),
- cardLoadouts:z.array(z.object({name:z.string(),cardIds:z.array(z.string()).max(8)})).optional(),
+ cardLoadouts:z.preprocess(presentPresets,z.array(z.object({name:z.string(),cardIds:z.preprocess(v=>Array.isArray(v)?Array.from(v,x=>x??''):v,z.array(z.string()).max(8))})).optional()),
  equipment:z.object({armor:z.array(z.string()).default([]),tools:z.array(z.string()).default([]),food:z.array(z.string()).default([])}).optional(),
- talentPresets:z.array(z.object({name:z.string(),levels:z.record(z.number().int().nonnegative())})).optional()
+ talentPresets:z.preprocess(presentPresets,z.array(z.object({name:z.string(),levels:z.record(z.number().int().nonnegative())})).optional())
 });
 const amountSchema=z.number().finite().nonnegative();
 const levelMap=z.record(z.number().int().nonnegative());

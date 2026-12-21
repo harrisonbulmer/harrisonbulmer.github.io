@@ -13,7 +13,7 @@ export function ToolboxImport({progress,entries,apply}:{progress:Progress;entrie
  };
  return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Bring your Idleon progress into this local workspace.</p></div>
   <section className="panel systemsettings"><h2>Import JSON locally</h2>
-   <p className="muted">In Toolbox, open Data and choose Copy for Support. This includes character names and pets. Paste it below or select a JSON file. The data stays on this device.</p>
+   <p className="muted">Use Toolbox’s Copy for Support export to include character names and companion pets. Raw Game JSON may omit them. Paste it below or select a JSON file. The data stays on this device.</p>
    <textarea className="toolboxjson" value={json} onChange={e=>{const value=e.target.value;setJson(value);setPreview(null);if(value.trim()){try{inspect(JSON.parse(value));}catch{}}}} placeholder="Paste Toolbox JSON here"/>
    <div className="toolbar"><button className="primary" disabled={!json.trim()} onClick={()=>{try{inspect(JSON.parse(json));}catch{setPreview(null);setMessage('Invalid JSON. Check that the full export was copied.');}}}>Preview import</button>
     <button className="secondary" onClick={()=>file.current?.click()}><Icon name="upload" size={16}/> Select JSON</button>
@@ -21,6 +21,7 @@ export function ToolboxImport({progress,entries,apply}:{progress:Progress;entrie
   </section>
   {message&&<p role="status" className="muted">{message}</p>}
   {preview&&<section className="panel systemsettings"><h2>Import preview</h2>
+   <p role="status"><b>Companion pets</b> · {preview.petStatus.found?preview.petStatus.copies+' copies found':'No usable companion data found'}</p>
    <div className="columnchoices">{preview.summary.map(s=><span className="levelpill" key={s}>{s}</span>)}</div>
    {preview.warnings.map(w=><p className="muted" key={w}>{w}</p>)}
    <p>Matching tracked levels and printer rows will be updated. Other characters and notes are kept. Export a backup first if you want to keep the current values.</p>

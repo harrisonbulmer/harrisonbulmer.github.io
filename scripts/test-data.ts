@@ -54,6 +54,17 @@ assert.equal(expanded.progress.collections?.alchemyUpgrades['vial-1'],8);
 assert.equal(expanded.progress.collections?.resourceFund['0-0'],true);
 assert.equal(expanded.progress.collections?.armorSets.COPPER_SET,true);
 assert.equal(expanded.progress.collections?.pets['0'],2);
+const parsedPets=importToolbox({parsedData:{account:{companions:{list:[
+ {index:0,copies:3,level:1},{index:2,copies:2,level:0}
+]}}}},expanded.progress,snapshot.entries);
+assert.equal(parsedPets.progress.collections?.pets['0'],3);
+assert.equal(parsedPets.progress.collections?.pets['2'],2);
+assert.equal(parsedPets.progress.collections?.petUpgraded['0'],true);
+const standalonePets=importToolbox({l:{'0':'0,1,0,0,0','1':'0,0,0,0,0'}},expanded.progress,snapshot.entries);
+assert.equal(standalonePets.progress.collections?.pets['0'],2);
+const noPets=importToolbox({data:{Lv0_0:[10]}},expanded.progress,snapshot.entries);
+assert.equal(noPets.petStatus.found,false);
+assert.equal(noPets.progress.collections?.pets['0'],2);
 assert.ok(catalog.recipes.length>400&&catalog.vault.length>80);
 const helmet=catalog.recipes.find(r=>r.id==='EquipmentHats17')!;
 const rawCraft=craftTotals({[helmet.id]:2});

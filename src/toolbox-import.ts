@@ -13,12 +13,13 @@ const cell=(raw:unknown,rate:unknown):PrinterCell=>{
  const key=String(raw??'');
  return {item:!key||key==='0'?'':(index.itemNames as Record<string,string>)[key]||key.replaceAll('_',' '),rate:level(rate)};
 };
-export type ImportPreview={progress:Progress;summary:string[];warnings:string[]};
+export type ImportPreview={progress:Progress;summary:string[];warnings:string[];petStatus:{found:boolean;copies:number}};
 export function importToolbox(input:unknown,current:Progress,entries:Entry[],now=new Date().toISOString()):ImportPreview{
  const {envelope,raw,names}=readEnvelope(input);
  const slots=Object.keys(raw).filter(k=>/^Lv0_\d+$/.test(k)).map(k=>Number(k.slice(4))).sort((a,b)=>a-b);
  const charSlots=slots.length?slots:Object.keys(names).map(Number).filter(i=>Number.isInteger(i)&&raw['Lv0_'+i]!==undefined);
- if(!charSlots.length&&!raw.CauldronInfo&&!raw.StampLv&&!raw.StampLevel&&!raw.Print&&!raw.UpgVault&&!raw.ResFund)throw Error('This does not look like a supported Idleon save. Use Toolbox’s Raw Game JSON or Copy for Support export.');
+ const petPayload=envelope.companion??envelope.companions??raw.companion??raw.Companion??raw.Companions??envelope.parsedData??envelope.account??envelope.l??envelope.list;
+ if(!charSlots.length&&!raw.CauldronInfo&&!raw.StampLv&&!raw.StampLevel&&!raw.Print&&!raw.UpgVault&&!raw.ResFund&&petPayload===undefined)throw Error('This does not look like a supported Idleon save or companion export. Use Toolbox’s Copy for Support export.');
  const warnings:string[]=[];
  const progress:Progress=structuredClone(current);
  const systems:SystemsProgress=structuredClone(current.systems||emptySystems());
@@ -76,7 +77,10 @@ export function importToolbox(input:unknown,current:Progress,entries:Entry[],now
  const account=importAccountCollections(raw,envelope,alchemyCollections);
  progress.collections=alchemyCollections;
  if(charCount&&!names.length)warnings.push('This export has no character names. Copy the complete Toolbox support export to include them.');
- if(!account.hasPets)warnings.push('This export has no companion data. Use Toolbox’s Copy for Support export to import pets. Existing pets were kept.');
+ if(!account.hasPets)warnings.push(account.unrecognizedPets
+  ?'Companion records were found but their format was not recognized. Existing pets were kept.'
+  :'No companion data was found. Raw Game JSON usually omits pets. Use Toolbox’s Copy for Support export. Existing pets were kept.');
+ else if(account.unrecognizedPets)warnings.push('Some companion records were not recognized. Review your pet collection after importing.');
  const summary=[charCount+' characters',stampCount+' stamps',statueCount+' statue levels',bubbleCount+' bubbles',vialCount+' vials',alchemy.upgrades+' alchemy upgrades',account.vault+' vault levels',account.fund+' resource fund entries',account.sets+' armour sets',account.pets+' pets',buildingCount+' buildings',cardCount+' cards',printCount+' active prints'].filter(s=>!s.startsWith('0 '));
- return {progress,summary,warnings:[...new Set(warnings)]};
+ return {progress,summary,warnings:[...new Set(warnings)],petStatus:{found:account.hasPets,copies:account.pets}};
 }

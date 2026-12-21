@@ -2,8 +2,9 @@ import type { Entry, Progress, CollectionProgress, SystemsProgress } from '../sc
 import catalog from '../data/alchemy-construction.json';
 import planning from '../data/planning-catalog.json';
 import index from '../data/toolbox-index.json';
-import { list, record, normalize, level } from './values';
+import { list, normalize, level } from './values';
 import { statueIndex } from '../statue-index';
+import { importPets } from './pets';
 
 export function importStampsAndStatues(raw:Record<string,any>,progress:Progress,entries:Entry[],slots:number[]){
  let stamps=0,statues=0;
@@ -70,28 +71,16 @@ export function importAccountCollections(raw:Record<string,any>,envelope:Record<
   // Toolbox's sushi bonuses 38 and 47 unlock at 39 and 48 unique sushi.
   c.vaultDiscount=unique>47?50:unique>38?25:0;
  }
- const companion=record(envelope.companion??envelope.companions??raw.Companions??raw.Companion);
- const copies=companion.l??companion.list;
- const hasPets=copies!==undefined;
+ const importedPets=importPets(raw,envelope,c);
+ const hasPets=importedPets.found;
+ pets=importedPets.copies;
  if(hasPets){
-  const counts:Record<string,number>={},upgraded:Record<string,boolean>={};
-  for(const copy of list(copies)){
-   const obj=record(copy);
-   const fields=typeof copy==='string'?copy.split(','):[];
-   const ix=String(fields[0]??obj.index??'');
-   if(!/^\d+$/.test(ix)||!planning.pets.some(p=>p.index===Number(ix)))continue;
-   const count=fields.length?1:level(obj.copies??obj.count??(obj.acquired?1:0));
-   if(!count)continue;
-   counts[ix]=(counts[ix]||0)+count;pets+=count;
-   if(level(fields[4]??obj.level)>0)upgraded[ix]=true;
-  }
-  c.pets=counts;c.petUpgraded=upgraded;
   const snake=planning.pets.find(p=>p.index===99);
   const tokensOwned=[605,615,674].reduce((n,i)=>n+Math.min(1,level(options[i])),0);
   const tokenText=String(options[606]??'');
   const tokens=tokenText&&tokenText!=='0'?tokenText.split(','):[];
   const snakeToken=tokens.length<=tokensOwned&&tokens.includes('99');
-  c.vaultCompanion=snake&&(counts['99']||snakeToken)?(upgraded['99']?snake.upgradedBonus:snake.bonus):0;
+  c.vaultCompanion=snake&&(c.pets['99']||snakeToken)?(c.petUpgraded['99']?snake.upgradedBonus:snake.bonus):0;
  }
- return {vault,fund,sets,pets,hasPets};
+ return {vault,fund,sets,pets,hasPets,unrecognizedPets:importedPets.unrecognized};
 }

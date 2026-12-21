@@ -46,7 +46,7 @@ self.addEventListener('message', event => {
 self.addEventListener('fetch', event => {
  const request=event.request;
  const requestUrl = new URL(request.url);
- if (request.method !== 'GET' || requestUrl.origin !== self.location.origin || requestUrl.pathname.includes('/api/toolbox/')) return;
+ if (request.method !== 'GET' || requestUrl.origin !== self.location.origin) return;
  event.respondWith((async () => {
   const cache=await caches.open(CACHE);
   if (request.mode === 'navigate') {

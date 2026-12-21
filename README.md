@@ -130,13 +130,19 @@ Fixture mode reads a small local API-shaped example and makes no network request
 
 Location ingestion builds an index from world maps, the bestiary, quests and gathering tables. Collection source ingestion reads individual pages for unresolved entries. Special location ingestion checks remaining card pages for world information. Run these commands when updating the location data. The curated activity mappings live in `src/data/activity-locations.json`. The normal wiki importer reuses the saved indexes. Some event and pack sources have no single world, and some wiki entries lack a recorded source.
 
-### Importing a public Toolbox profile by name
+### Shared profiles with Cloudflare
 
-Open **Toolbox import → Import by character name**. Search for the account’s main character, choose a match, and review the import before applying it. **Load exact name** also works for public profiles not found in the leaderboard search. Toolbox controls which profiles are public. Private or unavailable profiles cannot be imported this way. Secondary character names are not indexed by this lookup. The imported data is a snapshot and stays in your browser after you apply it.
+Toolbox imports remain local by default. When the first character is Hansen2002, Dlorrah or Windmillery, the import preview offers public sharing. With sharing enabled and a valid publish key, applying the import publishes a normalized Compass snapshot. Notes are removed. The original Toolbox JSON stays local. Shared profile tabs are read-only and never replace local progress.
 
-The development server, preview server and Windows portable launcher include a local read-only relay. Toolbox restricts browser access to its profile API to its own origin, so GitHub Pages needs a separately hosted relay. No Toolbox credentials are used. Name searches and profile requests are sent to the configured relay and Toolbox. JSON import remains available without a relay.
+Cloud sharing is disabled until a Cloudflare Worker and KV namespace are configured. The Worker is in `relay/worker.ts` and its configuration is in `relay/wrangler.toml`. Use your own Cloudflare account:
 
-To enable the shared website, deploy the included Cloudflare Worker from `relay/` using your own Cloudflare account. Set `ALLOWED_ORIGINS` in `relay/wrangler.toml` to the exact site origin, then run `npx wrangler deploy --config relay/wrangler.toml` after signing in with `npx wrangler login`. Set the repository Actions variable `VITE_TOOLBOX_RELAY_URL` to the deployed Worker URL and rerun the Pages workflow. Alternatively, each visitor can enter a trusted relay URL under **Relay settings**. A relay can expose only the two fixed public read endpoints; it does not forward login tokens. Configure your provider’s rate limiting if sharing widely. The relay sends Toolbox’s required site-origin header for public requests. Check Toolbox’s terms before hosting a shared relay.
+1. Sign in with `npx wrangler login`.
+2. Create a KV namespace with `npx wrangler kv namespace create PROFILES` and put its ID in `relay/wrangler.toml`.
+3. Set a strong, random publishing key using `npx wrangler secret put PUBLISH_TOKEN --config relay/wrangler.toml`. Share it privately with trusted publishers. The key is entered in the import preview and is held only in memory.
+4. Set `ALLOWED_ORIGINS` to the exact website origin and deploy with `npx wrangler deploy --config relay/wrangler.toml`.
+5. Set the GitHub Actions repository variable `VITE_SHARED_PROFILES_URL` to the Worker URL and redeploy Pages. For local development set the same variable in `.env.local` before starting Vite.
+
+Anyone can read the three published snapshots. Only holders of the publish key can replace them. A character name alone does not prove ownership. Review imported data before publishing. Rotate the key if it is disclosed. Cloudflare KV may take time to propagate updates.
 
 ## Project layout
 

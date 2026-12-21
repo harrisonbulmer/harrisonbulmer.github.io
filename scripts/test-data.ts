@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import './test-shared-worker';
 import { readFile } from 'node:fs/promises';
 import { snapshotSchema, progressSchema } from '../src/schema';
 import { parseCatalogPage, parseItemPage } from './wiki-catalog';
@@ -13,15 +14,6 @@ import { catalog, craftTotals, vaultRemaining, vaultCost } from '../src/planning
 import { recommendGear } from '../src/gear-guide';
 import { muncherCost, muncherPlanCost, muncherExpRequired, muncherExpPerHour } from '../src/ore-muncher-engine';
 import { emptyOreMunchers } from '../src/schema';
-import { publicPlayers, relayAddress } from '../src/import/public-toolbox';
-import { relayToolbox } from '../relay/toolbox.mjs';
-
-assert.equal(relayAddress('https://example.com/relay'), 'https://example.com/relay/');
-assert.throws(() => relayAddress('http://example.com/'));
-assert.throws(() => relayAddress('https://user:pass@example.com/'));
-assert.deepEqual(publicPlayers({ players: [{ mainChar: 'Tester', rank: 2 }, null, {}] }), [{ mainChar: 'Tester', rank: 2 }]);
-assert.equal((await relayToolbox('profile', new URLSearchParams({ name: '' }))).status, 400);
-assert.equal((await relayToolbox('other', new URLSearchParams({ name: 'Tester' }))).status, 400);
 
 const snapshot=snapshotSchema.parse(JSON.parse(await readFile('src/data/wiki.snapshot.json','utf8')));
 const profileArt=JSON.parse(await readFile('src/data/profile-art.json','utf8')) as string[];

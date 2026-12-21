@@ -1,0 +1,6 @@
+.sharedprofiles{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;padding:.7rem 0;font-size:.85rem}
+.sharedprofiles>span{font-weight:700;margin-right:.25rem}
+.sharedprofiles button{border:1px solid #8094a866;border-radius:8px;padding:.4rem .7rem;background:transparent;color:inherit;cursor:pointer}
+.sharedprofiles button[aria-pressed=true]{background:#246b83;color:white;border-color:#246b83}
+.sharedprofiles button:disabled{opacity:.55;cursor:default}
+.sharedprofiles small{opacity:.75}

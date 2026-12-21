@@ -1,6 +1,10 @@
-name = "idleon-compass-toolbox-relay"
-main = "worker.mjs"
+name = "idleon-compass-shared-profiles"
+main = "worker.ts"
 compatibility_date = "2025-09-01"
 
 [vars]
 ALLOWED_ORIGINS = "https://harrisonbulmer.github.io"
+
+[[kv_namespaces]]
+binding = "PROFILES"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"

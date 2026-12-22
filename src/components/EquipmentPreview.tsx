@@ -27,7 +27,7 @@ export function EquipmentPreview({equipment,onChange}:{equipment:Character['equi
  const listId=useId();
  const armor=Array.from({length:8},(_,index):Slot=>({group:'armor',index,label:'Equipment '+(index+1)}));
  // The first eight armor entries are equipment. Later entries are specials.
- const specials=slots('armor',8,4,gear.armor,'Special');
+ const specials=Array.from({length:8},(_,i):Slot=>({group:'armor',index:i+8,label:'Special '+(i+1)}));
  const tools=slots('tools',0,8,gear.tools,'Tool');
  const food=slots('food',0,8,gear.food,'Food');
  const change=(slot:Slot,value:string)=>{

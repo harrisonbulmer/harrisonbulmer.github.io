@@ -45,7 +45,9 @@ export function EquipmentPreview({equipment,onChange}:{equipment:Character['equi
   const quantity=gear.foodQuantities?.[slot.index];
   const content=<>{path?<img src={path} alt="" loading="lazy"/>:!name&&slot.group==="tools"&&slot.index===7?<svg viewBox="0 0 48 48" width="78%" aria-hidden="true"><path fill="none" stroke="currentColor" strokeWidth="8" strokeLinecap="round" d="M6 10Q15 17 28 9C44 2 43 18 25 23S9 44 26 38L39 32"/></svg>:<Icon name={name?'box':'plus'} size={22}/>}
    {name&&<span>{name}{golden&&' · '+(quantity===undefined?'Quantity unknown':quantity.toLocaleString())}</span>}
-   {golden&&<b className="foodquantity">{quantity===undefined?'?':quantity.toLocaleString()}</b>}</>;
+   {golden&&<b className="foodquantity" title={quantity===undefined?'Quantity unknown':quantity.toLocaleString()}>
+    {quantity===undefined?'?':quantity>=100000?quantity.toLocaleString(undefined,{notation:'compact',maximumFractionDigits:1}):quantity.toLocaleString()}
+   </b>}</>;
   const key=slot.group+'-'+slot.index;
   return onChange?<button key={key} type="button" className={'equipmenttile '+(!name?'empty':'')+(editing?.group===slot.group&&editing.index===slot.index?' active':'')}
    title={slot.label+': '+(name||'Empty')} aria-label={slot.label+': '+(name||'Empty')} onClick={()=>setEditing(slot)}>{content}</button>:

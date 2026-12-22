@@ -27,6 +27,10 @@ const equippedFixture=importCharacters({
  Lv0_0:[1],EquipOrder_0:[[],[],['FoodG1','FoodG2']],EquipQTY_0:[[],[],[123,456]]
 },['Tester'],[0],progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:''}),new Map(),[]);
 assert.deepEqual(equippedFixture.characters[0].equipment?.foodQuantities,[123,456]);
+const inventoryFixture=importCharacters({
+ Lv0_0:[1],InventoryOrder_0:JSON.stringify(['Copper','Blank','FoodG1','LockedInvSpace']),ItemQTY_0:JSON.stringify([50,0,12,0])
+},['Tester'],[0],progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:''}),new Map(),[]);
+assert.deepEqual(inventoryFixture.characters[0].inventory,[{raw:'Copper',amount:50,slot:0},{raw:'FoodG1',amount:12,slot:2}]);
 
 assert.deepEqual(goldenFoodStacks(['FoodG1','Copper','FoodG1','PeanutG'],[10,99,20,3]),{FoodG1:30,PeanutG:3});
 assert.deepEqual(importGoldenFood({ChestOrder:['FoodG1'],ChestQuantity:[40],InventoryOrder_2:['FoodG1'],ItemQTY_2:[5]},[2],['char-2']),

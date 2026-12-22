@@ -3,6 +3,7 @@ import index from '../data/toolbox-index.json';
 import locations from '../data/source-locations.json';
 import talentCatalog from '../data/talent-catalog.json';
 import { decode as decoded, list, record, normalize as norm, level } from './values';
+import { importStorage } from './storage';
 const talents=talentCatalog as Record<string,{name:string;group:string;description:string}>;
 const skillNames=['','Mining','Smithing','Chopping','Fishing','Alchemy','Catching','Trapping','Construction','Worship','Cooking','Breeding','Laboratory','Sailing','Divinity','Gaming','Farming','Sneaking','Summoning','Spelunking','Research'];
 export function importCharacters(raw:Record<string,any>,names:unknown[],charSlots:number[],progress:Progress,cardIdByRaw:Map<string,string>,warnings:string[]){
@@ -29,6 +30,9 @@ export function importCharacters(raw:Record<string,any>,names:unknown[],charSlot
    world:loc?.[0]?.world||old?.world||1,map:map||old?.map||'',combat:level(lv[0]),skills,preset:old?.preset||'',notes:old?.notes||'',
    ...(old?.statValues?{statValues:old.statValues}:{}),...(old?.cardLoadouts?{cardLoadouts:old.cardLoadouts}:{})};
   if(old?.equipment)c.equipment=old.equipment;
+  const inventory=importStorage({ChestOrder:raw['InventoryOrder_'+i],ChestQuantity:raw['ItemQTY_'+i]});
+  if(inventory)c.inventory=inventory.items;
+  else if(old?.inventory)c.inventory=old.inventory;
   if(old?.talentPresets)c.talentPresets=old.talentPresets;
   const primary=list(raw['PVStatList_'+i]);
   if(primary.length>=4){

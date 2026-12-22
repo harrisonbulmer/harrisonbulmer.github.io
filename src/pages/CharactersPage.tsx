@@ -10,12 +10,12 @@ import '../components/equipment-preview.css';
 type Props={progress:Progress;onUpdate:(id:string,patch:Partial<Character>)=>void;onProgress:(p:Progress)=>void;onEdit:(id:string)=>void;onProfile:(id:string)=>void;onNew:()=>void};
 export function CharactersPage({progress,onUpdate,onProgress,onEdit,onProfile,onNew}:Props){
  const [world,setWorld]=useState('All');
- const [view,setView]=useState<'Skills'|'Equipment'>('Skills');
+ const [view,setView]=useState<'Skills'|'Equipment'|'Inventory'>('Skills');
  return <><div className="pagehead"><div className="eyebrow">YOUR ROSTER</div><h1>Characters</h1><p>Manage your character levels, locations and account milestones.</p></div>
   <div className="toolbar"><select value={world} onChange={e=>setWorld(e.target.value)}><option>All</option>{[...new Set(progress.characters.map(c=>c.world))].sort((a,b)=>a-b).map(w=><option key={w} value={w}>World {w}</option>)}</select><div className="spacer"/>
    <button className="secondary" onClick={()=>download('idleon-characters.csv',characterCSV(progress),'text/csv')}><Icon name="download" size={16}/> CSV</button><button className="primary" onClick={onNew}><Icon name="plus" size={17}/> Add character</button></div>
   <div className="tabs character-view-tabs" role="tablist" aria-label="All character details">
-   {(['Skills','Equipment'] as const).map(t=><button key={t} role="tab" aria-selected={view===t} className={view===t?'chosen':''} onClick={()=>setView(t)}>{t}</button>)}
+   {(['Skills','Equipment','Inventory'] as const).map(t=><button key={t} role="tab" aria-selected={view===t} className={view===t?'chosen':''} onClick={()=>setView(t)}>{t}</button>)}
   </div>
   <div className="charactergrid">{progress.characters.filter(c=>world==='All'||c.world===Number(world)).map((c,i)=><section className="panel charcard" key={c.id}>
    <div className="charhead"><span className={'avatar av'+i%4}><ClassIcon name={c.className}/></span><div><h3><button className="profilelink" onClick={()=>onProfile(c.id)}>{c.name}</button></h3><small>{c.className} · World {c.world}</small></div><button className="iconbutton" onClick={()=>onEdit(c.id)} aria-label={'Edit '+c.name}><Icon name="edit" size={18}/></button></div>

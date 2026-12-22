@@ -1,0 +1,7 @@
+.characterinventory{display:grid;gap:10px;margin:12px 0;min-width:0}
+.characterinventory>input{width:100%;padding:8px 10px;border:1px solid #82978688;border-radius:8px;background:transparent;color:inherit}
+.characterinventorygrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,145px),1fr));gap:6px;max-height:420px;overflow:auto}
+.characterinventorygrid .storagecell.selected{border-color:#719368;background:#71936818}
+.characterinventorydetail{padding:10px;border:1px solid #82978666;border-radius:8px}
+.characterinventorydetail p{margin:4px 0}
+.characterinventorydetail a{text-decoration:underline}

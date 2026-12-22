@@ -10,6 +10,7 @@ import { EntryDrawer } from './components/EntryDrawer';
 import { entryIcon, entryWorldLabel } from './entry-display';
 import { CharacterEditor } from './components/CharacterEditor';
 import { CharactersPage } from './pages/CharactersPage';
+import { StoragePage } from './pages/StoragePage';
 import { GearGuidePage } from './pages/GearGuidePage';
 import { WorkspacePage } from './pages/WorkspacePage';
 import { OreMuncherTracker } from './components/planning/OreMuncherTracker';
@@ -113,6 +114,7 @@ export function App(){
  {page==='Alchemy'&&<AlchemyWorkspace progress={progress} items={entries} update={updateSystems} updateCollections={updateCollections}/>}
  {page==='Construction'&&<ConstructionWorkspace progress={progress} items={entries} update={updateSystems}/>}
  {page==='3D Printer'&&<PrinterWorkspace progress={progress} items={entries} update={updateSystems}/>}
+ {page==='Storage'&&<StoragePage storage={progress.storage} entries={entries} onImport={()=>go('Toolbox import')}/>}
  {page==='Toolbox import'&&<ToolboxImport key={shared.name} progress={progress} entries={entries} account={shared.name} apply={async p=>{setProgress(p);return await accounts.saveCloud(p);}}/>}
  {(page==='Stamps'||page==='Statues')&&<CollectionBook key={page} kind={page==='Stamps'?'stamp':'statue'} entries={entries} levels={progress.levels} tiers={progress.tiers} onPick={setCollectionEditing}/>}
  {page==='Characters'&&profileCharacter&&<CharacterProfile key={profileCharacter.id} character={profileCharacter} characters={progress.characters}

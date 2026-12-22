@@ -68,7 +68,13 @@ export const goalSchema=z.object({id:z.string(),kind:z.enum(['combat','skill','w
 export const plannerSchema=z.object({
  focus:z.enum(['Balanced','Progression','Permanent bonuses']),includeResets:z.boolean(),hidden:z.array(z.string()),games:z.record(miniGameSchema),goals:z.array(goalSchema).default([])
 });
-export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional()});
+export const storageProgressSchema=z.object({
+ items:z.array(z.object({raw:z.string().max(200),amount:amountSchema,slot:z.number().int().nonnegative()})).max(10000),
+ capacity:z.number().int().nonnegative().optional(),
+ chests:z.record(amountSchema).optional()
+});
+export type StorageProgress=z.infer<typeof storageProgressSchema>;
+export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional(),storage:storageProgressSchema.optional()});
 export type Character = z.infer<typeof characterSchema>;
 export type Progress = z.infer<typeof progressSchema>;
 export type MiniGame = z.infer<typeof miniGameSchema>;

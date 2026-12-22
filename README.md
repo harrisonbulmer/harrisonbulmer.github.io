@@ -178,3 +178,17 @@ Use `npm run ingest:collection-art` to reuse cached wiki artwork or `npm run ing
 - `public/` contains the manifest, icon and offline worker.
 
 Legends of Idleon and its game content belong to their respective owners. Wiki material is linked to its source for attribution and further reading.
+## Storage
+
+Open **Storage** after importing a Toolbox JSON export. **Stored items** shows
+account chest quantities and positions. **Slot sources** lists storage chests,
+their acquisition sources and additional upgrades. Used-chest status comes
+from the export's `InvStorageUsed` record. Re-import an older export to populate
+the new page. If that record is absent, chest status remains unknown.
+
+The chest catalog is in `src/data/storage-chests.json`. Source information
+comes from the [Idleon Wiki](https://idleon.wiki/wiki/Storage#Storage_Chests)
+and [Idleon Toolbox](https://idleontoolbox.com/wiki/item/storage-chest-30).
+The import reads `ChestOrder`, `ChestQuantity` and `InvStorageUsed` using the
+same field layout as Toolbox. Shared profiles retain the imported storage
+data when saved to the selected player workspace.

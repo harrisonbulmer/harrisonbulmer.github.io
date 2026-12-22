@@ -16,6 +16,21 @@ import { catalog, craftTotals, vaultRemaining, vaultCost } from '../src/planning
 import { recommendGear } from '../src/gear-guide';
 import { muncherCost, muncherPlanCost, muncherExpRequired, muncherExpPerHour } from '../src/ore-muncher-engine';
 import { emptyOreMunchers } from '../src/schema';
+import { importStorage } from '../src/import/storage';
+import storageChests from '../src/data/storage-chests.json';
+
+const storageFixture=importStorage({
+ ChestOrder:JSON.stringify(['Copper','Blank','Iron','LockedInvSpace','Copper']),
+ ChestQuantity:JSON.stringify([123,0,45,0,7]),
+ InvStorageUsed:JSON.stringify({'0':'3','5':'4','100':'3'})
+});
+assert.deepEqual(storageFixture?.items,[{raw:'Copper',amount:123,slot:0},{raw:'Iron',amount:45,slot:2},{raw:'Copper',amount:7,slot:4}]);
+assert.equal(storageFixture?.capacity,4);
+assert.equal(storageFixture?.chests?.['100'],3);
+assert.equal(importStorage({}),undefined);
+assert.equal(new Set(storageChests.map(c=>c.id)).size,storageChests.length);
+assert.equal(storageChests.find(c=>c.id===0)?.slots,3);
+assert.equal(progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:'',storage:storageFixture}).storage?.items.length,3);
 
 const snapshot=snapshotSchema.parse(JSON.parse(await readFile('src/data/wiki.snapshot.json','utf8')));
 const profileArt=JSON.parse(await readFile('src/data/profile-art.json','utf8')) as string[];

@@ -1,0 +1,452 @@
+[
+  {
+    "id": 0,
+    "raw": "InvStorage1",
+    "name": "Storage Chest 1",
+    "slots": 3,
+    "source": "Hamish",
+    "method": "Quest",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 1,
+    "raw": "InvStorage2",
+    "name": "Storage Chest 2",
+    "slots": 3,
+    "source": "Blunder Hills",
+    "method": "World 1 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 2,
+    "raw": "InvStorage3",
+    "name": "Storage Chest 3",
+    "slots": 3,
+    "source": "Krunk",
+    "method": "Quest",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 3,
+    "raw": "InvStorage4",
+    "name": "Storage Chest 4",
+    "slots": 3,
+    "source": "Cowbo Jones",
+    "method": "Quest",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 4,
+    "raw": "InvStorage5",
+    "name": "Storage Chest 5",
+    "slots": 3,
+    "source": "Mutton",
+    "method": "Quest",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 5,
+    "raw": "InvStorage6",
+    "name": "Storage Chest 6",
+    "slots": 4,
+    "source": "Blunder Hills",
+    "method": "World 1 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 6,
+    "raw": "InvStorage7",
+    "name": "Storage Chest 7",
+    "slots": 4,
+    "source": "Blunder Hills",
+    "method": "World 1 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 7,
+    "raw": "InvStorage8",
+    "name": "Storage Chest 8",
+    "slots": 4,
+    "source": "Encroaching Forest Villas",
+    "method": "World 1 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 8,
+    "raw": "InvStorage9",
+    "name": "Storage Chest 9",
+    "slots": 4,
+    "source": "YumYum Grotto",
+    "method": "World 2 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 9,
+    "raw": "InvStorage10",
+    "name": "Storage Chest 10",
+    "slots": 5,
+    "source": "YumYum Grotto",
+    "method": "World 2 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 10,
+    "raw": "InvStorage11",
+    "name": "Storage Chest 11",
+    "slots": 5,
+    "source": "Snake Jar",
+    "method": "Quest",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 11,
+    "raw": "InvStorage12",
+    "name": "Storage Chest 12",
+    "slots": 5,
+    "source": "Encroaching Forest Villas",
+    "method": "World 1 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 12,
+    "raw": "InvStorage13",
+    "name": "Storage Chest 13",
+    "slots": 5,
+    "source": "YumYum Grotto",
+    "method": "World 2 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 13,
+    "raw": "InvStorage15",
+    "name": "Storage Chest 15",
+    "slots": 6,
+    "source": "YumYum Grotto",
+    "method": "World 2 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 14,
+    "raw": "InvStorage14",
+    "name": "Storage Chest 14",
+    "slots": 5,
+    "source": "R-7",
+    "method": "Source",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 15,
+    "raw": "InvStorage16",
+    "name": "Storage Chest 16",
+    "slots": 6,
+    "source": "Frostbite Towndra",
+    "method": "World 3 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 16,
+    "raw": "InvStorage17",
+    "name": "Storage Chest 17",
+    "slots": 6,
+    "source": "Frostbite Towndra",
+    "method": "World 3 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 17,
+    "raw": "InvStorage18",
+    "name": "Storage Chest 18",
+    "slots": 6,
+    "source": "Frostbite Towndra",
+    "method": "World 3 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 18,
+    "raw": "InvStorage19",
+    "name": "Storage Chest 19",
+    "slots": 6,
+    "source": "Frostbite Towndra",
+    "method": "World 3 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 19,
+    "raw": "InvStorage20",
+    "name": "Storage Chest 20",
+    "slots": 7,
+    "source": "Frostbite Towndra",
+    "method": "World 3 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 20,
+    "raw": "InvStorage21",
+    "name": "Storage Chest 21",
+    "slots": 7,
+    "source": "Frostbite Towndra",
+    "method": "World 3 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 21,
+    "raw": "InvStorage22",
+    "name": "Storage Chest 22",
+    "slots": 8,
+    "source": "TV",
+    "method": "Source",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 22,
+    "raw": "InvStorage23",
+    "name": "Storage Chest 23",
+    "slots": 9,
+    "source": "Biggole Wurm",
+    "method": "Drop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 23,
+    "raw": "InvStorage24",
+    "name": "Storage Chest 24",
+    "slots": 9,
+    "source": "R-25",
+    "method": "Source",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 24,
+    "raw": "InvStorage25",
+    "name": "Storage Chest 25",
+    "slots": 9,
+    "source": "R-26",
+    "method": "Source",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 25,
+    "raw": "InvStorage26",
+    "name": "Storage Chest 26",
+    "slots": 9,
+    "source": "Spirit Village",
+    "method": "World 6 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 26,
+    "raw": "InvStorage27",
+    "name": "Storage Chest 27",
+    "slots": 9,
+    "source": "Spirit Village",
+    "method": "World 6 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 27,
+    "raw": "InvStorage28",
+    "name": "Storage Chest 28",
+    "slots": 10,
+    "source": "Spirit Village",
+    "method": "World 6 shop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 28,
+    "raw": "InvStorage29",
+    "name": "Storage Chest 29",
+    "slots": 5,
+    "source": "Shimmerfin Grove",
+    "method": "World 7 shop",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-29"
+  },
+  {
+    "id": 29,
+    "raw": "InvStorage30",
+    "name": "Storage Chest 30",
+    "slots": 6,
+    "source": "Shimmerfin Grove",
+    "method": "World 7 shop",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-30"
+  },
+  {
+    "id": 30,
+    "raw": "InvStorage31",
+    "name": "Storage Chest 31",
+    "slots": 9,
+    "source": "Gem Shop",
+    "method": "Gem shop",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-31"
+  },
+  {
+    "id": 31,
+    "raw": "InvStorage32",
+    "name": "Storage Chest 32",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-32"
+  },
+  {
+    "id": 32,
+    "raw": "InvStorage33",
+    "name": "Storage Chest 33",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-33"
+  },
+  {
+    "id": 33,
+    "raw": "InvStorage34",
+    "name": "Storage Chest 34",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-34"
+  },
+  {
+    "id": 34,
+    "raw": "InvStorage35",
+    "name": "Storage Chest 35",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-35"
+  },
+  {
+    "id": 35,
+    "raw": "InvStorage36",
+    "name": "Storage Chest 36",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-36"
+  },
+  {
+    "id": 36,
+    "raw": "InvStorage37",
+    "name": "Storage Chest 37",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-37"
+  },
+  {
+    "id": 37,
+    "raw": "InvStorage38",
+    "name": "Storage Chest 38",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-38"
+  },
+  {
+    "id": 38,
+    "raw": "InvStorage39",
+    "name": "Storage Chest 39",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-39"
+  },
+  {
+    "id": 39,
+    "raw": "InvStorage40",
+    "name": "Storage Chest 40",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-40"
+  },
+  {
+    "id": 40,
+    "raw": "InvStorage41",
+    "name": "Storage Chest 41",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-41"
+  },
+  {
+    "id": 41,
+    "raw": "InvStorage42",
+    "name": "Storage Chest 42",
+    "slots": 9,
+    "source": "Premium",
+    "method": "Premium",
+    "url": "https://idleontoolbox.com/wiki/item/storage-chest-42"
+  },
+  {
+    "id": 100,
+    "raw": "InvStorageF",
+    "name": "Dank Paypay Chest",
+    "slots": 3,
+    "source": "Frog",
+    "method": "Drop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 101,
+    "raw": "InvStorageS",
+    "name": "Gelatinous Chest",
+    "slots": 3,
+    "source": "Gelatinous Cuboid",
+    "method": "Drop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 102,
+    "raw": "InvStorageC",
+    "name": "Cheesy Chest",
+    "slots": 4,
+    "source": "Cheese Nub",
+    "method": "Drop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 103,
+    "raw": "InvStorageD",
+    "name": "Woodlin Chest",
+    "slots": 4,
+    "source": "Woodlin Spirit",
+    "method": "Drop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 104,
+    "raw": "InvStorageN",
+    "name": "Ninja Chest",
+    "slots": 3,
+    "source": "Hoov",
+    "method": "Drop",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 105,
+    "raw": "InvStorageH",
+    "name": "Holiday Chest",
+    "slots": 16,
+    "source": "Giftmas Wheel",
+    "method": "Event",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 106,
+    "raw": "InvStorageL",
+    "name": "Valenslime Chest",
+    "slots": 16,
+    "source": "Choco Box",
+    "method": "Event",
+    "url": "https://idleon.wiki/wiki/Storage#Storage_Chests"
+  },
+  {
+    "id": 107,
+    "raw": "InvStorageZ",
+    "name": "Buried Treasure Chest",
+    "slots": 16,
+    "source": "Not listed by Toolbox",
+    "method": "Source unverified",
+    "url": "https://idleontoolbox.com/wiki/item/buried-treasure-chest"
+  }
+]

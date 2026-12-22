@@ -1,0 +1,26 @@
+.storagetabs{margin-bottom:18px}
+.storagepanel{margin-bottom:18px}
+.storagestats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.storagestats>div{display:grid;gap:2px;padding:14px;border:1px solid #82978655;border-radius:12px}
+.storagestats strong{font-size:clamp(18px,3vw,28px);overflow-wrap:anywhere}
+.storagestats span,.storagecell small,.storagechest small{font-size:12px;opacity:.75}
+.storagetools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0}
+.storagetools>input,.storagetools select{padding:9px 12px;border:1px solid #82978688;border-radius:9px;background:transparent;color:inherit}
+.storagetools>input{flex:1;min-width:140px}
+.storagetools label{display:flex;align-items:center;gap:6px;font-size:14px}
+.storagegrid,.storagechests{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,205px),1fr));gap:9px}
+.storagecell,.storagechest{border:1px solid #82978666;border-radius:10px;background:#879d8710;min-width:0}
+.storagecell{display:flex;align-items:center;gap:10px;padding:9px;text-align:left}
+.storagecell span,.storagechest button span{display:grid;min-width:0;overflow-wrap:anywhere}
+.storagecell:hover,.storagecell.selected,.storagechest:focus-within{border-color:#719368;background:#71936818}
+.storageart{width:42px;height:42px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}
+.storageartfallback{display:grid!important;place-items:center}
+.storagedetail{display:flex;gap:14px;align-items:flex-start}
+.storagedetail h2,.storagedetail p{margin:0 0 6px}
+.storagechest button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:12px;text-align:left}
+.storagechest button strong{font-size:13px;flex-shrink:0;color:#679358}
+.storagechestdetail{padding:0 12px 12px;font-size:14px}
+.storagechestdetail p{margin:5px 0}
+.storagechestdetail a,.storagedetail a{text-decoration:underline;color:inherit}
+.storageempty{padding:18px 0}
+@media(max-width:520px){.storagestats{gap:5px}.storagestats>div{padding:8px}}

@@ -45,8 +45,8 @@ export function EquipmentPreview({equipment,onChange}:{equipment:Character['equi
  };
  return <div className="equipmentpreview">
   <div className="equipmentpair">
-   <div className="equipmentsection"><div className="equipmenttiles">{tools.map(tile)}</div><small>Tools</small></div>
    <div className="equipmentsection"><div className="equipmenttiles">{armor.map(tile)}</div><small>Equipment</small></div>
+   <div className="equipmentsection"><div className="equipmenttiles">{tools.map(tile)}</div><small>Tools</small></div>
   </div>
   <div className="equipmentlower">
    <div className="equipmentsection"><small>Specials</small><div className="equipmenttiles">{specials.map(tile)}</div></div>

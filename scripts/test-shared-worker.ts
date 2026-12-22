@@ -15,6 +15,7 @@ assert.equal((await worker.fetch(new Request(url.replace('Hansen2002','Dlorrah')
 assert.equal((await worker.fetch(new Request(url.replace('Hansen2002','Dlorrah')+'/authorize',{method:'POST',headers:{Origin:'https://example.com',Authorization:'Bearer '+token}}),env)).status,401);
 assert.equal((await put(progress,'https://other.example')).status,403);
 assert.equal((await put({...progress,characters:[]})).status,400);
+assert.equal((await put({...progress,characters:[{...progress.characters[0],name:'Dlorrah'}]})).status,400);
 assert.equal((await put(progress)).status,200);
 assert.equal((await worker.fetch(new Request(url,{method:'PUT',headers:{'Content-Type':'application/json'},body:'{}'}),env)).status,403);
 assert.equal((await worker.fetch(new Request(url,{method:'PUT',headers:{Origin:'https://example.com','Content-Type':'application/json'},body:'{}'}),{...env,UPLOAD_LIMITER:{limit:async()=>({success:false})}})).status,429);

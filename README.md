@@ -132,7 +132,7 @@ Location ingestion builds an index from world maps, the bestiary, quests and gat
 
 ### Shared profiles with Cloudflare
 
-Choose Hansen2002, Dlorrah or Windmillery in the Toolbox import preview. The choice is remembered in this browser and applying an import publishes a normalized snapshot to that account. Leave the choice blank for local-only imports. Notes are excluded and the original JSON stays local.
+Select Hansen2002, Dlorrah or Windmillery in the player tabs before importing. Each tab has its own editable local workspace. Imports publish to the selected account, and the first character must match that account. Other edits are saved locally and can be uploaded with Save to cloud. Notes are excluded and the original JSON stays local.
 
 Viewing snapshots is public. Publishing requires a private, account-specific invitation, which is accepted once per browser. On the Windows account that configured Cloudflare, run `powershell -ExecutionPolicy Bypass -File scripts/copy-account-invite.ps1 -Account Hansen2002` (or Dlorrah or Windmillery). Send the copied link privately to that account's owner. Opening it enables publishing for that account in their browser. Anyone holding the link can publish that account, so keep it private. Rotate the Worker's PUBLISH_TOKEN secret if links are compromised. The signing key is encrypted with Windows DPAPI in the ignored `.secrets` folder.
 

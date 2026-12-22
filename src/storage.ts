@@ -10,31 +10,31 @@ function database():Promise<IDBDatabase> {
   request.onblocked = () => reject(new Error('Database blocked'));
  });
 }
-export async function loadProgress():Promise<Progress|null> {
+export async function loadProgress(key=KEY):Promise<Progress|null> {
  try {
   const db = await database();
   const value = await new Promise<unknown>((resolve,reject) => {
    const tx = db.transaction('state','readonly');
-   const req = tx.objectStore('state').get(KEY);
+   const req = tx.objectStore('state').get(key);
    req.onsuccess = () => resolve(req.result); req.onerror = () => reject(req.error);
   }); db.close();
   if(value !== undefined) return progressSchema.parse(value);
  } catch { /* try local fallback */ }
- try { const raw = localStorage.getItem(KEY); return raw ? progressSchema.parse(JSON.parse(raw)) : null; } catch { return null; }
+ try { const raw = localStorage.getItem(key); return raw ? progressSchema.parse(JSON.parse(raw)) : null; } catch { return null; }
 }
 let queue:Promise<void> = Promise.resolve();
-export function saveProgress(value:Progress):Promise<void> {
+export function saveProgress(value:Progress,key=KEY):Promise<void> {
  const copy = structuredClone(value);
  const task = queue.then(async () => {
   try {
    const db = await database();
    await new Promise<void>((resolve,reject) => {
     const tx = db.transaction('state','readwrite');
-    tx.objectStore('state').put(copy,KEY);
+    tx.objectStore('state').put(copy,key);
     tx.oncomplete = () => resolve(); tx.onerror = () => reject(tx.error); tx.onabort = () => reject(tx.error);
    }); db.close();
-   try { localStorage.removeItem(KEY); } catch { /* unavailable */ }
-  } catch { localStorage.setItem(KEY,JSON.stringify(copy)); }
+   try { localStorage.removeItem(key); } catch { /* unavailable */ }
+  } catch { localStorage.setItem(key,JSON.stringify(copy)); }
  });
  queue = task.catch(() => {});
  return task;

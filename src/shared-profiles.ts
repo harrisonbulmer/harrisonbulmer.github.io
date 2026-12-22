@@ -38,6 +38,9 @@ export function publicProgress(p:Progress):Progress {
  if(!result.success)throw new Error('This workspace contains invalid data at '+(result.error.issues[0]?.path.join('.')||'the profile')+'. Re-import your Toolbox JSON and try again.');
  return result.data;
 }
+export function matchesAccount(name:SharedName,p:Progress):boolean {
+ return p.characters[0]?.name.trim().toLowerCase()===name.toLowerCase();
+}
 export async function loadShared(name: SharedName): Promise<Progress> {
  if (!sharedEndpoint) throw new Error('Cloud sharing is not configured yet.');
  const response = await fetch(`${sharedEndpoint}/profiles/${name}`, {cache:'no-store',credentials:'omit'});
@@ -48,6 +51,7 @@ export async function publishShared(source: unknown, entries: Entry[], name: Sha
  await publishProgress(name,sharedSnapshot(source, entries));
 }
 export async function publishProgress(name:SharedName, progress:Progress) {
+ if(!matchesAccount(name,progress))throw new Error('The first character must match the selected account.');
  const token=accountAccess(name);
  if(!token)throw new Error('Open the private invitation for this account first.');
  const response = await fetch(`${sharedEndpoint}/profiles/${name}`, { method:'PUT', credentials:'omit',

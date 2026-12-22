@@ -25,12 +25,13 @@ import { emptyCollections, type CollectionProgress, type SystemsProgress } from 
 import { CraftPlanning, VaultTracker, ResourceFundTracker, ArmourTracker, PetTracker } from './PlanningTrackers';
 import { ToolboxImport } from './ToolboxImport';
 import { SharedProfiles } from './components/SharedProfiles';
-import { acceptInvitation, preferredAccount, rememberAccount, type SharedName } from './shared-profiles';
+import { acceptInvitation } from './shared-profiles';
+import { useAccountWorkspaces } from './useAccountWorkspaces';
 import { CharacterProfile } from './CharacterProfile';
 import { CookieControls } from './CookieControls';
 import { readTheme, saveTheme, type Theme } from './theme';
 import { rememberPage, savedPage } from './preferences';
-import { loadProgress, saveProgress, download } from './storage';
+import { loadProgress, download } from './storage';
 import './style.css';
 import './dark-mode.css';
 
@@ -47,14 +48,11 @@ export function App(){
  const [theme,setTheme]=useState<Theme>(readTheme);
  React.useLayoutEffect(()=>{document.documentElement.dataset.theme=theme;saveTheme(theme);},[theme]);
  const [localProgress,setLocalProgress] = useState<Progress>(initial);
- const [shared,setShared] = useState<{name:SharedName;progress:Progress}|null>(null);
- const [account,setAccountState]=useState<SharedName|''>(preferredAccount);
- const setAccount=(name:SharedName|'')=>{setAccountState(name);rememberAccount(name);};
- const progress=shared?.progress||localProgress;
- const setProgress:React.Dispatch<React.SetStateAction<Progress>> = action=>{
-  if(!shared)setLocalProgress(action);
- };
  const [loaded,setLoaded] = useState(false);
+ const accounts=useAccountWorkspaces(localProgress,loaded);
+ const shared=accounts.workspace;
+ const progress=shared?.progress||localProgress;
+ const setProgress=accounts.update;
  const [page,setPage] = useState<Page>(()=>nav.find(n=>n.name===savedPage())?.name || 'Overview');
  const [cookieSettings,setCookieSettings] = useState(false);
  const [query,setQuery] = useState('');
@@ -67,10 +65,9 @@ export function App(){
  const [guideCharacter,setGuideCharacter]=useState<string|null>(null);
  const [online,setOnline] = useState(navigator.onLine);
  const [message,setMessage] = useState('');
- useEffect(()=>{void acceptInvitation().then(result=>{if(result){if(result.name)setAccountState(result.name);setMessage(result.message);}});},[]);
+ useEffect(()=>{void acceptInvitation().then(result=>{if(result){if(result.name)void accounts.select(result.name);setMessage(result.message);}});},[]);
  const searchRef = useRef<HTMLInputElement>(null);
  useEffect(()=>{loadProgress().then(p=>{if(p)setLocalProgress(p);setLoaded(true);});},[]);
- useEffect(()=>{if(loaded) saveProgress(localProgress).catch(()=>setMessage('Local saving failed. Please export a backup.'));},[localProgress,loaded]);
  useEffect(()=>{if(!message)return;const t=setTimeout(()=>setMessage(''),4500);return()=>clearTimeout(t);},[message]);
  useEffect(()=>{
   const key=(e:KeyboardEvent)=>{const target=e.target as HTMLElement; if((e.key==='/' && !['INPUT','TEXTAREA','SELECT'].includes(target.tagName)) || ((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k')){e.preventDefault();searchRef.current?.focus();setSearchOpen(true);} if(e.key==='Escape'){setSearchOpen(false);setSelected(null);setEditing(null);}};
@@ -105,9 +102,10 @@ export function App(){
  {searchOpen&&query.trim()&&<div className="searchresults"><div className="resultlabel">SEARCH RESULTS</div>{results.map(e=><button key={e.id} onClick={()=>{setSelected(e);setSearchOpen(false);setQuery('');searchRef.current?.blur();}}><span className="miniicon"><Icon name={entryIcon(e.kind)} size={17}/></span><span><b>{e.name}</b><small>{e.kind} · {entryWorldLabel(e)}</small></span><Icon name="chevron" size={15}/></button>)}{!results.length&&<p>No matching entries.</p>}</div>}
  </div><span className={'connection '+(!online?'offline':'')}><Icon name="wifi" size={16}/>{online?'Online':'Offline'}</span></div></header>
  <div className="content">
- <SharedProfiles active={shared?.name||null} account={account} setAccount={setAccount} onSelect={(name,p)=>{setShared(name&&p?{name,progress:p}:null);setProfileId(null);setEditing(null);setCardEditing(null);setCollectionEditing(null);setSelected(null);setPage('Overview');}}/>
+ <SharedProfiles active={shared?.name||null} dirty={!!shared?.dirty} loading={!!shared?.loading} status={accounts.status} onSave={()=>void accounts.saveCloud()} onSelect={name=>{if(name===shared?.name)return;setProfileId(null);setEditing(null);setCardEditing(null);setCollectionEditing(null);setSelected(null);void accounts.select(name);}}/>
+ {!shared?<section className="panel"><h2>Choose a player workspace</h2><p>Select your player tab above to import and edit its data.</p></section>:shared.loading?<p role="status">Loading player workspace…</p>:<>
  <CookieControls page={page} open={cookieSettings} onClose={()=>setCookieSettings(false)}/>
- {page==='Workspace'&&!shared&&<WorkspacePage onExport={exportJSON} onImport={f=>void importJSON(f)} onCookies={()=>setCookieSettings(true)} onToolbox={()=>go('Toolbox import')}/>}
+ {page==='Workspace'&&<WorkspacePage onExport={exportJSON} onImport={f=>void importJSON(f)} onCookies={()=>setCookieSettings(true)} onToolbox={()=>go('Toolbox import')}/>}
  {page==='Ore Munchers'&&<OreMuncherTracker progress={progress} update={updateCollections}/>}
  {page==='Overview'&&<OverviewPage progress={progress} entries={entries} snapshot={snapshot} onGo={go} onProfile={openProfile} onSearch={()=>{searchRef.current?.focus();setSearchOpen(true);}} onPlanner={savePlanner} onTask={openTask}/> }
  {page==='Next steps'&&<NextSteps progress={progress} entries={entries} onPlanner={savePlanner} onTask={openTask}/>}
@@ -115,8 +113,7 @@ export function App(){
  {page==='Alchemy'&&<AlchemyWorkspace progress={progress} items={entries} update={updateSystems} updateCollections={updateCollections}/>}
  {page==='Construction'&&<ConstructionWorkspace progress={progress} items={entries} update={updateSystems}/>}
  {page==='3D Printer'&&<PrinterWorkspace progress={progress} items={entries} update={updateSystems}/>}
- {page==='Toolbox import'&&!shared&&<ToolboxImport progress={progress} entries={entries} apply={setProgress} account={account} setAccount={setAccount}/>}
- {shared&&(page==='Toolbox import'||page==='Workspace')&&<p>Return to My workspace to manage local data.</p>}
+ {page==='Toolbox import'&&<ToolboxImport key={shared.name} progress={progress} entries={entries} account={shared.name} apply={async p=>{setProgress(p);return await accounts.saveCloud(p);}}/>}
  {(page==='Stamps'||page==='Statues')&&<CollectionBook key={page} kind={page==='Stamps'?'stamp':'statue'} entries={entries} levels={progress.levels} tiers={progress.tiers} onPick={setCollectionEditing}/>}
  {page==='Characters'&&profileCharacter&&<CharacterProfile key={profileCharacter.id} character={profileCharacter} characters={progress.characters}
   cards={entries.filter(e=>e.kind==='card')} ranks={progress.levels} update={patch=>updateChar(profileCharacter.id,patch)}
@@ -128,6 +125,7 @@ export function App(){
  {page==='Resource Fund'&&<ResourceFundTracker progress={progress} update={updateCollections}/>}
  {page==='Armour Smithy'&&<ArmourTracker progress={progress} update={updateCollections}/>}
  {page==='Pet Collection'&&<PetTracker progress={progress} update={updateCollections}/>}
+ </>}
  <footer><span><Icon name="book" size={15}/> Data from Idleon Wiki · {snapshot.fetchedAt?'Fetched '+new Date(snapshot.fetchedAt).toLocaleDateString():'Curated seed data'}</span><UpdateStatus/><a href={snapshot.sourceUrl} target="_blank" rel="noreferrer">Visit wiki ↗</a></footer>
  </div></main>
  {selected&&<EntryDrawer entry={selected} entries={entries} levels={progress.levels} onClose={()=>setSelected(null)} onSelect={setSelected} onCard={e=>{setCardEditing(e);setSelected(null);}} onCollection={e=>{setCollectionEditing(e);setSelected(null);}}/>}

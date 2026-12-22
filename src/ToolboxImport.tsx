@@ -2,10 +2,9 @@ import { useRef, useState } from 'react';
 import type { Entry, Progress } from './schema';
 import { importToolbox, type ImportPreview } from './toolbox-import';
 import { Icon } from './icons';
-import { AccountSelector } from './components/AccountSelector';
-import { accountAccess, publishShared, type SharedName } from './shared-profiles';
+import { matchesAccount, sharedSnapshot, type SharedName } from './shared-profiles';
 
-export function ToolboxImport({progress,entries,apply,account,setAccount}:{progress:Progress;entries:Entry[];apply:(p:Progress)=>void;account:SharedName|'';setAccount:(n:SharedName|'')=>void}){
+export function ToolboxImport({progress,entries,apply,account}:{progress:Progress;entries:Entry[];apply:(p:Progress)=>Promise<boolean>;account:SharedName}){
  const [json,setJson]=useState(''),[preview,setPreview]=useState<ImportPreview|null>(null);
  const [message,setMessage]=useState('');
  const [source,setSource]=useState<unknown>(null);
@@ -14,7 +13,7 @@ export function ToolboxImport({progress,entries,apply,account,setAccount}:{progr
   try{setPreview(importToolbox(value,progress,entries));setSource(value);setMessage('Review the changes before applying them.');}
   catch(e){setPreview(null);setMessage(e instanceof Error?e.message:'Could not read this export.');}
  };
- return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Bring your Idleon progress into this local workspace.</p></div>
+ return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Import into <b>{account}</b>. Select another player tab above to change the destination.</p></div>
   <section className="panel systemsettings"><h2>Import JSON locally</h2>
    <p className="muted">Use Toolbox’s Copy for Support export to include character names and companion pets. Raw Game JSON may omit them. Paste it below or select a JSON file. Cloud sharing is optional.</p>
    <textarea className="toolboxjson" value={json} onChange={e=>{const value=e.target.value;setJson(value);setPreview(null);if(value.trim()){try{inspect(JSON.parse(value));}catch{}}}} placeholder="Paste Toolbox JSON here"/>
@@ -27,10 +26,9 @@ export function ToolboxImport({progress,entries,apply,account,setAccount}:{progr
    <p role="status"><b>Companion pets</b> · {preview.petStatus.found?preview.petStatus.copies+' copies found':'No usable companion data found'}</p>
    <div className="columnchoices">{preview.summary.map(s=><span className="levelpill" key={s}>{s}</span>)}</div>
    {preview.warnings.map(w=><p className="muted" key={w}>{w}</p>)}
-   <AccountSelector value={account} onChange={setAccount}/>
-   <p className="muted">{account?(accountAccess(account)?`Applying publishes this import to ${account}. Notes are excluded.`:'Open the private invitation for this account before publishing.'):'Choose an account to publish this import, or leave blank to keep it local.'}</p>
+   <p className="muted">This import will update {account} only. The first character must match the selected player.</p>
    <p>Matching tracked levels and printer rows will be updated. Other characters and notes are kept. Export a backup first if you want to keep the current values.</p>
-   <div className="toolbar"><button className="primary" onClick={async()=>{apply(preview.progress);setPreview(null);setJson('');setMessage('Import applied and saved locally.');if(account){try{await publishShared(source,entries,account);setMessage('Import published to '+account+' on Cloudflare.');}catch(e){setMessage('Import saved locally. '+(e instanceof Error?e.message:'Publishing failed.'));}}}}>Apply import</button>
+   <div className="toolbar"><button className="primary" onClick={async()=>{try{if(!matchesAccount(account,sharedSnapshot(source,entries))){setMessage('This JSON does not match '+account+'. Choose the matching player tab before importing.');return;}setPreview(null);setJson('');setMessage('Saving import…');const saved=await apply(preview.progress);setMessage(saved?'Import saved to '+account+' on Cloudflare.':'Import saved locally. Check the cloud status above.');}catch(e){setMessage(e instanceof Error?e.message:'Import failed.');}}}>Apply import</button>
     <button className="secondary" onClick={()=>setPreview(null)}>Cancel</button></div>
   </section>}
  </>;

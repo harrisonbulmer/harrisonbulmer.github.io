@@ -49,6 +49,7 @@ export default {
    const input=JSON.parse(new TextDecoder().decode(bytes));
    const p=progressSchema.parse(input.progress);
    if(!p.characters.length||p.characters.length>100)return json({error:'Invalid character count'},400,headers);
+   if(p.characters[0].name.trim().toLowerCase()!==name.toLowerCase())return json({error:'First character does not match account'},400,headers);
    const progress={...p,notes:'',planner:undefined,characters:p.characters.map(c=>({...c,notes:'',preset:''})),systems:p.systems?{...p.systems,constructionNotes:''}:undefined};
    await env.PROFILES.put(name,JSON.stringify({progress,updatedAt:new Date().toISOString()}));
    return json({ok:true},200,headers);

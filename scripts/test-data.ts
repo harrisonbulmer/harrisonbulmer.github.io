@@ -22,6 +22,11 @@ import { muncherCost, muncherPlanCost, muncherExpRequired, muncherExpPerHour } f
 import { emptyOreMunchers } from '../src/schema';
 import { importStorage } from '../src/import/storage';
 import { goldenFoodStacks, importGoldenFood } from '../src/import/golden-food';
+import { importCharacters } from '../src/import/characters';
+const equippedFixture=importCharacters({
+ Lv0_0:[1],EquipOrder_0:[[],[],['FoodG1','FoodG2']],EquipQTY_0:[[],[],[123,456]]
+},['Tester'],[0],progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:''}),new Map(),[]);
+assert.deepEqual(equippedFixture.characters[0].equipment?.foodQuantities,[123,456]);
 
 assert.deepEqual(goldenFoodStacks(['FoodG1','Copper','FoodG1','PeanutG'],[10,99,20,3]),{FoodG1:30,PeanutG:3});
 assert.deepEqual(importGoldenFood({ChestOrder:['FoodG1'],ChestQuantity:[40],InventoryOrder_2:['FoodG1'],ItemQTY_2:[5]},[2],['char-2']),

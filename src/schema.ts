@@ -19,7 +19,7 @@ export const characterSchema = z.object({
  combat:z.number().int().min(0),skills:z.record(z.number().int().min(0)),preset:z.string(),notes:z.string(),
  statValues:z.record(z.number().finite().nonnegative()).optional(),
  cardLoadouts:z.preprocess(presentPresets,z.array(z.object({name:z.string(),cardIds:z.preprocess(v=>Array.isArray(v)?Array.from(v,x=>x??''):v,z.array(z.string()).max(8))})).optional()),
- equipment:z.object({armor:z.array(z.string()).default([]),tools:z.array(z.string()).default([]),food:z.array(z.string()).default([])}).optional(),
+ equipment:z.object({armor:z.array(z.string()).default([]),tools:z.array(z.string()).default([]),food:z.array(z.string()).default([]),foodQuantities:z.array(z.number().int().nonnegative()).optional()}).optional(),
  talentPresets:z.preprocess(presentPresets,z.array(z.object({name:z.string(),levels:z.record(z.number().int().nonnegative())})).optional())
 });
 const amountSchema=z.number().finite().nonnegative();

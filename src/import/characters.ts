@@ -38,7 +38,9 @@ export function importCharacters(raw:Record<string,any>,names:unknown[],charSlot
   const equip=list(raw['EquipOrder_'+i]);
   if(equip.length>=3){
    const names=(v:unknown)=>Array.from(list(v),x=>typeof x==='string'&&x!=='Blank'&&x!=='0'?((index.itemNames as Record<string,string>)[x]||x.replaceAll('_',' ')):'');
-   c.equipment={armor:names(equip[0]),tools:names(equip[1]),food:names(equip[2])};
+   const quantities=list(raw['EquipQTY_'+i]);
+   c.equipment={armor:names(equip[0]),tools:names(equip[1]),food:names(equip[2]),
+    ...(quantities.length?{foodQuantities:Array.from(list(quantities[2]),level)}:{})};
   }
   const talentLevels=(v:unknown)=>{
    const data=decoded(v);

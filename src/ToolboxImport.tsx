@@ -8,16 +8,31 @@ export function ToolboxImport({progress,entries,apply,account}:{progress:Progres
  const [json,setJson]=useState(''),[preview,setPreview]=useState<ImportPreview|null>(null);
  const [message,setMessage]=useState('');
  const [source,setSource]=useState<unknown>(null);
+ const [readingClipboard,setReadingClipboard]=useState(false);
  const file=useRef<HTMLInputElement>(null);
  const inspect=(value:unknown)=>{
   try{setPreview(importToolbox(value,progress,entries));setSource(value);setMessage('Review the changes before applying them.');}
   catch(e){setPreview(null);setMessage(e instanceof Error?e.message:'Could not read this export.');}
  };
+ const importClipboard=async()=>{
+  setPreview(null);setSource(null);setReadingClipboard(true);
+  try{
+   if(!navigator.clipboard?.readText)throw new Error('unavailable');
+   const text=await navigator.clipboard.readText();
+   if(!text.trim()){setMessage('Your clipboard is empty. Copy your Toolbox JSON first.');return;}
+   setJson(text);
+   try{inspect(JSON.parse(text));}
+   catch{setMessage('Clipboard does not contain valid JSON. Copy the full Toolbox export and try again.');}
+  }catch{
+   setMessage('Clipboard access is unavailable. Allow clipboard access in your browser or paste the JSON below.');
+  }finally{setReadingClipboard(false);}
+ };
  return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Import into <b>{account}</b>. Select another player tab above to change the destination.</p></div>
   <section className="panel systemsettings"><h2>Import JSON locally</h2>
-   <p className="muted">Use Toolbox’s Copy for Support export to include character names and companion pets. Raw Game JSON may omit them. Paste it below or select a JSON file. Cloud sharing is optional.</p>
+   <p className="muted">Use Toolbox’s Copy for Support export to include character names and companion pets. Raw Game JSON may omit them. Import from clipboard, paste it below or select a JSON file.</p>
    <textarea className="toolboxjson" value={json} onChange={e=>{const value=e.target.value;setJson(value);setPreview(null);if(value.trim()){try{inspect(JSON.parse(value));}catch{}}}} placeholder="Paste Toolbox JSON here"/>
    <div className="toolbar"><button className="primary" disabled={!json.trim()} onClick={()=>{try{inspect(JSON.parse(json));}catch{setPreview(null);setMessage('Invalid JSON. Check that the full export was copied.');}}}>Preview import</button>
+    <button className="secondary" disabled={readingClipboard} onClick={()=>void importClipboard()}>{readingClipboard?'Reading clipboard…':'Import from clipboard'}</button>
     <button className="secondary" onClick={()=>file.current?.click()}><Icon name="upload" size={16}/> Select JSON</button>
     <input type="file" hidden ref={file} accept=".json,application/json" onChange={async e=>{const f=e.target.files?.[0];if(f){try{const text=await f.text();setJson(text);inspect(JSON.parse(text));}catch{setPreview(null);setMessage('Could not read that JSON file.');}}e.target.value='';}}/></div>
   </section>

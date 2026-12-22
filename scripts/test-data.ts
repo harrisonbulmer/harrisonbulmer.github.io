@@ -21,6 +21,13 @@ import { recommendGear } from '../src/gear-guide';
 import { muncherCost, muncherPlanCost, muncherExpRequired, muncherExpPerHour } from '../src/ore-muncher-engine';
 import { emptyOreMunchers } from '../src/schema';
 import { importStorage } from '../src/import/storage';
+import { occupiedInventorySlots } from '../src/character-inventory';
+const occupiedFixture=occupiedInventorySlots([
+ {raw:'Copper',amount:3,slot:0},{raw:'Blank',amount:8,slot:16},
+ {raw:'LockedInvSpace',amount:1,slot:17},{raw:'Iron',amount:0,slot:18},
+ {raw:'0',amount:2,slot:32},{raw:'Gold',amount:1,slot:48}
+]);
+assert.deepEqual([...new Set([...occupiedFixture.keys()].map(slot=>Math.floor(slot/16)))],[0,3]);
 import { goldenFoodStacks, importGoldenFood } from '../src/import/golden-food';
 import { importCharacters } from '../src/import/characters';
 const equippedFixture=importCharacters({

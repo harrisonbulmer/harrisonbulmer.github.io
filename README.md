@@ -140,6 +140,8 @@ The Worker is in `relay/worker.ts` and configuration is in `relay/wrangler.toml`
 
 ## Project layout
 
+Character cards include Skills and Equipment tabs. Equipment is divided into Gear, Specials, Skill equipment and Food, using the recorded slot order. Class sprites are bundled locally from Toolbox. Refresh them from the project root with `powershell -ExecutionPolicy Bypass -File scripts/ingest-class-art.ps1`.
+
 ### Ore Munchers and workspace
 
 The sidebar groups pages into scrollable sections. **Toolbox import** imports game data, while **Workspace** contains Compass backup and cookie controls.

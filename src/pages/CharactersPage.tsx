@@ -3,7 +3,8 @@ import type { Character, Progress } from '../schema';
 import { Icon } from '../icons';
 import { NumberField } from '../NumberField';
 import { characterCSV, download } from '../storage';
-import { EquipmentPreview } from '../components/EquipmentPreview';
+import { CharacterCardTabs } from '../components/CharacterCardTabs';
+import { ClassIcon } from '../components/ClassIcon';
 import '../components/equipment-preview.css';
 type Props={progress:Progress;onUpdate:(id:string,patch:Partial<Character>)=>void;onProgress:(p:Progress)=>void;onEdit:(id:string)=>void;onProfile:(id:string)=>void;onNew:()=>void};
 export function CharactersPage({progress,onUpdate,onProgress,onEdit,onProfile,onNew}:Props){
@@ -12,10 +13,9 @@ export function CharactersPage({progress,onUpdate,onProgress,onEdit,onProfile,on
   <div className="toolbar"><select value={world} onChange={e=>setWorld(e.target.value)}><option>All</option>{[...new Set(progress.characters.map(c=>c.world))].sort((a,b)=>a-b).map(w=><option key={w} value={w}>World {w}</option>)}</select><div className="spacer"/>
    <button className="secondary" onClick={()=>download('idleon-characters.csv',characterCSV(progress),'text/csv')}><Icon name="download" size={16}/> CSV</button><button className="primary" onClick={onNew}><Icon name="plus" size={17}/> Add character</button></div>
   <div className="charactergrid">{progress.characters.filter(c=>world==='All'||c.world===Number(world)).map((c,i)=><section className="panel charcard" key={c.id}>
-   <div className="charhead"><span className={'avatar av'+i%4}>{c.name[0]?.toUpperCase()||'?'}</span><div><h3><button className="profilelink" onClick={()=>onProfile(c.id)}>{c.name}</button></h3><small>{c.className} · World {c.world}</small></div><button className="iconbutton" onClick={()=>onEdit(c.id)} aria-label={'Edit '+c.name}><Icon name="edit" size={18}/></button></div>
+   <div className="charhead"><span className={'avatar av'+i%4}><ClassIcon name={c.className}/></span><div><h3><button className="profilelink" onClick={()=>onProfile(c.id)}>{c.name}</button></h3><small>{c.className} · World {c.world}</small></div><button className="iconbutton" onClick={()=>onEdit(c.id)} aria-label={'Edit '+c.name}><Icon name="edit" size={18}/></button></div>
    <label>Combat level <NumberField value={c.combat} onValue={v=>onUpdate(c.id,{combat:v})}/></label>
-   <div className="skillgrid">{Object.entries(c.skills).map(([s,v])=><label key={s}>{s}<NumberField value={v} onValue={n=>onUpdate(c.id,{skills:{...c.skills,[s]:n}})}/></label>)}</div>
-   <EquipmentPreview equipment={c.equipment}/>
+   <CharacterCardTabs character={c} onUpdate={patch=>onUpdate(c.id,patch)}/>
    <div className="muted">{c.map||'No map recorded'} · {c.preset||'No preset'}</div><button className="secondary profileopen" onClick={()=>onProfile(c.id)}>View profile <Icon name="arrow" size={16}/></button>
   </section>)}</div>
   <section className="panel accountpanel"><h2>Account milestones</h2><label>Account level<NumberField className="accountlevel" value={progress.accountLevel} onValue={v=>onProgress({...progress,accountLevel:v})}/></label>

@@ -19,6 +19,9 @@ import { emptyOreMunchers } from '../src/schema';
 
 const snapshot=snapshotSchema.parse(JSON.parse(await readFile('src/data/wiki.snapshot.json','utf8')));
 const profileArt=JSON.parse(await readFile('src/data/profile-art.json','utf8')) as string[];
+const classArt=JSON.parse(await readFile('src/data/class-art.json','utf8')) as Record<string,number>;
+assert.equal(classArt['warrior'],7);
+for(const id of Object.values(classArt))assert.equal((await readFile('public/class-icons/'+id+'.png'))[0],0x89,'Class icon PNG');
 for(const id of profileArt)assert.equal((await readFile('public/profile-items/'+id+'.png'))[0],0x89,id+' equipment PNG');
 const talentCatalog=JSON.parse(await readFile('src/data/talent-catalog.json','utf8'));
 assert.equal(talentCatalog[0].name,'Health Booster');

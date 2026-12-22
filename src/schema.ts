@@ -74,7 +74,12 @@ export const storageProgressSchema=z.object({
  chests:z.record(amountSchema).optional()
 });
 export type StorageProgress=z.infer<typeof storageProgressSchema>;
-export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional(),storage:storageProgressSchema.optional()});
+export const goldenFoodSchema=z.object({
+ storage:z.record(amountSchema).default({}),
+ inventories:z.record(z.record(amountSchema)).default({})
+});
+export type GoldenFoodProgress=z.infer<typeof goldenFoodSchema>;
+export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional(),storage:storageProgressSchema.optional(),goldenFood:goldenFoodSchema.optional()});
 export type Character = z.infer<typeof characterSchema>;
 export type Progress = z.infer<typeof progressSchema>;
 export type MiniGame = z.infer<typeof miniGameSchema>;

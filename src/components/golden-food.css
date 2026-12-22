@@ -1,0 +1,10 @@
+.goldenfood{margin-top:18px;padding:18px}
+.goldenfoodscroll{overflow-x:auto}
+.goldenfood table{width:100%;border-collapse:collapse;font-size:14px}
+.goldenfood th,.goldenfood td{padding:6px 10px;border-bottom:1px solid #82978655;text-align:right}
+.goldenfood th:first-child{text-align:left}
+.goldenfood th span{display:flex;align-items:center;gap:8px}
+.goldenfood .storageart{width:30px;height:30px}
+.goldenfood details{margin-top:14px}
+.goldenfood summary{cursor:pointer;font-weight:650}
+.goldenfoodcharacter>div{display:flex;justify-content:space-between;gap:10px;max-width:440px}

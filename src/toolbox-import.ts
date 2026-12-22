@@ -5,6 +5,7 @@ import { emptyCollections } from './schema';
 import catalog from './data/alchemy-construction.json';
 import { importCharacters } from './import/characters';
 import { importStorage } from './import/storage';
+import { importGoldenFood } from './import/golden-food';
 import { list, record, normalize as norm, level, readEnvelope } from './import/values';
 import { importStampsAndStatues, importAlchemy, importAccountCollections } from './import/collections';
 
@@ -35,6 +36,8 @@ export function importToolbox(input:unknown,current:Progress,entries:Entry[],now
   if(pos)cardIdByRaw.set(pos.raw,e.id);
  }
  const {characters,charCount}=importCharacters(raw,names,charSlots,progress,cardIdByRaw,warnings);
+ const goldenFood=importGoldenFood(raw,charSlots,characters.map(c=>c.id),current.goldenFood);
+ if(goldenFood)progress.goldenFood=goldenFood;
  const imported=importStampsAndStatues(raw,progress,entries,charSlots);
  stampCount=imported.stamps;statueCount=imported.statues;
  const alchemyCollections=structuredClone(progress.collections||emptyCollections());

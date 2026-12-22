@@ -21,6 +21,11 @@ import { recommendGear } from '../src/gear-guide';
 import { muncherCost, muncherPlanCost, muncherExpRequired, muncherExpPerHour } from '../src/ore-muncher-engine';
 import { emptyOreMunchers } from '../src/schema';
 import { importStorage } from '../src/import/storage';
+import { goldenFoodStacks, importGoldenFood } from '../src/import/golden-food';
+
+assert.deepEqual(goldenFoodStacks(['FoodG1','Copper','FoodG1','PeanutG'],[10,99,20,3]),{FoodG1:30,PeanutG:3});
+assert.deepEqual(importGoldenFood({ChestOrder:['FoodG1'],ChestQuantity:[40],InventoryOrder_2:['FoodG1'],ItemQTY_2:[5]},[2],['char-2']),
+ {storage:{FoodG1:40},inventories:{'char-2':{FoodG1:5}}});
 import storageChests from '../src/data/storage-chests.json';
 
 const storageFixture=importStorage({

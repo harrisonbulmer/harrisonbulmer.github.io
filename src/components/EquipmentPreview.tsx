@@ -12,6 +12,7 @@ const goldenNames=new Set(goldenFoods.map(f=>f.name.toLowerCase()));
 const names=itemIndex.itemNames as Record<string,string>;
 const equipmentHints=['EquipmentHats1','EquipmentBows1','EquipmentShirts1','EquipmentPendant1','EquipmentPants1','EquipmentRings1','EquipmentShoes1','EquipmentRings1'];
 const toolHints=['EquipmentTools2','EquipmentToolsHatchet3','FishingRod2','CatchingNet1','TrapBoxSet1','WorshipSkull1','DNAgun1'];
+const specialHints=['EquipmentKeychain0','EquipmentKeychain0','Trophy1','EquipmentKeychain0','EquipmentKeychain0','Trophy1','EquipmentKeychain0','EquipmentKeychain0'];
 const options=[...new Set(Object.values(names))].sort();
 
 // Keep the original EquipOrder indices when presenting the game’s sections.
@@ -39,7 +40,7 @@ export function EquipmentPreview({equipment,onChange}:{equipment:Character['equi
  };
  const tile=(slot:Slot)=>{
   const name=gear[slot.group][slot.index]||'';
-  const hint=slot.group==='tools'?toolHints[slot.index]:slot.group==='armor'?equipmentHints[slot.index]:undefined;
+  const hint=slot.group==='tools'?toolHints[slot.index]:slot.group==='armor'?(slot.index>=8?specialHints[slot.index-8]:equipmentHints[slot.index]):undefined;
   const path=itemSprite(name||hint||'');
   const golden=slot.group==='food'&&goldenNames.has(name.toLowerCase());
   const quantity=gear.foodQuantities?.[slot.index];

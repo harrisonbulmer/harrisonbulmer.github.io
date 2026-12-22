@@ -1,13 +1,12 @@
 .characterinventory{display:grid;gap:10px;margin:12px 0;min-width:0}
-.characterinventory>input{width:100%;padding:8px 10px;border:1px solid #82978688;border-radius:8px;background:transparent;color:inherit}
 .characterinventorytabs{display:flex;flex-wrap:wrap;gap:5px}
 .characterinventorytabs button{min-width:32px;padding:5px 9px;border:1px solid #82978688;border-radius:6px}
 .characterinventorytabs button[aria-pressed=true]{background:#345740;color:white}
-.characterinventorygrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;max-width:340px}
+.characterinventorygrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%;max-width:520px;margin-inline:auto}
 .inventorytile,.inventoryblank{position:relative;aspect-ratio:1;min-width:0;border:2px solid #533b31;border-radius:4px;background:linear-gradient(#997569,#d3a99a 34%,#c79e8f)}
 .inventorytile{display:grid;place-items:center;padding:0}
 .inventorytile .storageart{width:75%;height:70%;image-rendering:pixelated;object-fit:contain;align-self:start}
-.inventorytile small{position:absolute;bottom:2px;left:3px;right:3px;background:#302019;color:#fff8dc;border-radius:3px;font-size:clamp(10px,1.1vw,13px);font-weight:750;text-align:center}
+.inventorytile small{position:absolute;bottom:3px;left:4px;right:4px;background:#302019;color:#fff8dc;border-radius:3px;font-size:clamp(12px,1.4vw,17px);font-weight:750;text-align:center}
 .inventorytile.selected{outline:2px solid #e0c578}
 .inventoryblank.locked{background:#514039;opacity:.55}
 .characterinventorydetail{padding:10px;border:1px solid #82978666;border-radius:8px}

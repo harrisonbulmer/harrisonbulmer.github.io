@@ -71,7 +71,7 @@ export function StoragePage({storage,entries,onImport}:{storage?:StorageProgress
      <label><input type="checkbox" checked={missing} onChange={e=>setMissing(e.target.checked)}/> Missing only</label></div>
     <div className="storagechests">{visibleChests.map(c=><div className={'storagechest '+(owned?(unlocked(c.id)?'collected':'uncollected'):'unknown')} key={c.id}>
      <button onClick={()=>setSelected(selected===c.id?null:c.id)} aria-expanded={selected===c.id}>
-      <span><b>{c.name}</b><small>{owned?(unlocked(c.id)?'Used':'Not used'):'Status unknown'}</small></span><strong>+{c.slots}</strong>
+      <StorageItemArt raw={c.raw}/><span><b>{c.name}</b><small>{owned?(unlocked(c.id)?'Used':'Not used'):'Status unknown'}</small></span><strong>+{c.slots}</strong>
      </button>
      {selected===c.id&&<div className="storagechestdetail"><p><b>{c.method}</b> · {c.source}</p>
       <p>Use the chest once to add {c.slots} account storage slots.</p>

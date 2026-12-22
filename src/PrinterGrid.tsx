@@ -3,7 +3,7 @@ import type { Character, PrinterCell, PrinterGrid as Grid, SystemsProgress } fro
 import { NumberField } from './NumberField';
 import { Icon } from './icons';
 import index from './data/toolbox-index.json';
-import art from './data/printer-art.json';
+import { itemSprite } from './item-sprites';
 import './printer-grid.css';
 
 const blank=():PrinterCell=>({item:'',rate:0});
@@ -22,11 +22,11 @@ export function getPrinterGrid(s:SystemsProgress,characters:Character[]):Grid{
  return {extraColumns:Math.min(5,extraColumns),rows};
 }
 const norm=(s:string)=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
-const artSet=new Set(art);
 const rawByName=new Map(Object.entries(index.itemNames).map(([raw,name])=>[norm(name),raw]));
 function ItemArt({name}:{name:string}){
  const raw=rawByName.get(norm(name));
- return raw&&artSet.has(raw)?<img className="printeritemart" src={import.meta.env.BASE_URL+'printer-items/'+raw+'.png'} alt="" loading="lazy"/>:<span className="printeritemfallback"><Icon name="box" size={24}/></span>;
+ const path=itemSprite(raw||name);
+ return path?<img className="printeritemart" src={path} alt="" loading="lazy"/>:<span className="printeritemfallback"><Icon name="box" size={24}/></span>;
 }
 type Selection={characterId:string;type:'held'|'printing';slot:number;preset?:string};
 type Props={grid:Grid;characters:Character[];onChange:(grid:Grid)=>void;request:Selection|null;onRequestHandled:()=>void};

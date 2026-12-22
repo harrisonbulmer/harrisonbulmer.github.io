@@ -1,16 +1,14 @@
 import { useId, useState } from 'react';
 import itemIndex from '../data/toolbox-index.json';
-import profileArt from '../data/profile-art.json';
-import craftArt from '../data/craft-art.json';
+import { itemSprite } from '../item-sprites';
 import type { Character } from '../schema';
 import { Icon } from '../icons';
 
 type Equipment=NonNullable<Character['equipment']>;
 type Slot={group:keyof Equipment;index:number;label:string};
 const names=itemIndex.itemNames as Record<string,string>;
-const sprites=new Map<string,string>();
-for(const [id,path] of Object.entries(craftArt))if(names[id])sprites.set(names[id].toLowerCase(),path);
-for(const id of profileArt)if(names[id])sprites.set(names[id].toLowerCase(),'profile-items/'+id+'.png');
+const equipmentHints=['EquipmentHats1','EquipmentBows1','EquipmentShirts1','EquipmentPendant1','EquipmentPants1','EquipmentRings1','EquipmentShoes1','EquipmentRings1'];
+const toolHints=['EquipmentTools2','EquipmentToolsHatchet3','FishingRod2','CatchingNet1','TrapBoxSet1','WorshipSkull1','DNAgun1'];
 const options=[...new Set(Object.values(names))].sort();
 
 // Keep the original EquipOrder indices when presenting the game’s sections.
@@ -36,16 +34,20 @@ export function EquipmentPreview({equipment,onChange}:{equipment:Character['equi
  };
  const tile=(slot:Slot)=>{
   const name=gear[slot.group][slot.index]||'';
-  const path=sprites.get(name.toLowerCase());
-  const content=<>{path?<img src={import.meta.env.BASE_URL+path} alt="" loading="lazy"/>:<Icon name={name?'box':'plus'} size={22}/>}
+  const hint=slot.group==='tools'?toolHints[slot.index]:slot.group==='armor'?equipmentHints[slot.index]:undefined;
+  const path=itemSprite(name||hint||'');
+  const content=<>{path?<img src={path} alt="" loading="lazy"/>:!name&&slot.group==="tools"&&slot.index===7?<svg viewBox="0 0 48 48" width="78%" aria-hidden="true"><path fill="none" stroke="currentColor" strokeWidth="8" strokeLinecap="round" d="M6 10Q15 17 28 9C44 2 43 18 25 23S9 44 26 38L39 32"/></svg>:<Icon name={name?'box':'plus'} size={22}/>}
    {name&&<span>{name}</span>}</>;
   const key=slot.group+'-'+slot.index;
   return onChange?<button key={key} type="button" className={'equipmenttile '+(!name?'empty':'')+(editing?.group===slot.group&&editing.index===slot.index?' active':'')}
    title={slot.label+': '+(name||'Empty')} aria-label={slot.label+': '+(name||'Empty')} onClick={()=>setEditing(slot)}>{content}</button>:
-   <div key={key} className={'equipmenttile '+(!name?'empty':'')} title={slot.label+': '+(name||'Empty')} aria-label={slot.label+': '+(name||'Empty')}>{content}</div>;
+   <div key={key} tabIndex={name?0:undefined} className={'equipmenttile '+(!name?'empty':'')} title={slot.label+': '+(name||'Empty')} aria-label={slot.label+': '+(name||'Empty')}>{content}</div>;
  };
  return <div className="equipmentpreview">
-  <div className="equipmentsection"><small>Equipment &amp; tools</small><div className="equipmenttiles">{[...armor,...tools].map(tile)}</div></div>
+  <div className="equipmentpair">
+   <div className="equipmentsection"><div className="equipmenttiles">{tools.map(tile)}</div><small>Tools</small></div>
+   <div className="equipmentsection"><div className="equipmenttiles">{armor.map(tile)}</div><small>Equipment</small></div>
+  </div>
   <div className="equipmentlower">
    <div className="equipmentsection"><small>Specials</small><div className="equipmenttiles">{specials.map(tile)}</div></div>
    <div className="equipmentsection"><small>Food</small><div className="equipmenttiles">{food.map(tile)}</div></div>

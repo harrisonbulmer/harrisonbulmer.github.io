@@ -2,13 +2,13 @@ import { useState } from 'react';
 import type { Progress } from '../schema';
 import { gearGoals, gearPlans, recommendGear, type GearContext, type GearGoal, type GearItem } from '../gear-guide';
 import { NumberField } from '../NumberField';
-import { TrackerArt } from '../components/TrackerArt';
+import { itemSprite } from '../item-sprites';
 import { highestWorld } from '../planner-engine';
 import './gear-guide.css';
 
 function GearArt({item}:{item:GearItem}){
- if(item.art==='profile')return <img className="gearart" src={import.meta.env.BASE_URL+'profile-items/'+item.id+'.png'} alt="" loading="lazy"/>;
- if(item.art==='tracker')return <TrackerArt name={'recipe-'+item.id} size={48}/>;
+ const path=itemSprite(item.id);
+ if(path)return <img className="gearart" src={path} alt="" loading="lazy"/>;
  return <span className="gearart gearblank" aria-hidden="true">◇</span>;
 }
 function bonusText(b:GearItem['bonuses'][number]){

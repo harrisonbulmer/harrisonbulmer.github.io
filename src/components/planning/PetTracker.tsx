@@ -15,7 +15,7 @@ export function PetTracker({progress,update}:TrackerProps){
  const setCopies=(index:number,n:number)=>update(p=>{
   const petUpgraded:Record<string,boolean>={...p.petUpgraded,...(!n?{[index]:false}:{})};
   const snake=catalog.pets.find(x=>x.index===99);
-  return {...p,pets:{...p.pets,[index]:n},petUpgraded,
+  return {...p,pets:{...p.pets,[index]:n},petTradable:{...p.petTradable,[index]:Math.min(n,p.petTradable[index]||0)},petUpgraded,
    ...(index===99&&snake?{vaultCompanion:n?(petUpgraded[99]?snake.upgradedBonus:snake.bonus):0}:{})};
  });
  return <><PlanningHeading title="Pet Collection" description="Track companion copies and perks by bundle and collection group."/>
@@ -28,7 +28,9 @@ export function PetTracker({progress,update}:TrackerProps){
     <div className="artrow"><TrackerArt name={'pet-'+p.index} size={48}/><b>{p.name}</b></div>
     <small className="peteffect"><b>{c.petUpgraded[p.index]?'Upgraded bonus':'Base bonus'}</b> · {(c.petUpgraded[p.index]?p.upgradedEffect||p.effect:p.effect).replaceAll('{','').replaceAll('}','')}</small>
     {!!c.petUpgraded[p.index]&&p.upgradedEffect===p.effect&&<small>This upgrade has the same listed effect.</small>}
+    {!!c.pets[p.index]&&<b className="pettradecount">{c.petTradable[p.index]===undefined?'Tradable count unknown':`Tradeable ${c.petTradable[p.index]}/${c.pets[p.index]}`}</b>}
     <label>Copies <NumberField aria-label={p.name+' copies'} value={c.pets[p.index]||0} onValue={n=>setCopies(p.index,n)}/></label>
+    {!!c.pets[p.index]&&<label>Tradeable copies <NumberField aria-label={p.name+' tradeable copies'} max={c.pets[p.index]} value={c.petTradable[p.index]||0} onValue={n=>update(x=>({...x,petTradable:{...x.petTradable,[p.index]:n}}))}/></label>}
     {!!c.pets[p.index]&&<label className="petupgrade"><input type="checkbox" checked={!!c.petUpgraded[p.index]} onChange={e=>{
      const checked=e.target.checked;update(x=>({...x,petUpgraded:{...x.petUpgraded,[p.index]:checked},
       ...(p.index===99?{vaultCompanion:checked?p.upgradedBonus:p.bonus}:{})}));

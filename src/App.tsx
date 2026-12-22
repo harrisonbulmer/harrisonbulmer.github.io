@@ -25,7 +25,7 @@ import { emptyCollections, type CollectionProgress, type SystemsProgress } from 
 import { CraftPlanning, VaultTracker, ResourceFundTracker, ArmourTracker, PetTracker } from './PlanningTrackers';
 import { ToolboxImport } from './ToolboxImport';
 import { SharedProfiles } from './components/SharedProfiles';
-import type { SharedName } from './shared-profiles';
+import { acceptInvitation, preferredAccount, rememberAccount, type SharedName } from './shared-profiles';
 import { CharacterProfile } from './CharacterProfile';
 import { CookieControls } from './CookieControls';
 import { readTheme, saveTheme, type Theme } from './theme';
@@ -48,6 +48,8 @@ export function App(){
  React.useLayoutEffect(()=>{document.documentElement.dataset.theme=theme;saveTheme(theme);},[theme]);
  const [localProgress,setLocalProgress] = useState<Progress>(initial);
  const [shared,setShared] = useState<{name:SharedName;progress:Progress}|null>(null);
+ const [account,setAccountState]=useState<SharedName|''>(preferredAccount);
+ const setAccount=(name:SharedName|'')=>{setAccountState(name);rememberAccount(name);};
  const progress=shared?.progress||localProgress;
  const setProgress:React.Dispatch<React.SetStateAction<Progress>> = action=>{
   if(!shared)setLocalProgress(action);
@@ -65,6 +67,7 @@ export function App(){
  const [guideCharacter,setGuideCharacter]=useState<string|null>(null);
  const [online,setOnline] = useState(navigator.onLine);
  const [message,setMessage] = useState('');
+ useEffect(()=>{void acceptInvitation().then(result=>{if(result){if(result.name)setAccountState(result.name);setMessage(result.message);}});},[]);
  const searchRef = useRef<HTMLInputElement>(null);
  useEffect(()=>{loadProgress().then(p=>{if(p)setLocalProgress(p);setLoaded(true);});},[]);
  useEffect(()=>{if(loaded) saveProgress(localProgress).catch(()=>setMessage('Local saving failed. Please export a backup.'));},[localProgress,loaded]);
@@ -102,7 +105,7 @@ export function App(){
  {searchOpen&&query.trim()&&<div className="searchresults"><div className="resultlabel">SEARCH RESULTS</div>{results.map(e=><button key={e.id} onClick={()=>{setSelected(e);setSearchOpen(false);setQuery('');searchRef.current?.blur();}}><span className="miniicon"><Icon name={entryIcon(e.kind)} size={17}/></span><span><b>{e.name}</b><small>{e.kind} · {entryWorldLabel(e)}</small></span><Icon name="chevron" size={15}/></button>)}{!results.length&&<p>No matching entries.</p>}</div>}
  </div><span className={'connection '+(!online?'offline':'')}><Icon name="wifi" size={16}/>{online?'Online':'Offline'}</span></div></header>
  <div className="content">
- <SharedProfiles active={shared?.name||null} localProgress={localProgress} onSelect={(name,p)=>{setShared(name&&p?{name,progress:p}:null);setProfileId(null);setEditing(null);setCardEditing(null);setCollectionEditing(null);setSelected(null);setPage('Overview');}}/>
+ <SharedProfiles active={shared?.name||null} account={account} setAccount={setAccount} onSelect={(name,p)=>{setShared(name&&p?{name,progress:p}:null);setProfileId(null);setEditing(null);setCardEditing(null);setCollectionEditing(null);setSelected(null);setPage('Overview');}}/>
  <CookieControls page={page} open={cookieSettings} onClose={()=>setCookieSettings(false)}/>
  {page==='Workspace'&&!shared&&<WorkspacePage onExport={exportJSON} onImport={f=>void importJSON(f)} onCookies={()=>setCookieSettings(true)} onToolbox={()=>go('Toolbox import')}/>}
  {page==='Ore Munchers'&&<OreMuncherTracker progress={progress} update={updateCollections}/>}
@@ -112,7 +115,7 @@ export function App(){
  {page==='Alchemy'&&<AlchemyWorkspace progress={progress} items={entries} update={updateSystems} updateCollections={updateCollections}/>}
  {page==='Construction'&&<ConstructionWorkspace progress={progress} items={entries} update={updateSystems}/>}
  {page==='3D Printer'&&<PrinterWorkspace progress={progress} items={entries} update={updateSystems}/>}
- {page==='Toolbox import'&&!shared&&<ToolboxImport progress={progress} entries={entries} apply={setProgress}/>}
+ {page==='Toolbox import'&&!shared&&<ToolboxImport progress={progress} entries={entries} apply={setProgress} account={account} setAccount={setAccount}/>}
  {shared&&(page==='Toolbox import'||page==='Workspace')&&<p>Return to My workspace to manage local data.</p>}
  {(page==='Stamps'||page==='Statues')&&<CollectionBook key={page} kind={page==='Stamps'?'stamp':'statue'} entries={entries} levels={progress.levels} tiers={progress.tiers} onPick={setCollectionEditing}/>}
  {page==='Characters'&&profileCharacter&&<CharacterProfile key={profileCharacter.id} character={profileCharacter} characters={progress.characters}

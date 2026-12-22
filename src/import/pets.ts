@@ -31,7 +31,7 @@ export function importPets(raw:Record<string,any>,envelope:Record<string,any>,c:
   }
  }
  if(!rows)return {found:false,copies:0,unrecognized:0};
- const counts:Record<string,number>={},upgraded:Record<string,boolean>={};
+ const counts:Record<string,number>={},tradable:Record<string,number>={},upgraded:Record<string,boolean>={};
  let copies=0,unrecognized=0;
  for(const row of rows){
   if(row==null)continue;
@@ -46,11 +46,13 @@ export function importPets(raw:Record<string,any>,envelope:Record<string,any>,c:
   const count=fields.length||typeof value==='number'&&!keyed?1:level(obj.copies??obj.count??(obj.acquired!==undefined?Number(!!obj.acquired):keyed&&typeof value==='number'?value:1));
   if(!count)continue;
   counts[ix]=(counts[ix]||0)+count;copies+=count;
+  const tradeCount=fields.length?Number(fields[1]==='1'):level(obj.tradableCount??obj.tradeableCount??(obj.tradable===true?count:0));
+  tradable[ix]=(tradable[ix]||0)+Math.min(count,tradeCount);
   if(level(fields[4]??obj.level)>0)upgraded[ix]=true;
  }
  // An unrecognized nonempty export must never erase the user's existing collection.
  if(!copies&&unrecognized)return {found:false,copies:0,unrecognized};
- c.pets=counts;c.petUpgraded=upgraded;
+ c.pets=counts;c.petTradable=tradable;c.petUpgraded=upgraded;
  const snake=byIndex.get(99);
  c.vaultCompanion=counts[99]&&snake?(upgraded[99]?snake.upgradedBonus:snake.bonus):0;
  return {found:true,copies,unrecognized};

@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import './test-shared-worker';
+import { importPets } from '../src/import/pets';
+import { emptyCollections } from '../src/schema';
 import { readFile } from 'node:fs/promises';
 import { snapshotSchema, progressSchema } from '../src/schema';
 import { parseCatalogPage, parseItemPage } from './wiki-catalog';
@@ -216,4 +218,8 @@ assert.doesNotThrow(()=>progressSchema.parse(sparseImport.progress));
 const legacy=structuredClone(sparseImport.progress);
 legacy.characters[0].talentPresets=JSON.parse('[null,{"name":"Current","levels":{}}]');
 assert.equal(progressSchema.parse(legacy).characters[0].talentPresets?.length,1);
+const petCounts=emptyCollections();
+importPets({}, {companion:{l:['1,1,0,0,0','1,1,0,0,0','1,1,0,0,0','1,0,0,0,0']}},petCounts);
+assert.equal(petCounts.pets['1'],4);
+assert.equal(petCounts.petTradable['1'],3);
 console.log('Data, parser, calculator, backup and planner checks passed.');

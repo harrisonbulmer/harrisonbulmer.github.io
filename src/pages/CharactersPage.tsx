@@ -3,6 +3,8 @@ import type { Character, Progress } from '../schema';
 import { Icon } from '../icons';
 import { NumberField } from '../NumberField';
 import { characterCSV, download } from '../storage';
+import { EquipmentPreview } from '../components/EquipmentPreview';
+import '../components/equipment-preview.css';
 type Props={progress:Progress;onUpdate:(id:string,patch:Partial<Character>)=>void;onProgress:(p:Progress)=>void;onEdit:(id:string)=>void;onProfile:(id:string)=>void;onNew:()=>void};
 export function CharactersPage({progress,onUpdate,onProgress,onEdit,onProfile,onNew}:Props){
  const [world,setWorld]=useState('All');
@@ -13,6 +15,7 @@ export function CharactersPage({progress,onUpdate,onProgress,onEdit,onProfile,on
    <div className="charhead"><span className={'avatar av'+i%4}>{c.name[0]?.toUpperCase()||'?'}</span><div><h3><button className="profilelink" onClick={()=>onProfile(c.id)}>{c.name}</button></h3><small>{c.className} · World {c.world}</small></div><button className="iconbutton" onClick={()=>onEdit(c.id)} aria-label={'Edit '+c.name}><Icon name="edit" size={18}/></button></div>
    <label>Combat level <NumberField value={c.combat} onValue={v=>onUpdate(c.id,{combat:v})}/></label>
    <div className="skillgrid">{Object.entries(c.skills).map(([s,v])=><label key={s}>{s}<NumberField value={v} onValue={n=>onUpdate(c.id,{skills:{...c.skills,[s]:n}})}/></label>)}</div>
+   <EquipmentPreview equipment={c.equipment}/>
    <div className="muted">{c.map||'No map recorded'} · {c.preset||'No preset'}</div><button className="secondary profileopen" onClick={()=>onProfile(c.id)}>View profile <Icon name="arrow" size={16}/></button>
   </section>)}</div>
   <section className="panel accountpanel"><h2>Account milestones</h2><label>Account level<NumberField className="accountlevel" value={progress.accountLevel} onValue={v=>onProgress({...progress,accountLevel:v})}/></label>

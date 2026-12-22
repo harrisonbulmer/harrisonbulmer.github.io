@@ -1,0 +1,4 @@
+.equipmentpreview{margin:12px 0;display:grid;gap:8px}
+.equipmenttiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(65px,1fr));gap:6px}
+.equipmenttile{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;border:1px solid #82977d55;border-radius:8px;padding:6px;min-width:0;font-size:11px;overflow-wrap:anywhere}
+.equipmenttile img{width:36px;height:36px;object-fit:contain;image-rendering:pixelated}

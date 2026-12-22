@@ -132,19 +132,11 @@ Location ingestion builds an index from world maps, the bestiary, quests and gat
 
 ### Shared profiles with Cloudflare
 
-Toolbox imports remain local by default. When the first character is Hansen2002, Dlorrah or Windmillery, the import preview offers public sharing. With sharing enabled and a valid publish key, applying the import publishes a normalized Compass snapshot. Notes are removed. The original Toolbox JSON stays local. Shared profile tabs are read-only and never replace local progress.
+Choose Hansen2002, Dlorrah or Windmillery in the Toolbox import preview. The choice is remembered in this browser and applying an import publishes a normalized snapshot to that account. Leave the choice blank for local-only imports. Notes are excluded and the original JSON stays local.
 
-Cloud sharing uses the deployed Cloudflare Worker and KV namespace. The Worker is in `relay/worker.ts` and its configuration is in `relay/wrangler.toml`. The default endpoint is bundled in the app. To publish, run `powershell -ExecutionPolicy Bypass -File scripts/copy-publish-key.ps1` on the Windows account used to configure Cloudflare, then paste the key into the import preview. Keep the key private. It is stored locally using Windows encryption and is excluded from source control and ZIPs. Other visitors can read published snapshots without the key.
+Viewing snapshots is public. Publishing requires a private, account-specific invitation, which is accepted once per browser. On the Windows account that configured Cloudflare, run `powershell -ExecutionPolicy Bypass -File scripts/copy-account-invite.ps1 -Account Hansen2002` (or Dlorrah or Windmillery). Send the copied link privately to that account's owner. Opening it enables publishing for that account in their browser. Anyone holding the link can publish that account, so keep it private. Rotate the Worker's PUBLISH_TOKEN secret if links are compromised. The signing key is encrypted with Windows DPAPI in the ignored `.secrets` folder.
 
-To deploy your own instance:
-
-1. Sign in with `npx wrangler login`.
-2. Create a KV namespace with `npx wrangler kv namespace create PROFILES` and put its ID in `relay/wrangler.toml`.
-3. Set a strong, random publishing key using `npx wrangler secret put PUBLISH_TOKEN --config relay/wrangler.toml`. Share it privately with trusted publishers. The key is entered in the import preview and is held only in memory.
-4. Set `ALLOWED_ORIGINS` to the exact website origin and deploy with `npx wrangler deploy --config relay/wrangler.toml`.
-5. Set the GitHub Actions repository variable `VITE_SHARED_PROFILES_URL` to the Worker URL and redeploy Pages. For local development set the same variable in `.env.local` before starting Vite.
-
-Anyone can read the three published snapshots. Only holders of the publish key can replace them. A character name alone does not prove ownership. Review imported data before publishing. Rotate the key if it is disclosed. Cloudflare KV may take time to propagate updates.
+The Worker is in `relay/worker.ts` and configuration is in `relay/wrangler.toml`. To deploy another instance, create a KV namespace, configure the allowed origins and rate limiter, set a strong PUBLISH_TOKEN Worker secret, and deploy with Wrangler. Set `VITE_SHARED_PROFILES_URL` to the Worker URL before building.
 
 ## Project layout
 

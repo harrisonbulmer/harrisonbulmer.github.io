@@ -8,3 +8,8 @@ ALLOWED_ORIGINS = "https://harrisonbulmer.github.io,http://localhost:5173,http:/
 [[kv_namespaces]]
 binding = "PROFILES"
 id = "bbfe506ceb1848a9856795517eef2433"
+
+[[ratelimits]]
+name = "UPLOAD_LIMITER"
+namespace_id = "847201"
+simple = { limit = 5, period = 60 }

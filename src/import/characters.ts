@@ -31,8 +31,8 @@ export function importCharacters(raw:Record<string,any>,names:unknown[],charSlot
    ...(old?.statValues?{statValues:old.statValues}:{}),...(old?.cardLoadouts?{cardLoadouts:old.cardLoadouts}:{})};
   if(old?.equipment)c.equipment=old.equipment;
   const inventory=importStorage({ChestOrder:raw['InventoryOrder_'+i],ChestQuantity:raw['ItemQTY_'+i]});
-  if(inventory)c.inventory=inventory.items;
-  else if(old?.inventory)c.inventory=old.inventory;
+  if(inventory){c.inventory=inventory.items;c.inventoryCapacity=inventory.capacity;}
+  else if(old?.inventory){c.inventory=old.inventory;c.inventoryCapacity=old.inventoryCapacity;}
   if(old?.talentPresets)c.talentPresets=old.talentPresets;
   const primary=list(raw['PVStatList_'+i]);
   if(primary.length>=4){

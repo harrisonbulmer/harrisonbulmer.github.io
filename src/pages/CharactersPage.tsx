@@ -5,7 +5,6 @@ import { NumberField } from '../NumberField';
 import { characterCSV, download } from '../storage';
 import { CharacterCardDetails } from '../components/CharacterCardTabs';
 import { ClassIcon } from '../components/ClassIcon';
-import { GoldenFoodTracker } from '../components/GoldenFoodTracker';
 import '../components/equipment-preview.css';
 type Props={progress:Progress;onUpdate:(id:string,patch:Partial<Character>)=>void;onProgress:(p:Progress)=>void;onEdit:(id:string)=>void;onProfile:(id:string)=>void;onNew:()=>void};
 export function CharactersPage({progress,onUpdate,onProgress,onEdit,onProfile,onNew}:Props){
@@ -23,7 +22,6 @@ export function CharactersPage({progress,onUpdate,onProgress,onEdit,onProfile,on
    <CharacterCardDetails character={c} view={view} onUpdate={patch=>onUpdate(c.id,patch)}/>
    <div className="muted">{c.map||'No map recorded'} · {c.preset||'No preset'}</div><button className="secondary profileopen" onClick={()=>onProfile(c.id)}>View profile <Icon name="arrow" size={16}/></button>
   </section>)}</div>
-  <GoldenFoodTracker progress={progress}/>
   <section className="panel accountpanel"><h2>Account milestones</h2><label>Account level<NumberField className="accountlevel" value={progress.accountLevel} onValue={v=>onProgress({...progress,accountLevel:v})}/></label>
    {[2,3,4,5,6,7].map(w=>{const m='Unlock World '+w;return <label className="checkrow" key={m}><input type="checkbox" checked={!!progress.milestones[m]} onChange={e=>onProgress({...progress,milestones:{...progress.milestones,[m]:e.target.checked}})}/>{m}</label>;})}
    <label>Account notes<textarea value={progress.notes} onChange={e=>onProgress({...progress,notes:e.target.value})}/></label>

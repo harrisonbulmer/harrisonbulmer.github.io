@@ -5,19 +5,12 @@ import { Icon } from './icons';
 import { statNames } from './CharacterExtras';
 import { CardSprite, rankName } from './CardCollection';
 import talentData from './data/talent-catalog.json';
-import itemIndex from './data/toolbox-index.json';
-import profileArt from './data/profile-art.json';
+import { EquipmentPreview } from './components/EquipmentPreview';
+import './components/equipment-preview.css';
 import './character-profile.css';
 
 const talentCatalog=talentData as Record<string,{name:string;group:string;description:string}>;
 const talentList=Object.values(talentCatalog).sort((a,b)=>a.name.localeCompare(b.name));
-const gearArt=new Map(profileArt.map(id=>[itemIndex.itemNames[id as keyof typeof itemIndex.itemNames]?.toLowerCase(),id]));
-const gearNames=[...gearArt.keys()].filter((n):n is string=>!!n).sort();
-function GearArt({name}:{name:string}){
- const id=gearArt.get(name.toLowerCase());
- return id?<img className="profilegearart" src={import.meta.env.BASE_URL+'profile-items/'+id+'.png'} alt="" loading="lazy"/>:
-  <span className="profilegearfallback"><Icon name={name?'box':'plus'} size={22}/></span>;
-}
 const standardSkills=['Mining','Smithing','Chopping','Fishing','Alchemy','Catching','Trapping','Construction','Worship','Cooking','Breeding','Laboratory','Sailing','Divinity','Gaming','Farming','Sneaking','Summoning','Spelunking','Research'];
 type Tab='Overview'|'Skills'|'Stats'|'Equipment'|'Talents'|'Cards';
 type Props={character:Character;characters:Character[];cards:Entry[];ranks:Record<string,number>;update:(patch:Partial<Character>)=>void;select:(id:string)=>void;back:()=>void;edit:()=>void;onGuide:()=>void};
@@ -37,7 +30,6 @@ export function CharacterProfile({character:c,characters,cards,ranks,update,sele
  const cardMap=useMemo(()=>new Map(cards.map(e=>[e.id,e])),[cards]);
  const changePreset=(index:number,patch:Partial<(typeof presets)[number]>)=>update({talentPresets:presets.map((v,i)=>i===index?{...v,...patch}:v)});
  const changeLoadout=(index:number,patch:Partial<(typeof loadouts)[number]>)=>update({cardLoadouts:loadouts.map((v,i)=>i===index?{...v,...patch}:v)});
- const changeGear=(group:keyof typeof equipment,slots:string[])=>update({equipment:{...equipment,[group]:slots}});
  const maxSkill=Math.max(1,...Object.values(c.skills));
  return <div className="profileview">
   <div className="profiletoolbar"><button className="textbutton" onClick={back}>← All characters</button>
@@ -69,11 +61,8 @@ export function CharacterProfile({character:c,characters,cards,ranks,update,sele
    <div className="customstat"><input placeholder="Custom stat" value={addStat} onChange={e=>setAddStat(e.target.value)}/>
     <button className="secondary" onClick={()=>{if(addStat.trim())update({statValues:{...c.statValues,[addStat.trim()]:c.statValues?.[addStat.trim()]||0}});setAddStat('');}}>Add stat</button></div>
   </section>}
-  {tab==='Equipment'&&<section className="panel profilepanel"><h2>Equipment</h2><button className="secondary" onClick={onGuide}>View recommended gear</button><p className="muted">Edit the items in each recorded equipment slot.</p>
-   <datalist id="equipment-options">{gearNames.map(n=><option key={n} value={n}/>)}</datalist>
-   {(['armor','tools','food'] as const).map(group=><div className="profilegroup" key={group}><h3>{group[0].toUpperCase()+group.slice(1)}</h3>
-    <div className="profilefieldgrid">{equipment[group].map((item,i)=><label className="profilegear" key={i}><GearArt name={item}/>Slot {i+1}<input list="equipment-options" value={item} placeholder="Empty" onChange={e=>changeGear(group,equipment[group].map((v,j)=>j===i?e.target.value:v))}/></label>)}</div>
-    <button className="secondary" onClick={()=>changeGear(group,[...equipment[group],''])}>Add slot</button></div>)}
+  {tab==='Equipment'&&<section className="panel profilepanel"><h2>Equipment</h2><button className="secondary" onClick={onGuide}>View recommended gear</button><p className="muted">Select a slot to edit its item.</p>
+   <EquipmentPreview equipment={equipment} onChange={equipment=>update({equipment})}/>
   </section>}
   {tab==='Talents'&&<section className="panel profilepanel"><h2>Talent presets</h2>
    <div className="toolbar"><select value={p?Math.min(talentPreset,presets.length-1):''} onChange={e=>setTalentPreset(Number(e.target.value))}>

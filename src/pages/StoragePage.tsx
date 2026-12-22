@@ -69,13 +69,13 @@ export function StoragePage({storage,entries,onImport}:{storage?:StorageProgress
     <p className="muted">{count===null?'Import InvStorageUsed in a Toolbox export to identify used chests.':count+' / '+chests.length+' listed chests used.'} Select a chest for its source.</p>
     <div className="storagetools"><input aria-label="Search slot sources" placeholder="Search chests or sources…" value={query} onChange={e=>setQuery(e.target.value)}/>
      <label><input type="checkbox" checked={missing} onChange={e=>setMissing(e.target.checked)}/> Missing only</label></div>
-    <div className="storagechests">{visibleChests.map(c=><div className="storagechest" key={c.id}>
+    <div className="storagechests">{visibleChests.map(c=><div className={'storagechest '+(owned?(unlocked(c.id)?'collected':'uncollected'):'unknown')} key={c.id}>
      <button onClick={()=>setSelected(selected===c.id?null:c.id)} aria-expanded={selected===c.id}>
       <span><b>{c.name}</b><small>{owned?(unlocked(c.id)?'Used':'Not used'):'Status unknown'}</small></span><strong>+{c.slots}</strong>
      </button>
      {selected===c.id&&<div className="storagechestdetail"><p><b>{c.method}</b> · {c.source}</p>
       <p>Use the chest once to add {c.slots} account storage slots.</p>
-      <a href={c.url} target="_blank" rel="noreferrer">Source on Idleon Wiki ↗</a></div>}
+      <a href={c.url} target="_blank" rel="noreferrer">View source guide ↗</a></div>}
     </div>)}</div>
     {!visibleChests.length&&<p className="muted">No matching chests.</p>}
    </section>

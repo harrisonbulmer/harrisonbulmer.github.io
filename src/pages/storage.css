@@ -19,6 +19,9 @@
 .storagedetail h2,.storagedetail p{margin:0 0 6px}
 .storagechest button{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:12px;text-align:left}
 .storagechest button strong{font-size:13px;flex-shrink:0;color:#679358}
+.storagechest.uncollected{background:#7777770c;border-color:#88888855}
+.storagechest.uncollected>button{filter:grayscale(1);opacity:.58}
+.storagechest.uncollected>button:hover,.storagechest.uncollected>button:focus-visible,.storagechest.uncollected>button[aria-expanded=true]{opacity:1}
 .storagechestdetail{padding:0 12px 12px;font-size:14px}
 .storagechestdetail p{margin:5px 0}
 .storagechestdetail a,.storagedetail a{text-decoration:underline;color:inherit}

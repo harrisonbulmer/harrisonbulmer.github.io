@@ -9,14 +9,16 @@ export function CharacterInventory({character}:{character:Character}){
  const items=character.inventory;
  const capacity=character.inventoryCapacity??Math.max(0,...(items||[]).map(i=>i.slot+1));
  const pageCount=Math.max(1,Math.ceil(capacity/16));
- const currentPage=Math.min(page,pageCount-1);
- const pageItems=new Map((items||[]).map(i=>[i.slot,i]));
+ const pageItems=new Map((items||[]).filter(i=>i.amount>0).map(i=>[i.slot,i]));
+ const populatedPages=new Set([...pageItems.keys()].map(slot=>Math.floor(slot/16)));
+ const currentPage=populatedPages.has(page)?page:populatedPages.size?Math.min(...populatedPages):0;
  const active=items?.find(i=>i.slot===selected);
  return <div className="characterinventory" aria-label={character.name+' inventory'}>
   {items===undefined?<p className="muted">Re-import your Toolbox JSON to see this character’s inventory.</p>:<>
    <p className="muted">{items.length.toLocaleString()} occupied slots · {items.reduce((sum,i)=>sum+i.amount,0).toLocaleString()} items</p>
    <div className="characterinventorytabs" aria-label={character.name+' inventory pages'}>
-    {Array.from({length:pageCount},(_,i)=><button key={i} aria-pressed={currentPage===i} onClick={()=>{setPage(i);setSelected(null);}}>{i+1}</button>)}
+    {Array.from({length:pageCount},(_,i)=><button key={i} disabled={!populatedPages.has(i)} aria-pressed={populatedPages.has(i)&&currentPage===i}
+     title={populatedPages.has(i)?'Inventory page '+(i+1):'Empty inventory page'} onClick={()=>{setPage(i);setSelected(null);}}>{i+1}</button>)}
    </div>
    <div className="characterinventorygrid">{Array.from({length:16},(_,index)=>{
     const slot=currentPage*16+index,i=pageItems.get(slot);

@@ -2,6 +2,7 @@
 .characterinventorytabs{display:flex;flex-wrap:wrap;gap:5px}
 .characterinventorytabs button{min-width:32px;padding:5px 9px;border:1px solid #82978688;border-radius:6px}
 .characterinventorytabs button[aria-pressed=true]{background:#345740;color:white}
+.characterinventorytabs button:disabled{background:#85858525;color:#858585;opacity:.55;cursor:not-allowed;border-color:#85858555}
 .characterinventorygrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%;max-width:520px;margin-inline:auto}
 .inventorytile,.inventoryblank{position:relative;aspect-ratio:1;min-width:0;border:2px solid #533b31;border-radius:4px;background:linear-gradient(#997569,#d3a99a 34%,#c79e8f)}
 .inventorytile{display:grid;place-items:center;padding:0}

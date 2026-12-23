@@ -72,3 +72,23 @@ html[data-theme=dark] .bubblerecommendations small{color:#a9bcae}
 .craftitemart{object-fit:contain;image-rendering:pixelated;flex-shrink:0}
 .craftitemfallback{display:inline-grid;place-items:center;flex-shrink:0;opacity:.65}
 .recipetree summary .craftitem{margin-left:3px}
+.craftmaterialrow{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(125px,auto);align-items:center;gap:8px 14px;padding:5px 0;width:100%}
+.craftrequired{font-size:12px;color:#657669;white-space:nowrap}
+.craftstock{display:inline-flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:1px;border:1px solid;border-radius:8px;padding:5px 9px;white-space:nowrap;font-size:12px;font-variant-numeric:tabular-nums}
+.craftstock strong{font-size:14px}
+.craftstock small{font-size:11px;font-weight:650}
+.craftstock.enough{background:#e0efda;border-color:#8bb17c;color:#28562d}
+.craftstock.short{background:#fbe5df;border-color:#d79584;color:#8b3325}
+.craftstock.unknown{background:#edf0e9;border-color:#c1cabe;color:#576459}
+.craftresourcetable :is(th,td):last-child{text-align:right}
+.craftresourcetable td{vertical-align:middle}
+.craftresourcetable :is(th,td):nth-child(2){text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+html[data-theme=dark] .craftrequired{color:#a9bcae}
+html[data-theme=dark] .craftstock.enough{background:#294d32;border-color:#719c6a;color:#d5efce}
+html[data-theme=dark] .craftstock.short{background:#50312b;border-color:#a76758;color:#ffd6ca}
+html[data-theme=dark] .craftstock.unknown{background:#303b33;border-color:#58675a;color:#c0cec1}
+@media(max-width:600px){
+ .craftmaterialrow{grid-template-columns:minmax(0,1fr) auto;gap:4px 8px}
+ .craftmaterialrow .craftrequired{grid-column:1;grid-row:2}
+ .craftmaterialrow .craftstock{grid-column:2;grid-row:1 / span 2}
+}

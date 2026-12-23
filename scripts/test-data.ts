@@ -22,6 +22,15 @@ import { muncherCost, muncherPlanCost, muncherExpRequired, muncherExpPerHour } f
 import { emptyOreMunchers } from '../src/schema';
 import { importStorage } from '../src/import/storage';
 import { occupiedInventorySlots } from '../src/character-inventory';
+import { craftStorageLookup } from '../src/craft-storage';
+const noChest=craftStorageLookup();
+assert.equal(noChest('Copper','Copper Ore'),undefined);
+const chestStock=craftStorageLookup({items:[
+ {raw:'Copper',amount:12,slot:0},{raw:'Copper',amount:8,slot:5},{raw:'Iron',amount:3,slot:9}
+]});
+assert.equal(chestStock('Copper','Copper Ore'),20);
+assert.equal(chestStock('unknown-id','Copper Ore'),20);
+assert.equal(chestStock('Gold','Gold Ore'),0);
 const occupiedFixture=occupiedInventorySlots([
  {raw:'Copper',amount:3,slot:0},{raw:'Blank',amount:8,slot:16},
  {raw:'LockedInvSpace',amount:1,slot:17},{raw:'Iron',amount:0,slot:18},

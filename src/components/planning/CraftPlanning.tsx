@@ -1,3 +1,4 @@
+import { compactNumber as quantity } from '../../compact-number';
 import { useMemo, useState } from 'react';
 import { catalog, craftTotals, formatAmount, type Recipe } from '../../planning-engine';
 import { NumberField } from '../../NumberField';
@@ -8,7 +9,6 @@ import { PlanningHeading, type TrackerProps } from './shared';
 import { craftStorageLookup } from '../../craft-storage';
 
 type StockLookup=ReturnType<typeof craftStorageLookup>;
-const quantity=(n:number)=>n.toLocaleString(undefined,{maximumFractionDigits:2});
 function StorageCount({available,required}:{available:number|undefined;required:number}){
  const status=available===undefined?'unknown':available>=required?'enough':'short';
  return <span className={'craftstock '+status}>

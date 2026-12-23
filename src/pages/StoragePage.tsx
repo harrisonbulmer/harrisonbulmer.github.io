@@ -1,10 +1,11 @@
+import { compactNumber } from '../compact-number';
 import { useMemo, useState } from 'react';
 import type { Entry, StorageProgress } from '../schema';
 import chests from '../data/storage-chests.json';
 import { StorageItemArt, storageItemName } from '../components/StorageItemArt';
 import './storage.css';
 
-const format=(n:number)=>n.toLocaleString();
+const format=compactNumber;
 const normalize=(s:string)=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
 const otherSources=[
  {name:'More Storage Space',slots:'+9 per purchase',source:'Gem Shop',url:'https://idleon.wiki/wiki/Gem_Shop'},

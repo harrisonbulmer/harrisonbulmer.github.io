@@ -1,4 +1,5 @@
 import gamesData from './data/minigames.json';
+import { compactNumber } from './compact-number';
 import type { MiniGame, Planner, Progress, Entry, Goal } from './schema';
 export type MiniDefinition={id:string;name:string;source:string;unlockSource?:string;upgrades:{id:string;name:string;effect:string;formula:string;group:string;unlock:number|null;unlockMega?:number;max:number|null}[]};
 export type Upgrade=MiniDefinition['upgrades'][number];
@@ -276,7 +277,7 @@ export function accountTasks(p:Progress,entries:Entry[]):Task[]{
  tasks.push(...collectionTasks(p,entries,Math.min(highest,7)));
  return tasks.filter(t=>!plan.hidden.includes(t.id)).sort((a,b)=>b.priority-a.priority);
 }
-export function compact(n:number){return Number.isFinite(n)?new Intl.NumberFormat(undefined,{notation:'compact',maximumFractionDigits:2}).format(n):'—';}
+export const compact=compactNumber;
 export function duration(seconds:number){
  if(!Number.isFinite(seconds))return 'Rate needed';
  if(seconds<=0)return 'Now';

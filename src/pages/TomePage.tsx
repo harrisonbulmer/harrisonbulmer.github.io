@@ -1,3 +1,4 @@
+import { compactNumber } from '../compact-number';
 import { useState } from 'react';
 import { Icon } from '../icons';
 import type { Progress } from '../schema';
@@ -15,7 +16,7 @@ function art(name:string){
  return file?<img className="worldart" src={import.meta.env.BASE_URL+file} alt=""/>:
   <span className="worldfallback"><Icon name={/level|lv|skill/i.test(name)?'chart':/quest|task/i.test(name)?'flag':'book'} size={24}/></span>;
 }
-const format=(n:number)=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+const format=compactNumber;
 const title=(s:string)=>s.replace(/\s*\(Tap for more info\)/i,'').replace(/\s*\([^)]*\)$/,'').trim();
 export function TomePage({progress,update}:{progress:Progress;update:(fn:(p:Progress)=>Progress)=>void}){
  const [query,setQuery]=useState('');

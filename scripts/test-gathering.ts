@@ -2,6 +2,9 @@ import assert from 'node:assert/strict';
 import { analyzeGathering, gatheringData, gatheringSkills, sortRecommendations } from '../src/gathering-engine';
 import { progressSchema } from '../src/schema';
 import { navigation, navigationGroups } from '../src/navigation';
+import { compactNumber, parseCompactNumber } from '../src/compact-number';
+import { withGatheringDifficulty } from '../src/gathering-difficulty';
+import type { Recommendation } from '../src/gathering-engine';
 
 const progress=progressSchema.parse({
  version:1,characters:[{id:'c',name:'Miner',className:'Warrior',world:2,map:'',combat:50,
@@ -28,4 +31,20 @@ const cheapest=sortRecommendations(a.recommendations,'cheap')[0];
 assert.ok(cheapest.cost!==undefined);
 assert.ok(progressSchema.safeParse(JSON.parse(JSON.stringify(progress))).success);
 assert.equal(analyzeGathering(progress,progress.characters[0],'Choppin').sources.find(x=>x.id==='hatchet-stamp')?.amount,0);
+assert.equal(compactNumber(159e6),'159m');
+assert.equal(compactNumber(159e9),'159b');
+assert.equal(compactNumber(159e12),'159t');
+assert.equal(compactNumber(1.59e22),'1.59e+22');
+assert.equal(parseCompactNumber('159M'),159e6);
+assert.equal(parseCompactNumber('1.59e+22'),1.59e22);
+assert.equal(parseCompactNumber('bad'),undefined);
+const rec=(id:string,material:string,cost:number,gain:number):Recommendation=>({id,name:id,material,cost,gain,next:gain,projected:gain,category:'Test',unit:'flat'});
+const assessed=withGatheringDifficulty([rec('cheap','Iron Ore',1,100),rec('value','Copper Ore',10,80),rec('gain','Copper Ore',100,150)],
+ {...progress,gathering:{...progress.gathering!,efficiencies:{c:{Mining:20}}}});
+assert.equal(assessed[0].difficulty?.rank,4);
+assert.equal(assessed[1].difficulty?.rank,2);
+assert.equal(sortRecommendations(assessed,'value')[0].id,'value');
+assert.equal(sortRecommendations(assessed,'gains')[0].id,'gain');
+assert.ok(navigationGroups.find(g=>g.label==='World 1')?.pages.includes('Mining'));
+assert.ok(navigationGroups.find(g=>g.label==='World 2')?.pages.includes('Catching'));
 console.log('Gathering data and efficiency checks passed.');

@@ -1,4 +1,5 @@
 import catalog from './data/planning-catalog.json';
+import { compactNumber } from './compact-number';
 export { catalog };
 export type Recipe=typeof catalog.recipes[number];
 export function craftTotals(chosen:Record<string,number>){
@@ -43,7 +44,7 @@ export function vaultRemaining(index:number,levels:Record<string,number>,discoun
  for(let l=Math.min(levels[index]||0,max);l<max;l++)total+=vaultCost(index,l,levels,discounts);
  return total;
 }
-export const formatAmount=(n:number)=>Number.isFinite(n)?(n>=1e9? n.toExponential(3):new Intl.NumberFormat(undefined,{maximumFractionDigits:2}).format(n)):'—';
+export const formatAmount=compactNumber;
 export const alchemyUpgrades=[
  ...['Power','Quicc','High-IQ','Kazam'].flatMap((name,i)=>['Speed','New bubble chance','Boost requirement'].map((label,j)=>({id:`cauldron-${i}-${j}`,group:name,label,max:[150,125,100][j]}))),
  ...['Water Drops','Liquid N2','Trench H2O','Toxic Hg'].flatMap((name,i)=>['Regeneration','Capacity'].map((label,j)=>({id:`liquid-${i}-${j}`,group:name,label,max:[100,80][j]}))),

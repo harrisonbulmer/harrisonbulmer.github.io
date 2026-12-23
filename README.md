@@ -195,7 +195,7 @@ data when saved to the selected player workspace.
 
 ## Gathering skills
 
-Open **Gathering skills** in the sidebar for Mining, Choppin, Fishing, Catching,
+Open the relevant world in the sidebar for Mining, Choppin, Fishing, Catching,
 Trapping, Worship, Farming and Spelunking. Select a character to view resource
 thresholds, XP where published, tracked bonuses and upgrade recommendations.
 Fishing uses depth thresholds, trapping uses bonus-critter thresholds, worship
@@ -210,6 +210,12 @@ their known bonuses. Additional bonuses can be recorded manually for reference.
 Upgrade projections cover ten levels for repeatable sources and one purchase for
 Resource Fund. Stamp material estimates exclude discounts and coin costs.
 Upgrade costs, unlocks and the effectiveness of different bonus groups can vary.
+
+Best value ranks estimated gain against material cost and the best recorded
+character's gathering threshold. Materials already in storage are considered
+available. Unknown costs and inaccessible materials rank later. Largest gains
+ranks the estimated bonus alone. Gathering number fields accept shorthand such
+as `159m`, `159b`, `159t` and `1.59e+22`.
 
 Run `npm run ingest:gathering` to rebuild the gathering snapshot using cached
 pages in `.wiki-cache/planning`, or `npm run ingest:gathering -- --refresh` to

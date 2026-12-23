@@ -1,3 +1,4 @@
+import { compactNumber } from '../../compact-number';
 import { TrackerArt } from '../TrackerArt';
 const names=['Copper','Silver','Gold','Platinum','Dementia','Void','Lustre','Starfire','Dreadlo','Godshard','Sunder','Tydal','Marbiglass','Orberal','Eclipse','Neuro','Isometric','Cyber','Synthesis','Polarity'];
 export function coinParts(amount:number){
@@ -14,5 +15,5 @@ export function CoinAmount({amount}:{amount:number}){
  if(!Number.isFinite(amount))return <span>Unavailable</span>;
  if(!parts.length)return <span>0</span>;
  return <span className="coinamount">{parts.map(({tier,count})=><span key={tier} title={names[tier]+' coins'} aria-label={count.toLocaleString()+' '+names[tier]+' coins'}>
-  {count.toLocaleString()} <TrackerArt name={'coin-'+(tier+1)} size={20}/></span>)}</span>;
+  {compactNumber(Number(count))} <TrackerArt name={'coin-'+(tier+1)} size={20}/></span>)}</span>;
 }

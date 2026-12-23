@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react';
+import { compactNumber as format } from '../compact-number';
 import type { Progress } from '../schema';
 import { skullProgress, trackersFor, worldCatalog } from '../world-trackers';
 import './world-trackers.css';
 
-const format=(n:number)=>n.toLocaleString('en-US',{maximumFractionDigits:0});
 export function DeathNotePage({progress,update}:{progress:Progress;update:(fn:(p:Progress)=>Progress)=>void}){
  const [world,setWorld]=useState(1);
  const [sort,setSort]=useState<'quickest'|'name'>('quickest');

@@ -1,17 +1,19 @@
 import { useMemo, useState } from 'react';
 import { analyzeGathering, formatBonus, gatheringData, gatheringSnapshotDate, hasEfficiency, skillLevel, sortRecommendations, type BonusUnit, type GatherSkill, type GatherSort } from '../gathering-engine';
 import { emptyGathering, type Progress, type GatheringProgress } from '../schema';
-import { NumberField } from '../NumberField';
+import { CompactNumberField } from '../CompactNumberField';
+import { compactNumber } from '../compact-number';
+import { withGatheringDifficulty } from '../gathering-difficulty';
 import { itemSprite } from '../item-sprites';
 import './gathering.css';
 
 type Props={skill:GatherSkill;progress:Progress;update:(fn:(p:Progress)=>Progress)=>void};
-const fmt=(n:number|null|undefined)=>n==null?'—':n.toLocaleString(undefined,{maximumFractionDigits:2});
-const sortLabels:Record<GatherSort,string>={per:'Most efficiency per upgrade',overall:'Most over next 10 levels',gains:'Largest estimated gains',cheap:'Cheapest / easiest'};
+const fmt=(n:number|null|undefined)=>n==null?'—':compactNumber(n);
+const sortLabels:Record<GatherSort,string>={value:'Best value for cost',overall:'Most over next 10 levels',gains:'Largest estimated gains',cheap:'Cheapest attainable',difficulty:'Easiest to gather'};
 export function GatheringPage({skill,progress,update}:Props){
  const [characterId,setCharacterId]=useState('');
  const [query,setQuery]=useState('');
- const [sort,setSort]=useState<GatherSort>('gains');
+ const [sort,setSort]=useState<GatherSort>('value');
  const [category,setCategory]=useState('All');
  const [sourceName,setSourceName]=useState('');
  const [sourceAmount,setSourceAmount]=useState(0);
@@ -23,8 +25,9 @@ export function GatheringPage({skill,progress,update}:Props){
  const current=analysis?.current;
  const measured=character?state.efficiencies[character.id]?.[skill]:undefined;
  const rows=data.rows.filter(r=>(r.name+' '+r.node+' '+r.area).toLowerCase().includes(query.toLowerCase().trim()));
- const categories=[...new Set(analysis?.recommendations.map(r=>r.category)||[])];
- const recommendations=sortRecommendations((analysis?.recommendations||[]).filter(r=>category==='All'||r.category===category),sort);
+ const assessed=useMemo(()=>withGatheringDifficulty(analysis?.recommendations||[],progress),[analysis,progress]);
+ const categories=[...new Set(assessed.map(r=>r.category))];
+ const recommendations=sortRecommendations(assessed.filter(r=>category==='All'||r.category===category),sort);
  function change(fn:(s:GatheringProgress)=>GatheringProgress){
   update(p=>({...p,gathering:fn(p.gathering||emptyGathering())}));
  }
@@ -62,8 +65,8 @@ export function GatheringPage({skill,progress,update}:Props){
   {hasEfficiency(skill)&&character&&<section className="panel gatherpanel">
    <h2>Gathering efficiency</h2>
    <div className="gatherfields">
-    <label>In-game efficiency <NumberField step="any" value={measured} placeholder="Unknown" onValue={n=>setReading('efficiencies',n)} onClear={()=>setReading('efficiencies',undefined)}/></label>
-    {skill!=='Spelunking'&&<label>Override total skill power <NumberField step="any" value={state.powers[character.id]?.[skill]} placeholder={analysis?.core?String(analysis.core.power):'Optional'} onValue={n=>setReading('powers',n)} onClear={()=>setReading('powers',undefined)}/></label>}
+    <label>In-game efficiency <CompactNumberField value={measured} placeholder="Unknown" onValue={n=>setReading('efficiencies',n)} onClear={()=>setReading('efficiencies',undefined)}/></label>
+    {skill!=='Spelunking'&&<label>Override total skill power <CompactNumberField value={state.powers[character.id]?.[skill]} placeholder={analysis?.core?fmt(analysis.core.power):'Optional'} onValue={n=>setReading('powers',n)} onClear={()=>setReading('powers',undefined)}/></label>}
     {!!character.cardLoadouts?.length&&<label>Card loadout <select value={Math.min(state.cardLoadouts[character.id]||0,character.cardLoadouts.length-1)}
      onChange={e=>{const index=Number(e.target.value);change(s=>({...s,cardLoadouts:{...s.cardLoadouts,[character.id]:index}}));}}>
      {character.cardLoadouts.map((l,i)=><option value={i} key={i}>{l.name}</option>)}</select></label>}
@@ -85,7 +88,7 @@ export function GatheringPage({skill,progress,update}:Props){
      <button className="secondary" onClick={()=>removeSource(s.id)}>Remove</button></div>)}
     <form className="gatherfields" onSubmit={e=>{e.preventDefault();addSource();}}>
      <label>Source name <input value={sourceName} maxLength={120} onChange={e=>setSourceName(e.target.value)} placeholder="e.g. Equipped card"/></label>
-     <label>Amount <NumberField step="any" value={sourceAmount} onValue={setSourceAmount}/></label>
+     <label>Amount <CompactNumberField value={sourceAmount} onValue={setSourceAmount}/></label>
      <label>Bonus type <select value={sourceUnit} onChange={e=>setSourceUnit(e.target.value as BonusUnit)}><option value="flat">Base</option><option value="percent">Percent</option><option value="multiplier">Multiplier bonus %</option></select></label>
      <button className="secondary" disabled={!sourceName.trim()} type="submit">Add source</button>
     </form>
@@ -116,16 +119,17 @@ export function GatheringPage({skill,progress,update}:Props){
   </section>
   {hasEfficiency(skill)&&<section className="panel gatherpanel">
    <h2>Upgrade recommendations</h2>
-   <p className="muted">Compare tracked efficiency bonuses. Projections use 10 additional levels for repeatable upgrades and one purchase for Resource Fund. Unlocks, caps and costs may vary.</p>
+   <p className="muted">Best value compares estimated gain with cost and gathering difficulty. Largest gains ranks the bonus alone. Projections use 10 additional levels for repeatable upgrades and one purchase for Resource Fund.</p>
    <div className="gatherfields"><label>Sort <select value={sort} onChange={e=>setSort(e.target.value as GatherSort)}>{Object.entries(sortLabels).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
     <label>Source type <select value={categories.includes(category)?category:'All'} onChange={e=>setCategory(e.target.value)}><option>All</option>{categories.map(c=><option key={c}>{c}</option>)}</select></label></div>
-   <div className="gathertablewrap"><table className="gathertable"><thead><tr><th>Upgrade</th><th>Next bonus</th><th>Projected bonus</th><th>Cost / estimate</th></tr></thead>
+   <div className="gathertablewrap"><table className="gathertable"><thead><tr><th>Upgrade</th><th>Next bonus</th><th>Projected bonus</th><th>Cost / difficulty</th></tr></thead>
     <tbody>{recommendations.map(r=><tr key={r.id}><td><b>{r.name}</b><small>{r.category} · {r.note}</small></td>
      <td>{formatBonus(r.next,r.unit)} {r.unit==='flat'?'base':''}</td><td>{formatBonus(r.projected,r.unit)} {r.unit==='flat'?'base':''}</td>
-     <td>{r.cost!==undefined?<><b>{r.estimatedCost?'~':''}{fmt(r.cost)} {r.material}</b><small>{r.estimatedCost?'Base material cost · ':''}{r.affordable===undefined?'Storage unknown':r.affordable?'Material available':'More material needed'}</small></>:<><b>{current!==undefined?'~'+fmt(r.gain)+' efficiency':'Unknown cost'}</b><small>{current!==undefined?'Estimated next gain':'Check in game'}</small></>}</td>
+     <td>{r.cost!==undefined?<><b>{r.estimatedCost?'~':''}{fmt(r.cost)} {r.material}</b><small>{r.estimatedCost?'Base material cost · ':''}{r.difficulty?.label}</small>
+      {r.difficulty?.character&&<small>{r.difficulty.character} · {r.difficulty.skill} · {fmt(r.difficulty.current)} / {fmt(r.difficulty.threshold)}</small>}</>:<><b>{current!==undefined?'~'+fmt(r.gain)+' efficiency':'Unknown cost'}</b><small>{current!==undefined?'Estimated next gain':'Check in game'}</small></>}</td>
     </tr>)}</tbody></table></div>
    {!recommendations.length&&<p>No matching tracked upgrades.</p>}
-   <p className="muted">Gain estimates compare known bonus groups and can differ from the game. Cheapest prioritizes available materials, then lower listed costs. Stamp estimates exclude coins and discounts. Different materials have different gathering times.</p>
+   <p className="muted">Difficulty uses the best recorded character for each material and its gathering threshold. Best value penalizes materials below the 100% threshold and places unknown or unreachable costs last. Stamp estimates exclude coins and discounts. Gathering time and unlock requirements can vary.</p>
   </section>}
  </>;
 }

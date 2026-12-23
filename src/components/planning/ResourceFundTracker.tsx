@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { compactNumber } from '../../compact-number';
 import { catalog } from '../../planning-engine';
 import { emptyCollections } from '../../schema';
 import { PlanningHeading, type TrackerProps } from './shared';
@@ -13,7 +14,7 @@ export function ResourceFundTracker({progress,update}:TrackerProps){
   <section className="panel planningpanel planningtablewrap"><h2>{fund.name} · {fund.upgrades.filter(u=>c.resourceFund[u.id]).length} / {fund.upgrades.length} purchased</h2>
    <table className="planningtable fundmatrix"><thead><tr><th>Resource</th>{Array.from({length:columns},(_,i)=>{
     const costs=[...new Set(materials.flatMap(m=>m.upgrades[i]?[m.upgrades[i].cost]:[]))];
-    return <th key={i}>Upgrade {i+1}<small>{costs.map(n=>n.toLocaleString()).join(' / ')} resources</small></th>;
+    return <th key={i}>Upgrade {i+1}<small>{costs.map(compactNumber).join(' / ')} resources</small></th>;
    })}</tr></thead>
     <tbody>{materials.map(m=><tr key={m.material}><th scope="row">{m.material}</th>{Array.from({length:columns},(_,i)=>{
      const u=m.upgrades[i];if(!u)return <td key={i}/>;

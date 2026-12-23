@@ -1,3 +1,4 @@
+import { compactNumber } from './compact-number';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Character, PrinterCell, PrinterGrid as Grid, SystemsProgress } from './schema';
 import { NumberField } from './NumberField';
@@ -54,7 +55,7 @@ export function PrinterGridView({grid,characters,onChange,request,onRequestHandl
   const value=cell(c.id,type,slot);
   return <button key={type+slot} className={'printcell '+(type==='printing'?'liveprint':'')} onClick={()=>open({characterId:c.id,type,slot})}
    aria-label={c.name+', '+(type==='printing'?'print':'sample')+' '+(slot+1)+(value.item?', '+value.item:', empty')}>
-   {type==='printing'&&<small>{value.item?value.rate.toLocaleString()+'/hr':'Print '+(slot+1)}</small>}
+   {type==='printing'&&<small>{value.item?compactNumber(value.rate)+'/hr':'Print '+(slot+1)}</small>}
    {value.item?<ItemArt name={value.item}/>:<span className="printempty">+</span>}
    <span className="printcellname">{value.item||'Empty'}</span>
   </button>;
@@ -64,7 +65,7 @@ export function PrinterGridView({grid,characters,onChange,request,onRequestHandl
   <div className="panelhead"><div><div className="eyebrow">PRINTER BOARD</div><h2>Character samples</h2></div>
    <button className="secondary" onClick={()=>{setSelection(null);setColumns(true);}}>Unlock columns</button></div>
   <p className="muted">Select a held sample to edit it or assign it to either middle print slot. Dark columns can be unlocked.</p>
-  <div className="printertotal"><b>{total.toLocaleString()}/hour</b><span>Combined recorded output · {(total*24).toLocaleString()}/day</span></div>
+  <div className="printertotal"><b>{compactNumber(total)}/hour</b><span>Combined recorded output · {compactNumber(total*24)}/day</span></div>
   <div className="printergridscroll"><div className="printerboard">
    <div className="printrow printlabels"><span>Character</span>{Array.from({length:5},(_,i)=><span key={i}>S{i+1}</span>)}
     <span>Print 1</span><span>Print 2</span>{Array.from({length:5},(_,i)=><span key={i}>S{i+6}</span>)}</div>

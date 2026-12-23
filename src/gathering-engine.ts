@@ -5,6 +5,7 @@ import gear from './data/gear-items.json';
 import stampCurves from './data/gathering-stamps.json';
 import { catalog } from './planning-engine';
 import { craftStorageLookup } from './craft-storage';
+import { compactNumber } from './compact-number';
 import { emptyGathering, type Character, type GatheringProgress, type Progress } from './schema';
 
 export const gatheringSkills=['Mining','Choppin','Fishing','Catching','Trapping','Worship','Farming','Spelunking'] as const;
@@ -14,7 +15,8 @@ export const gatheringData=(skill:GatherSkill)=>gathering.skills.find(s=>s.name=
 export const gatheringSnapshotDate=gathering.fetchedAt;
 export type BonusUnit='flat'|'percent'|'multiplier';
 export type Contribution={id:string;name:string;category:string;amount:number;unit:BonusUnit;active:boolean;note?:string};
-export type Recommendation={id:string;name:string;category:string;unit:BonusUnit;next:number;projected:number;gain:number;cost?:number;material?:string;affordable?:boolean;estimatedCost?:boolean;note?:string};
+export type GatheringDifficulty={rank:number;label:string;effort?:number;skill?:GatherSkill;character?:string;current?:number;threshold?:number};
+export type Recommendation={id:string;name:string;category:string;unit:BonusUnit;next:number;projected:number;gain:number;cost?:number;material?:string;affordable?:boolean;estimatedCost?:boolean;note?:string;difficulty?:GatheringDifficulty};
 export type GatherAnalysis={sources:Contribution[];recommendations:Recommendation[];current?:number;estimated?:number;core?:{statName:string;stat:number;power:number;level:number}};
 const aliases:Record<GatherSkill,RegExp>={
  Mining:/\bmining\b/i,Choppin:/\bchopp(?:in'?|ing)\b/i,Fishing:/\bfishing\b/i,Catching:/\bcatching\b/i,
@@ -22,7 +24,7 @@ const aliases:Record<GatherSkill,RegExp>={
 };
 export const skillLevel=(c:Character,s:GatherSkill)=>c.skills[s]??(s==='Choppin'?c.skills.Chopping:undefined)??0;
 export const hasEfficiency=(s:GatherSkill)=>s!=='Farming';
-export const formatBonus=(n:number,u:BonusUnit)=>'+'+n.toLocaleString(undefined,{maximumFractionDigits:2})+(u==='percent'||u==='multiplier'?'%':'');
+export const formatBonus=(n:number,u:BonusUnit)=>'+'+compactNumber(n)+(u==='percent'||u==='multiplier'?'%':'');
 export function analyzeGathering(p:Progress,c:Character,s:GatherSkill):GatherAnalysis{
  const state=p.gathering||emptyGathering(), sources:Contribution[]=[], recommendations:Recommendation[]=[];
  if(!hasEfficiency(s))return {sources,recommendations};
@@ -154,13 +156,25 @@ export function analyzeGathering(p:Progress,c:Character,s:GatherSkill):GatherAna
  }
  return {sources,recommendations,current,estimated,core:estimated===undefined||stat===undefined||power===undefined?undefined:{statName,stat,power,level}};
 }
-export type GatherSort='per'|'overall'|'gains'|'cheap';
+export type GatherSort='value'|'overall'|'gains'|'cheap'|'difficulty';
 export function sortRecommendations(items:Recommendation[],sort:GatherSort){
- const score=(r:Recommendation)=>sort==='per'?r.next:sort==='overall'?r.projected:r.gain;
+ const rank=(r:Recommendation)=>r.difficulty?.rank??3;
+ const value=(r:Recommendation)=>{
+  const effort=r.difficulty?.effort;
+  return r.cost!==undefined&&r.cost>0&&effort!==undefined&&Number.isFinite(effort)?r.gain/(r.cost*effort):-Infinity;
+ };
+ const score=(r:Recommendation)=>sort==='value'?value(r):sort==='overall'?r.projected:r.gain;
  return [...items].sort((a,b)=>{
-  if(sort==='cheap'){
-   const rank=(r:Recommendation)=>r.affordable===true?0:r.cost!==undefined?1:2;
-   return rank(a)-rank(b)||(a.cost??Infinity)-(b.cost??Infinity)||b.gain-a.gain||a.name.localeCompare(b.name);
+  if(sort==='cheap'||sort==='difficulty'||sort==='value'){
+   if(sort==='value'){
+    const availability=(r:Recommendation)=>rank(r)<=2?0:rank(r)===3?1:2;
+    return availability(a)-availability(b)||(value(b)-value(a)||0)||b.gain-a.gain||a.name.localeCompare(b.name);
+   }
+   const byRank=rank(a)-rank(b);
+   if(byRank)return byRank;
+   if(sort==='difficulty')return ((a.difficulty?.effort??Infinity)-(b.difficulty?.effort??Infinity)||0)||
+    ((a.cost??Infinity)-(b.cost??Infinity)||0)||a.name.localeCompare(b.name);
+   return ((a.cost??Infinity)-(b.cost??Infinity)||0)||b.gain-a.gain||a.name.localeCompare(b.name);
   }
   return score(b)-score(a)||a.name.localeCompare(b.name);
  });

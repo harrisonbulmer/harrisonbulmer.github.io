@@ -11,9 +11,10 @@ export const navigation:{name:Page;icon:string}[]=[
  {name:'Death Note',icon:'statue'},{name:'Tome',icon:'book'}
 ];
 export const navigationGroups:{label:string;pages:Page[]}[]=[
- {label:'General',pages:['Overview','Next steps','Characters','Gear guide','Cards','Stamps','Storage','Craft Planning','Pet Collection','Upgrade Vault','Resource Fund','Ore Munchers','Toolbox import','Workspace']},
- {label:'World 1',pages:['Statues']},
+ {label:'General',pages:['Overview','Next steps','Characters','Gear guide','Cards','Stamps','Storage','Craft Planning','Pet Collection','Upgrade Vault']},
+ {label:'World 1',pages:['Statues','Resource Fund','Ore Munchers']},
  {label:'World 2',pages:['Alchemy']},
  {label:'World 3',pages:['Death Note','Construction','3D Printer','Armour Smithy']},
- {label:'World 4',pages:['Tome']}
+ {label:'World 4',pages:['Tome']},
+ {label:'Data & settings',pages:['Toolbox import','Workspace']}
 ];

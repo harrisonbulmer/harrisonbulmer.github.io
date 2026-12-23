@@ -192,3 +192,28 @@ and [Idleon Toolbox](https://idleontoolbox.com/wiki/item/storage-chest-30).
 The import reads `ChestOrder`, `ChestQuantity` and `InvStorageUsed` using the
 same field layout as Toolbox. Shared profiles retain the imported storage
 data when saved to the selected player workspace.
+
+## Gathering skills
+
+Open **Gathering skills** in the sidebar for Mining, Choppin, Fishing, Catching,
+Trapping, Worship, Farming and Spelunking. Select a character to view resource
+thresholds, XP where published, tracked bonuses and upgrade recommendations.
+Fishing uses depth thresholds, trapping uses bonus-critter thresholds, worship
+uses charge and tower defense, and farming uses growth times. Missing wiki
+values are shown as a dash.
+
+Efficiency readings can be entered from the game per character. When a matching
+main stat and tool are available, Compass also calculates a partial estimate.
+The estimate excludes many game modifiers and is not an exact in-game total.
+Select the active card loadout and mark equipped or passive bubbles to include
+their known bonuses. Additional bonuses can be recorded manually for reference.
+Upgrade projections cover ten levels for repeatable sources and one purchase for
+Resource Fund. Stamp material estimates exclude discounts and coin costs.
+Upgrade costs, unlocks and the effectiveness of different bonus groups can vary.
+
+Run `npm run ingest:gathering` to rebuild the gathering snapshot using cached
+pages in `.wiki-cache/planning`, or `npm run ingest:gathering -- --refresh` to
+refresh public sources. Resource tables come from the
+[Idleon Wiki](https://idleon.wiki/). Trap thresholds and stamp curves use the
+public [Idleon Toolbox data](https://github.com/Morta1/IdleonToolbox/tree/main/data/website-data).
+The script validates the generated data before writing it.

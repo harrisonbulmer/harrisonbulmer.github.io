@@ -1,0 +1,123 @@
+[
+  {
+    "id": "pickaxe-stamp",
+    "func": "add",
+    "x1": 1,
+    "x2": 0,
+    "stat": "BaseMinEff",
+    "baseMatCost": 5,
+    "powMatBase": 4,
+    "reqItemMultiplicationLevel": 10,
+    "material": "Oak Logs"
+  },
+  {
+    "id": "hatchet-stamp",
+    "func": "add",
+    "x1": 1,
+    "x2": 0,
+    "stat": "BaseChopEff",
+    "baseMatCost": 10,
+    "powMatBase": 4,
+    "reqItemMultiplicationLevel": 10,
+    "material": "Thread"
+  },
+  {
+    "id": "swag-swingy-tool-stamp",
+    "func": "add",
+    "x1": 2,
+    "x2": 0,
+    "stat": "BaseChopEff",
+    "baseMatCost": 1,
+    "powMatBase": 2,
+    "reqItemMultiplicationLevel": 10,
+    "material": "Copper Pickaxe"
+  },
+  {
+    "id": "fishing-rod-stamp",
+    "func": "add",
+    "x1": 2,
+    "x2": 0,
+    "stat": "BaseFishEff",
+    "baseMatCost": 50,
+    "powMatBase": 6,
+    "reqItemMultiplicationLevel": 5,
+    "material": "Fly"
+  },
+  {
+    "id": "catch-net-stamp",
+    "func": "add",
+    "x1": 2,
+    "x2": 0,
+    "stat": "BaseCatchEff",
+    "baseMatCost": 50,
+    "powMatBase": 6,
+    "reqItemMultiplicationLevel": 5,
+    "material": "Goldfish"
+  },
+  {
+    "id": "hidey-box-stamp",
+    "func": "add",
+    "x1": 2,
+    "x2": 0,
+    "stat": "TrappingEff",
+    "baseMatCost": 100,
+    "powMatBase": 5,
+    "reqItemMultiplicationLevel": 10,
+    "material": "Crabbo"
+  },
+  {
+    "id": "spoooky-stamp",
+    "func": "add",
+    "x1": 2,
+    "x2": 0,
+    "stat": "WorshipEff",
+    "baseMatCost": 45,
+    "powMatBase": 6,
+    "reqItemMultiplicationLevel": 10,
+    "material": "Forest Soul"
+  },
+  {
+    "id": "ladle-stamp",
+    "func": "add",
+    "x1": 25,
+    "x2": 0,
+    "stat": "CookingEff",
+    "baseMatCost": 200,
+    "powMatBase": 5,
+    "reqItemMultiplicationLevel": 10,
+    "material": "Sand Shark"
+  },
+  {
+    "id": "multitool-stamp",
+    "func": "add",
+    "x1": 10,
+    "x2": 0,
+    "stat": "BaseAllEff",
+    "baseMatCost": 500,
+    "powMatBase": 8,
+    "reqItemMultiplicationLevel": 10,
+    "material": "Dust Mote"
+  },
+  {
+    "id": "skelefish-stamp",
+    "func": "decay",
+    "x1": 0.2,
+    "x2": 20,
+    "stat": "FishEffPerLv",
+    "baseMatCost": 250,
+    "powMatBase": 10,
+    "reqItemMultiplicationLevel": 2,
+    "material": "Skelefish"
+  },
+  {
+    "id": "little-rock-stamp",
+    "func": "decay",
+    "x1": 200,
+    "x2": 220,
+    "stat": "spelunkeff",
+    "baseMatCost": 100,
+    "powMatBase": 10,
+    "reqItemMultiplicationLevel": 8,
+    "material": "Chapter One 'The Fear Within'"
+  }
+]

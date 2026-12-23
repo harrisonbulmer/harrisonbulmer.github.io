@@ -36,6 +36,8 @@ import { loadProgress, download } from './storage';
 import { readClipboardImport } from './clipboard-import';
 import { DeathNotePage } from './pages/DeathNotePage';
 import { TomePage } from './pages/TomePage';
+import { GatheringPage } from './pages/GatheringPage';
+import { isGatherSkill } from './gathering-engine';
 import './style.css';
 import './dark-mode.css';
 
@@ -131,6 +133,7 @@ export function App(){
  {page==='Next steps'&&<NextSteps progress={progress} entries={entries} onPlanner={savePlanner} onTask={openTask}/>}
  {page==='Death Note'&&<DeathNotePage progress={progress} update={setProgress}/>}
  {page==='Tome'&&<TomePage progress={progress} update={setProgress}/>}
+ {isGatherSkill(page)&&<GatheringPage key={page} skill={page} progress={progress} update={setProgress}/>}
  {page==='Cards'&&<CardCollection entries={entries} levels={progress.levels} onPick={setCardEditing}/>}
  {page==='Alchemy'&&<AlchemyWorkspace progress={progress} items={entries} update={updateSystems} updateCollections={updateCollections}/>}
  {page==='Construction'&&<ConstructionWorkspace progress={progress} items={entries} update={updateSystems}/>}

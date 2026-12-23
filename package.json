@@ -26,7 +26,8 @@
     "ingest:locations": "tsx scripts/ingest-locations.ts",
     "ingest:collection-sources": "tsx scripts/ingest-collection-sources.ts",
     "ingest:special-locations": "tsx scripts/ingest-special-locations.ts",
-    "test": "tsx scripts/test-data.ts"
+    "test": "tsx scripts/test-data.ts && tsx scripts/test-gathering.ts",
+    "ingest:gathering": "node scripts/ingest-gathering.mjs"
   },
   "dependencies": {
     "react": "^19.0.0",

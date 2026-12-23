@@ -88,7 +88,16 @@ export const worldTrackersSchema=z.object({
  tomePages:z.object({second:z.boolean().optional(),third:z.boolean().optional()}).default({})
 });
 export type WorldTrackers=z.infer<typeof worldTrackersSchema>;
-export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional(),storage:storageProgressSchema.optional(),goldenFood:goldenFoodSchema.optional(),worldTrackers:worldTrackersSchema.optional()});
+export const gatheringProgressSchema=z.object({
+ efficiencies:z.record(z.record(amountSchema)).default({}),
+ powers:z.record(z.record(amountSchema)).default({}),
+ cardLoadouts:z.record(z.number().int().nonnegative()).default({}),
+ sources:z.record(z.record(z.array(z.object({id:z.string(),name:z.string().max(120),amount:amountSchema,unit:z.enum(['flat','percent','multiplier'])})).max(100))).default({}),
+ activeBubbles:z.record(z.record(z.boolean())).default({})
+});
+export type GatheringProgress=z.infer<typeof gatheringProgressSchema>;
+export const emptyGathering=()=>gatheringProgressSchema.parse({});
+export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional(),storage:storageProgressSchema.optional(),goldenFood:goldenFoodSchema.optional(),worldTrackers:worldTrackersSchema.optional(),gathering:gatheringProgressSchema.optional()});
 export type Character = z.infer<typeof characterSchema>;
 export type Progress = z.infer<typeof progressSchema>;
 export type MiniGame = z.infer<typeof miniGameSchema>;

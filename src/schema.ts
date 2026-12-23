@@ -81,7 +81,14 @@ export const goldenFoodSchema=z.object({
  inventories:z.record(z.record(amountSchema)).default({})
 });
 export type GoldenFoodProgress=z.infer<typeof goldenFoodSchema>;
-export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional(),storage:storageProgressSchema.optional(),goldenFood:goldenFoodSchema.optional()});
+export const worldTrackersSchema=z.object({
+ deathKills:z.record(amountSchema).default({}),
+ eclipseUnlocked:z.boolean().optional(),
+ tomeQuantities:z.record(amountSchema).default({}),
+ tomePages:z.object({second:z.boolean().optional(),third:z.boolean().optional()}).default({})
+});
+export type WorldTrackers=z.infer<typeof worldTrackersSchema>;
+export const progressSchema = z.object({version:z.literal(1),characters:z.array(characterSchema),levels:z.record(z.number().int().min(0)),milestones:z.record(z.boolean()),checks:z.record(z.boolean()),tiers:z.record(z.enum(['Normal','Gold','Onyx','Zenith'])).default({}),accountLevel:z.number().int().min(0).default(0),notes:z.string(),planner:plannerSchema.optional(),systems:systemsProgressSchema.optional(),collections:collectionProgressSchema.optional(),storage:storageProgressSchema.optional(),goldenFood:goldenFoodSchema.optional(),worldTrackers:worldTrackersSchema.optional()});
 export type Character = z.infer<typeof characterSchema>;
 export type Progress = z.infer<typeof progressSchema>;
 export type MiniGame = z.infer<typeof miniGameSchema>;

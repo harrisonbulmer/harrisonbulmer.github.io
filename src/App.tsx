@@ -33,6 +33,9 @@ import { CookieControls } from './CookieControls';
 import { readTheme, saveTheme, type Theme } from './theme';
 import { rememberPage, savedPage } from './preferences';
 import { loadProgress, download } from './storage';
+import { readClipboardImport } from './clipboard-import';
+import { DeathNotePage } from './pages/DeathNotePage';
+import { TomePage } from './pages/TomePage';
 import './style.css';
 import './dark-mode.css';
 
@@ -66,6 +69,22 @@ export function App(){
  const [guideCharacter,setGuideCharacter]=useState<string|null>(null);
  const [online,setOnline] = useState(navigator.onLine);
  const [message,setMessage] = useState('');
+ const [clipboardBusy,setClipboardBusy]=useState(false);
+ const selectedAccount=useRef(shared?.name);
+ selectedAccount.current=shared?.name;
+ const importClipboard=async()=>{
+  if(!shared||shared.loading){setMessage('Choose a player workspace before importing.');return;}
+  const account=shared.name;
+  setClipboardBusy(true);
+  try{
+   const {result}=await readClipboardImport(progress,entries,account);
+   if(selectedAccount.current!==account){setMessage('Player workspace changed. Import again in the intended workspace.');return;}
+   setProgress(result.progress);
+   const saved=await accounts.saveCloud(result.progress);
+   setMessage(saved?'Clipboard import saved to '+account+'.':'Clipboard import saved locally. Check the cloud status above.');
+  }catch(e){setMessage(e instanceof Error?e.message:'Clipboard import failed.');}
+  finally{setClipboardBusy(false);}
+ };
  useEffect(()=>{void acceptInvitation().then(result=>{if(result){if(result.name)void accounts.select(result.name);setMessage(result.message);}});},[]);
  const searchRef = useRef<HTMLInputElement>(null);
  useEffect(()=>{loadProgress().then(p=>{if(p)setLocalProgress(p);setLoaded(true);});},[]);
@@ -96,7 +115,7 @@ export function App(){
  const current=progress.characters.find(c=>c.id===editing);
  const profileCharacter=progress.characters.find(c=>c.id===profileId);
  return <div className="app">
- <AppSidebar page={page} theme={theme} onNavigate={go} onTheme={()=>setTheme(t=>t==='dark'?'light':'dark')}/>
+ <AppSidebar page={page} theme={theme} onNavigate={go} onTheme={()=>setTheme(t=>t==='dark'?'light':'dark')} onClipboard={()=>void importClipboard()} importing={clipboardBusy}/>
  <main>
  <header className="topbar"><div className="breadcrumb"><Icon name="compass" size={17}/><span>Workspace</span><Icon name="chevron" size={13}/><b>{page}</b></div>
  <div className="toptools"><div className="searchwrap"><Icon name="search" size={18}/><input ref={searchRef} placeholder="Search the field guide..." value={query} onFocus={()=>setSearchOpen(true)} onChange={e=>{setQuery(e.target.value);setSearchOpen(true);}}/><kbd>⌘ K</kbd>
@@ -110,6 +129,8 @@ export function App(){
  {page==='Ore Munchers'&&<OreMuncherTracker progress={progress} update={updateCollections}/>}
  {page==='Overview'&&<OverviewPage progress={progress} entries={entries} snapshot={snapshot} onGo={go} onProfile={openProfile} onSearch={()=>{searchRef.current?.focus();setSearchOpen(true);}} onPlanner={savePlanner} onTask={openTask}/> }
  {page==='Next steps'&&<NextSteps progress={progress} entries={entries} onPlanner={savePlanner} onTask={openTask}/>}
+ {page==='Death Note'&&<DeathNotePage progress={progress} update={setProgress}/>}
+ {page==='Tome'&&<TomePage progress={progress} update={setProgress}/>}
  {page==='Cards'&&<CardCollection entries={entries} levels={progress.levels} onPick={setCardEditing}/>}
  {page==='Alchemy'&&<AlchemyWorkspace progress={progress} items={entries} update={updateSystems} updateCollections={updateCollections}/>}
  {page==='Construction'&&<ConstructionWorkspace progress={progress} items={entries} update={updateSystems}/>}

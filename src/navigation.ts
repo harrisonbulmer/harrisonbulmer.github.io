@@ -1,4 +1,4 @@
-export type Page='Overview'|'Next steps'|'Characters'|'Gear guide'|'Stamps'|'Statues'|'Cards'|'Alchemy'|'Construction'|'3D Printer'|'Toolbox import'|'Craft Planning'|'Upgrade Vault'|'Resource Fund'|'Armour Smithy'|'Pet Collection'|'Ore Munchers'|'Storage'|'Workspace';
+export type Page='Overview'|'Next steps'|'Characters'|'Gear guide'|'Stamps'|'Statues'|'Cards'|'Alchemy'|'Construction'|'3D Printer'|'Toolbox import'|'Craft Planning'|'Upgrade Vault'|'Resource Fund'|'Armour Smithy'|'Pet Collection'|'Ore Munchers'|'Storage'|'Workspace'|'Death Note'|'Tome';
 export const navigation:{name:Page;icon:string}[]=[
  {name:'Overview',icon:'home'},{name:'Next steps',icon:'flag'},{name:'Characters',icon:'users'},
  {name:'Gear guide',icon:'box'},
@@ -7,12 +7,13 @@ export const navigation:{name:Page;icon:string}[]=[
  {name:'3D Printer',icon:'box'},{name:'Upgrade Vault',icon:'chart'},{name:'Resource Fund',icon:'layers'},
  {name:'Storage',icon:'box'},
  {name:'Armour Smithy',icon:'statue'},{name:'Pet Collection',icon:'users'},{name:'Ore Munchers',icon:'mountain'},
- {name:'Toolbox import',icon:'upload'},{name:'Workspace',icon:'layers'}
+ {name:'Toolbox import',icon:'upload'},{name:'Workspace',icon:'layers'},
+ {name:'Death Note',icon:'statue'},{name:'Tome',icon:'book'}
 ];
 export const navigationGroups:{label:string;pages:Page[]}[]=[
- {label:'Character planning',pages:['Overview','Next steps','Characters','Gear guide']},
- {label:'Collections',pages:['Stamps','Statues','Cards','Pet Collection']},
- {label:'Account systems',pages:['Alchemy','Construction','3D Printer','Storage','Upgrade Vault','Resource Fund','Ore Munchers','Armour Smithy']},
- {label:'Crafting',pages:['Craft Planning']},
- {label:'Data & settings',pages:['Toolbox import','Workspace']}
+ {label:'General',pages:['Overview','Next steps','Characters','Gear guide','Cards','Stamps','Storage','Craft Planning','Pet Collection','Upgrade Vault','Resource Fund','Ore Munchers','Toolbox import','Workspace']},
+ {label:'World 1',pages:['Statues']},
+ {label:'World 2',pages:['Alchemy']},
+ {label:'World 3',pages:['Death Note','Construction','3D Printer','Armour Smithy']},
+ {label:'World 4',pages:['Tome']}
 ];

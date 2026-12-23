@@ -1,0 +1,2079 @@
+{
+ "source": "https://github.com/Morta1/IdleonToolbox",
+ "death": [
+  {
+   "id": "mushG",
+   "name": "Green Mushroom",
+   "world": 1,
+   "map": 1,
+   "goal": 21,
+   "face": 1
+  },
+  {
+   "id": "mushR",
+   "name": "Red Mushroom",
+   "world": 1,
+   "map": 17,
+   "goal": 0,
+   "face": 19
+  },
+  {
+   "id": "frogG",
+   "name": "Frog",
+   "world": 1,
+   "map": 2,
+   "goal": 25,
+   "face": 14
+  },
+  {
+   "id": "beanG",
+   "name": "Bored Bean",
+   "world": 1,
+   "map": 14,
+   "goal": 50,
+   "face": 7
+  },
+  {
+   "id": "slimeG",
+   "name": "Slime",
+   "world": 1,
+   "map": 16,
+   "goal": 60,
+   "face": 24
+  },
+  {
+   "id": "snakeG",
+   "name": "Baby Boa",
+   "world": 1,
+   "map": 19,
+   "goal": 90,
+   "face": 25
+  },
+  {
+   "id": "carrotO",
+   "name": "Carrotman",
+   "world": 1,
+   "map": 24,
+   "goal": 120,
+   "face": 9
+  },
+  {
+   "id": "goblinG",
+   "name": "Glublin",
+   "world": 1,
+   "map": 26,
+   "goal": 130,
+   "face": 15
+  },
+  {
+   "id": "plank",
+   "name": "Wode Board",
+   "world": 1,
+   "map": 27,
+   "goal": 30,
+   "face": 3
+  },
+  {
+   "id": "frogBIG",
+   "name": "Gigafrog",
+   "world": 1,
+   "map": 28,
+   "goal": 0,
+   "face": 13
+  },
+  {
+   "id": "poopSmall",
+   "name": "Poop",
+   "world": 1,
+   "map": 8,
+   "goal": 20000,
+   "face": 20
+  },
+  {
+   "id": "ratB",
+   "name": "Rat",
+   "world": 1,
+   "map": 15,
+   "goal": 35000,
+   "face": 22
+  },
+  {
+   "id": "branch",
+   "name": "Walking Stick",
+   "world": 1,
+   "map": 13,
+   "goal": 2500,
+   "face": 8
+  },
+  {
+   "id": "acorn",
+   "name": "Nutto",
+   "world": 1,
+   "map": 18,
+   "goal": 5000,
+   "face": 5
+  },
+  {
+   "id": "mushW",
+   "name": "Wood Mushroom",
+   "world": 1,
+   "map": 31,
+   "goal": 0,
+   "face": 34
+  },
+  {
+   "id": "jarSand",
+   "name": "Sandy Pot",
+   "world": 2,
+   "map": 51,
+   "goal": 100,
+   "face": 16
+  },
+  {
+   "id": "mimicA",
+   "name": "Mimic",
+   "world": 2,
+   "map": 52,
+   "goal": 120,
+   "face": 17
+  },
+  {
+   "id": "crabcake",
+   "name": "Crabcake",
+   "world": 2,
+   "map": 53,
+   "goal": 150,
+   "face": 11
+  },
+  {
+   "id": "coconut",
+   "name": "Mafioso",
+   "world": 2,
+   "map": 57,
+   "goal": 200,
+   "face": 10
+  },
+  {
+   "id": "sandcastle",
+   "name": "Sand Castle",
+   "world": 2,
+   "map": 58,
+   "goal": 250,
+   "face": 28
+  },
+  {
+   "id": "pincermin",
+   "name": "Pincermin",
+   "world": 2,
+   "map": 59,
+   "goal": 300,
+   "face": 2
+  },
+  {
+   "id": "potato",
+   "name": "Mashed Potato",
+   "world": 2,
+   "map": 60,
+   "goal": 500,
+   "face": 21
+  },
+  {
+   "id": "steak",
+   "name": "Tyson",
+   "world": 2,
+   "map": 62,
+   "goal": 1000,
+   "face": 31
+  },
+  {
+   "id": "moonman",
+   "name": "Moonmoon",
+   "world": 2,
+   "map": 63,
+   "goal": 2000,
+   "face": 30
+  },
+  {
+   "id": "sandgiant",
+   "name": "Sand Giant",
+   "world": 2,
+   "map": 64,
+   "goal": 3000,
+   "face": 29
+  },
+  {
+   "id": "snailZ",
+   "name": "Snelbie",
+   "world": 2,
+   "map": 65,
+   "goal": 1,
+   "face": 27
+  },
+  {
+   "id": "sheep",
+   "name": "Sheepie",
+   "world": 3,
+   "map": 101,
+   "goal": 1000,
+   "face": 35
+  },
+  {
+   "id": "flake",
+   "name": "Frost Flake",
+   "world": 3,
+   "map": 103,
+   "goal": 2000,
+   "face": 36
+  },
+  {
+   "id": "stache",
+   "name": "Sir Stache",
+   "world": 3,
+   "map": 104,
+   "goal": 3000,
+   "face": 37
+  },
+  {
+   "id": "bloque",
+   "name": "Bloque",
+   "world": 3,
+   "map": 105,
+   "goal": 4000,
+   "face": 32
+  },
+  {
+   "id": "mamoth",
+   "name": "Mamooth",
+   "world": 3,
+   "map": 106,
+   "goal": 6000,
+   "face": 38
+  },
+  {
+   "id": "snowball",
+   "name": "Snowman",
+   "world": 3,
+   "map": 107,
+   "goal": 8000,
+   "face": 39
+  },
+  {
+   "id": "penguin",
+   "name": "Penguin",
+   "world": 3,
+   "map": 108,
+   "goal": 11000,
+   "face": 40
+  },
+  {
+   "id": "thermostat",
+   "name": "Thermister",
+   "world": 3,
+   "map": 109,
+   "goal": 15000,
+   "face": 41
+  },
+  {
+   "id": "glass",
+   "name": "Quenchie",
+   "world": 3,
+   "map": 110,
+   "goal": 18000,
+   "face": 42
+  },
+  {
+   "id": "snakeB",
+   "name": "Cryosnake",
+   "world": 3,
+   "map": 111,
+   "goal": 22000,
+   "face": 43
+  },
+  {
+   "id": "speaker",
+   "name": "Bop Box",
+   "world": 3,
+   "map": 112,
+   "goal": 35000,
+   "face": 44
+  },
+  {
+   "id": "eye",
+   "name": "Neyeptune",
+   "world": 3,
+   "map": 113,
+   "goal": 120000,
+   "face": 45
+  },
+  {
+   "id": "ram",
+   "name": "Dedotated Ram",
+   "world": 3,
+   "map": 116,
+   "goal": 250000,
+   "face": 46
+  },
+  {
+   "id": "skele2",
+   "name": "Bloodbone",
+   "world": 3,
+   "map": 117,
+   "goal": 0,
+   "face": 48
+  },
+  {
+   "id": "mushP",
+   "name": "Purp Mushroom",
+   "world": 4,
+   "map": 151,
+   "goal": 5000,
+   "face": 49
+  },
+  {
+   "id": "w4a2",
+   "name": "TV",
+   "world": 4,
+   "map": 152,
+   "goal": 12000,
+   "face": 50
+  },
+  {
+   "id": "w4a3",
+   "name": "Donut",
+   "world": 4,
+   "map": 153,
+   "goal": 18000,
+   "face": 51
+  },
+  {
+   "id": "demonP",
+   "name": "Demon Genie",
+   "world": 4,
+   "map": 154,
+   "goal": 25000,
+   "face": 52
+  },
+  {
+   "id": "w4b2",
+   "name": "Soda Can",
+   "world": 4,
+   "map": 155,
+   "goal": 40000,
+   "face": 54
+  },
+  {
+   "id": "w4b1",
+   "name": "Flying Worm",
+   "world": 4,
+   "map": 156,
+   "goal": 60000,
+   "face": 53
+  },
+  {
+   "id": "w4b3",
+   "name": "Gelatinous Cuboid",
+   "world": 4,
+   "map": 157,
+   "goal": 90000,
+   "face": 55
+  },
+  {
+   "id": "w4b4",
+   "name": "Choccie",
+   "world": 4,
+   "map": 158,
+   "goal": 120000,
+   "face": 56
+  },
+  {
+   "id": "w4b5",
+   "name": "Biggole Wurm",
+   "world": 4,
+   "map": 159,
+   "goal": 150000,
+   "face": 57
+  },
+  {
+   "id": "w4c1",
+   "name": "Clammie",
+   "world": 4,
+   "map": 160,
+   "goal": 190000,
+   "face": 58
+  },
+  {
+   "id": "w4c2",
+   "name": "Octodar",
+   "world": 4,
+   "map": 161,
+   "goal": 250000,
+   "face": 59
+  },
+  {
+   "id": "w4c3",
+   "name": "Flombeige",
+   "world": 4,
+   "map": 162,
+   "goal": 300000,
+   "face": 60
+  },
+  {
+   "id": "w4c4",
+   "name": "Stilted Seeker",
+   "world": 4,
+   "map": 163,
+   "goal": 350000,
+   "face": 61
+  },
+  {
+   "id": "w5a1",
+   "name": "Suggma",
+   "world": 5,
+   "map": 201,
+   "goal": 15000,
+   "face": 62
+  },
+  {
+   "id": "w5a2",
+   "name": "Maccie",
+   "world": 5,
+   "map": 202,
+   "goal": 25000,
+   "face": 63
+  },
+  {
+   "id": "w5a3",
+   "name": "Mister Brightside",
+   "world": 5,
+   "map": 203,
+   "goal": 40000,
+   "face": 64
+  },
+  {
+   "id": "w5a4",
+   "name": "Cheese Nub",
+   "world": 5,
+   "map": 204,
+   "goal": 50000,
+   "face": 65
+  },
+  {
+   "id": "w5a5",
+   "name": "Stiltmole",
+   "world": 5,
+   "map": 205,
+   "goal": 75000,
+   "face": 66
+  },
+  {
+   "id": "w5b1",
+   "name": "Molti",
+   "world": 5,
+   "map": 206,
+   "goal": 100000,
+   "face": 67
+  },
+  {
+   "id": "w5b2",
+   "name": "Purgatory Stalker",
+   "world": 5,
+   "map": 207,
+   "goal": 200000,
+   "face": 68
+  },
+  {
+   "id": "w5b3",
+   "name": "Citringe",
+   "world": 5,
+   "map": 208,
+   "goal": 300000,
+   "face": 69
+  },
+  {
+   "id": "w5b4",
+   "name": "Lampar",
+   "world": 5,
+   "map": 209,
+   "goal": 450000,
+   "face": 70
+  },
+  {
+   "id": "w5b5",
+   "name": "Fire Spirit",
+   "world": 5,
+   "map": 210,
+   "goal": 600000,
+   "face": 71
+  },
+  {
+   "id": "w5b6",
+   "name": "Biggole Mole",
+   "world": 5,
+   "map": 211,
+   "goal": 1000000,
+   "face": 72
+  },
+  {
+   "id": "w5c1",
+   "name": "Crawler",
+   "world": 5,
+   "map": 212,
+   "goal": 3000000,
+   "face": 73
+  },
+  {
+   "id": "w5c2",
+   "name": "Tremor Wurm",
+   "world": 5,
+   "map": 213,
+   "goal": 60000,
+   "face": 74
+  },
+  {
+   "id": "w6a1",
+   "name": "Sprout Spirit",
+   "world": 6,
+   "map": 251,
+   "goal": 30000,
+   "face": 76
+  },
+  {
+   "id": "w6a2",
+   "name": "Ricecake",
+   "world": 6,
+   "map": 252,
+   "goal": 50000,
+   "face": 77
+  },
+  {
+   "id": "w6a3",
+   "name": "River Spirit",
+   "world": 6,
+   "map": 253,
+   "goal": 100000,
+   "face": 78
+  },
+  {
+   "id": "w6a4",
+   "name": "Baby Troll",
+   "world": 6,
+   "map": 254,
+   "goal": 250000,
+   "face": 79
+  },
+  {
+   "id": "w6a5",
+   "name": "Woodlin Spirit",
+   "world": 6,
+   "map": 255,
+   "goal": 400000,
+   "face": 80
+  },
+  {
+   "id": "w6b1",
+   "name": "Bamboo Spirit",
+   "world": 6,
+   "map": 256,
+   "goal": 1100000,
+   "face": 81
+  },
+  {
+   "id": "w6b2",
+   "name": "Lantern Spirit",
+   "world": 6,
+   "map": 257,
+   "goal": 3200000,
+   "face": 82
+  },
+  {
+   "id": "w6b3",
+   "name": "Mama Troll",
+   "world": 6,
+   "map": 258,
+   "goal": 8000000,
+   "face": 83
+  },
+  {
+   "id": "w6b4",
+   "name": "Leek Spirit",
+   "world": 6,
+   "map": 259,
+   "goal": 12000000,
+   "face": 84
+  },
+  {
+   "id": "w6c1",
+   "name": "Ceramic Spirit",
+   "world": 6,
+   "map": 260,
+   "goal": 25000000,
+   "face": 85
+  },
+  {
+   "id": "w6c2",
+   "name": "Skydoggie Spirit",
+   "world": 6,
+   "map": 261,
+   "goal": 70000000,
+   "face": 86
+  },
+  {
+   "id": "w6d1",
+   "name": "Royal Egg",
+   "world": 6,
+   "map": 262,
+   "goal": 100000000,
+   "face": 87
+  },
+  {
+   "id": "w6d2",
+   "name": "Minichief Spirit",
+   "world": 6,
+   "map": 263,
+   "goal": 150000000,
+   "face": 88
+  },
+  {
+   "id": "w6d3",
+   "name": "Samurai Guardian",
+   "world": 6,
+   "map": 264,
+   "goal": 100,
+   "face": 89
+  },
+  {
+   "id": "w7a1",
+   "name": "Equinox Broadbass",
+   "world": 7,
+   "map": 301,
+   "goal": 100000,
+   "face": 92
+  },
+  {
+   "id": "w7a2",
+   "name": "Doodlefish",
+   "world": 7,
+   "map": 302,
+   "goal": 250000,
+   "face": 93
+  },
+  {
+   "id": "w7a3",
+   "name": "Eamsy Earl",
+   "world": 7,
+   "map": 303,
+   "goal": 10000000,
+   "face": 94
+  },
+  {
+   "id": "w7a4",
+   "name": "Shellslug",
+   "world": 7,
+   "map": 304,
+   "goal": 5000000,
+   "face": 95
+  },
+  {
+   "id": "w7a5",
+   "name": "Balloonfish",
+   "world": 7,
+   "map": 305,
+   "goal": 20000000,
+   "face": 96
+  },
+  {
+   "id": "w7a6",
+   "name": "Noble Clam",
+   "world": 7,
+   "map": 306,
+   "goal": 0,
+   "face": 97
+  },
+  {
+   "id": "w7a7",
+   "name": "Litterfish",
+   "world": 7,
+   "map": 307,
+   "goal": 250000000,
+   "face": 98
+  },
+  {
+   "id": "w7a8",
+   "name": "Pufferblob",
+   "world": 7,
+   "map": 308,
+   "goal": 60000000,
+   "face": 99
+  },
+  {
+   "id": "w7a9",
+   "name": "Demonblub",
+   "world": 7,
+   "map": 309,
+   "goal": 0,
+   "face": 100
+  },
+  {
+   "id": "w7a10",
+   "name": "Spearfish",
+   "world": 7,
+   "map": 310,
+   "goal": 500000000,
+   "face": 101
+  },
+  {
+   "id": "w7a11",
+   "name": "Coralcave Crab",
+   "world": 7,
+   "map": 311,
+   "goal": 1000000000,
+   "face": 102
+  },
+  {
+   "id": "w7a12",
+   "name": "Coralcave Guardian",
+   "world": 7,
+   "map": 312,
+   "goal": 0,
+   "face": 103
+  },
+  {
+   "id": "w7b1",
+   "name": "Trench Fish",
+   "world": 7,
+   "map": 315,
+   "goal": 2000000,
+   "face": 104
+  },
+  {
+   "id": "w7b2",
+   "name": "Boomy Mine",
+   "world": 7,
+   "map": 316,
+   "goal": 6000000,
+   "face": 105
+  },
+  {
+   "id": "w7b3",
+   "name": "Pirate Underling",
+   "world": 7,
+   "map": 317,
+   "goal": 1000000000,
+   "face": 106
+  },
+  {
+   "id": "w7b11",
+   "name": "Pirate Deckhand",
+   "world": 7,
+   "map": 325,
+   "goal": 2000000000,
+   "face": 114
+  },
+  {
+   "id": "w7b12",
+   "name": "Dreadnaught Captain",
+   "world": 7,
+   "map": 326,
+   "goal": 0,
+   "face": 115
+  },
+  {
+   "id": "w7b4",
+   "name": "Eggroll",
+   "world": 7,
+   "map": 318,
+   "goal": 60000000,
+   "face": 107
+  },
+  {
+   "id": "w7b5",
+   "name": "Jellofish",
+   "world": 7,
+   "map": 319,
+   "goal": 125000000,
+   "face": 108
+  },
+  {
+   "id": "w7b6",
+   "name": "Kelpfish",
+   "world": 7,
+   "map": 320,
+   "goal": 250000000,
+   "face": 109
+  },
+  {
+   "id": "w7b7",
+   "name": "Mantaray",
+   "world": 7,
+   "map": 321,
+   "goal": 350000000,
+   "face": 110
+  },
+  {
+   "id": "w7b8",
+   "name": "Glowfish",
+   "world": 7,
+   "map": 322,
+   "goal": 500000000,
+   "face": 111
+  },
+  {
+   "id": "w7b9",
+   "name": "Ancientfish",
+   "world": 7,
+   "map": 323,
+   "goal": 750000000,
+   "face": 112
+  },
+  {
+   "id": "w7b10",
+   "name": "Magni Pufferfin",
+   "world": 7,
+   "map": 324,
+   "goal": 1000000000,
+   "face": 113
+  }
+ ],
+ "tome": [
+  {
+   "id": 5,
+   "name": "Account LV",
+   "info": "filler",
+   "scale": 7000,
+   "curve": 0,
+   "points": 1500,
+   "order": 0,
+   "required": 350
+  },
+  {
+   "id": 11,
+   "name": "Account Skills LV",
+   "info": "filler",
+   "scale": 18000,
+   "curve": 0,
+   "points": 1200,
+   "order": 1,
+   "required": 390
+  },
+  {
+   "id": 3,
+   "name": "Total Talent Max LV  (Tap for more info)",
+   "info": "For each talent, the tome counts the highest Max LV out of all your players.",
+   "scale": 12000,
+   "curve": 0,
+   "points": 600,
+   "order": 2,
+   "required": 430
+  },
+  {
+   "id": 65,
+   "name": "Items Found",
+   "info": "filler",
+   "scale": 1800,
+   "curve": 2,
+   "points": 1300,
+   "order": 3,
+   "required": 470
+  },
+  {
+   "id": 22,
+   "name": "Total Bubble LV",
+   "info": "filler",
+   "scale": 1000000,
+   "curve": 4,
+   "points": 1750,
+   "order": 4,
+   "required": 510
+  },
+  {
+   "id": 0,
+   "name": "Stamp Total LV",
+   "info": "Your Tome Score of # PTS is in the Top $ of all players in IdleOn! @   @ If you can reach ~ PTS, you'll be in the Top ` of all players!",
+   "scale": 10000,
+   "curve": 0,
+   "points": 1000,
+   "order": 5,
+   "required": 550
+  },
+  {
+   "id": 2,
+   "name": "Cards Total LV",
+   "info": "filler",
+   "scale": 1344,
+   "curve": 2,
+   "points": 1000,
+   "order": 6,
+   "required": 590
+  },
+  {
+   "id": 1,
+   "name": "Statue Total LV",
+   "info": "filler",
+   "scale": 2300,
+   "curve": 0,
+   "points": 600,
+   "order": 7,
+   "required": 630
+  },
+  {
+   "id": 7,
+   "name": "Total Achievements Completed",
+   "info": "filler",
+   "scale": 266,
+   "curve": 2,
+   "points": 850,
+   "order": 8,
+   "required": 670
+  },
+  {
+   "id": 4,
+   "name": "Unique Quests Completed",
+   "info": "Doing the same quest on multiple players doesn't count for this.",
+   "scale": 323,
+   "curve": 2,
+   "points": 500,
+   "order": 9,
+   "required": 710
+  },
+  {
+   "id": 6,
+   "name": "Total Tasks Completed",
+   "info": "filler",
+   "scale": 470,
+   "curve": 2,
+   "points": 470,
+   "order": 10,
+   "required": 750
+  },
+  {
+   "id": 81,
+   "name": "Vault Upgrade bonus LV",
+   "info": "filler",
+   "scale": 1200,
+   "curve": 2,
+   "points": 1200,
+   "order": 11,
+   "required": 790
+  },
+  {
+   "id": 8,
+   "name": "Most Money held in Storage",
+   "info": "filler",
+   "scale": 25,
+   "curve": 1,
+   "points": 500,
+   "order": 12,
+   "required": 830
+  },
+  {
+   "id": 9,
+   "name": "Most Spore Caps held in Inventory at once",
+   "info": "filler",
+   "scale": 9,
+   "curve": 1,
+   "points": 200,
+   "order": 13,
+   "required": 870
+  },
+  {
+   "id": 53,
+   "name": "Total Colosseum Score",
+   "info": "filler",
+   "scale": 10,
+   "curve": 1,
+   "points": 200,
+   "order": 14,
+   "required": 910
+  },
+  {
+   "id": 10,
+   "name": "Trophies Found",
+   "info": "filler",
+   "scale": 22,
+   "curve": 2,
+   "points": 700,
+   "order": 15,
+   "required": 950
+  },
+  {
+   "id": 107,
+   "name": "Nametags Found",
+   "info": "This only counts the amount of unique nametags you found... but don't throw away your duplicate nametags! You'll need them for The Gallery in World 7!",
+   "scale": 20,
+   "curve": 2,
+   "points": 700,
+   "order": 16,
+   "required": 990
+  },
+  {
+   "id": 109,
+   "name": "Premium Hats Found",
+   "info": "This metric is based on the total hats you've deposited to the Hat Rack in World 3!",
+   "scale": 75,
+   "curve": 2,
+   "points": 700,
+   "order": 17,
+   "required": 1030
+  },
+  {
+   "id": 12,
+   "name": "Best Spiketrap Surprise round",
+   "info": "filler",
+   "scale": 13,
+   "curve": 2,
+   "points": 100,
+   "order": 18,
+   "required": 1070
+  },
+  {
+   "id": 113,
+   "name": "Tournaments Registrations",
+   "info": "This metric tracks how many days you've registered for a Tournament! It currently caps at 365, so you aren't permanently behind if you miss a day!",
+   "scale": 365,
+   "curve": 2,
+   "points": 365,
+   "order": 19,
+   "required": 1110
+  },
+  {
+   "id": 106,
+   "name": "Lava Dev Streams watched",
+   "info": "To get +1 Stream Watched, you need to tune in at Twitch.tv/ Lava贫Flame2 and keep an eye out for when I enable +1 TOME mode! It'll happen multiple times per stream.",
+   "scale": 20,
+   "curve": 2,
+   "points": 250,
+   "order": 20,
+   "required": 1150
+  },
+  {
+   "id": 75,
+   "name": "Total Minigame Highscore",
+   "info": "This is Choppin game, Mining Cart game, Fishing game, Catching Hoops game, and Trapping game",
+   "scale": 450,
+   "curve": 2,
+   "points": 100,
+   "order": 21,
+   "required": 1190
+  },
+  {
+   "id": 13,
+   "name": "Total AFK Hours claimed",
+   "info": "filler",
+   "scale": 2000000,
+   "curve": 0,
+   "points": 350,
+   "order": 22,
+   "required": 1230
+  },
+  {
+   "id": 14,
+   "name": "DPS Record on Shimmer Island",
+   "info": "filler",
+   "scale": 20,
+   "curve": 1,
+   "points": 350,
+   "order": 23,
+   "required": 1270
+  },
+  {
+   "id": 80,
+   "name": "Total Arcade Gold Ball Shop Upgrade LV",
+   "info": "filler",
+   "scale": 6800,
+   "curve": 2,
+   "points": 1200,
+   "order": 24,
+   "required": 1310
+  },
+  {
+   "id": 79,
+   "name": "Most Balls earned from LBoFaF",
+   "info": "LBoFaF means Lava's Ballpit of Fire and Fury, the bonus round in Arcade",
+   "scale": 1000,
+   "curve": 0,
+   "points": 150,
+   "order": 25,
+   "required": 1350
+  },
+  {
+   "id": 25,
+   "name": "Jackpots Hit in Arcade",
+   "info": "filler",
+   "scale": 4,
+   "curve": 2,
+   "points": 80,
+   "order": 26,
+   "required": 1390
+  },
+  {
+   "id": 15,
+   "name": "Star Talent Points Owned",
+   "info": "filler",
+   "scale": 2500,
+   "curve": 0,
+   "points": 200,
+   "order": 27,
+   "required": 1430
+  },
+  {
+   "id": 16,
+   "name": "Average kills for a Crystal Spawn",
+   "info": "This tracks your Crystal Mob spawn chance! While this is capped at 1 in 10, you get BONUS Exp and Drops if your Crystal Spawn is better! For example, if your average kills is 1 in 5, you're getting 2x Exp and Drops from Crystals!",
+   "scale": 30,
+   "curve": 3,
+   "points": 350,
+   "order": 28,
+   "required": 1470
+  },
+  {
+   "id": 17,
+   "name": "Dungeon Rank",
+   "info": "filler",
+   "scale": 30,
+   "curve": 0,
+   "points": 250,
+   "order": 29,
+   "required": 1510
+  },
+  {
+   "id": 18,
+   "name": "Highest Drop Rate Multi",
+   "info": "filler",
+   "scale": 40,
+   "curve": 0,
+   "points": 350,
+   "order": 30,
+   "required": 1550
+  },
+  {
+   "id": 19,
+   "name": "Constellations Completed",
+   "info": "filler",
+   "scale": 49,
+   "curve": 2,
+   "points": 300,
+   "order": 31,
+   "required": 1590
+  },
+  {
+   "id": 21,
+   "name": "Unique Obols Found",
+   "info": "filler",
+   "scale": 107,
+   "curve": 2,
+   "points": 250,
+   "order": 32,
+   "required": 1630
+  },
+  {
+   "id": 23,
+   "name": "Total Vial LV",
+   "info": "filler",
+   "scale": 962,
+   "curve": 2,
+   "points": 600,
+   "order": 33,
+   "required": 1670
+  },
+  {
+   "id": 24,
+   "name": "Total Sigil LV",
+   "info": "filler",
+   "scale": 120,
+   "curve": 2,
+   "points": 500,
+   "order": 34,
+   "required": 1710
+  },
+  {
+   "id": 26,
+   "name": "Post Office PO Boxes Earned",
+   "info": "filler",
+   "scale": 20000,
+   "curve": 0,
+   "points": 300,
+   "order": 35,
+   "required": 1750
+  },
+  {
+   "id": 27,
+   "name": "Highest Killroy Score on a Warrior",
+   "info": "filler",
+   "scale": 3000,
+   "curve": 0,
+   "points": 200,
+   "order": 36,
+   "required": 1795
+  },
+  {
+   "id": 28,
+   "name": "Highest Killroy Score on an Archer",
+   "info": "filler",
+   "scale": 3000,
+   "curve": 0,
+   "points": 200,
+   "order": 37,
+   "required": 1840
+  },
+  {
+   "id": 29,
+   "name": "Highest Killroy Score on a Mage",
+   "info": "filler",
+   "scale": 3000,
+   "curve": 0,
+   "points": 200,
+   "order": 38,
+   "required": 1885
+  },
+  {
+   "id": 85,
+   "name": "Megafeathers Earned from Orion",
+   "info": "filler",
+   "scale": 12,
+   "curve": 0,
+   "points": 250,
+   "order": 39,
+   "required": 1930
+  },
+  {
+   "id": 86,
+   "name": "Megafish Earned from Poppy",
+   "info": "filler",
+   "scale": 12,
+   "curve": 0,
+   "points": 250,
+   "order": 40,
+   "required": 1975
+  },
+  {
+   "id": 108,
+   "name": "Megaflesh Earned from Bubba",
+   "info": "filler",
+   "scale": 12,
+   "curve": 0,
+   "points": 250,
+   "order": 41,
+   "required": 2020
+  },
+  {
+   "id": 30,
+   "name": "Fastest Time to kill Chaotic Efaunt (in Seconds)",
+   "info": "filler",
+   "scale": 10,
+   "curve": 3,
+   "points": 200,
+   "order": 42,
+   "required": 2065
+  },
+  {
+   "id": 31,
+   "name": "Largest Oak Log Printer Sample",
+   "info": "filler",
+   "scale": 9,
+   "curve": 1,
+   "points": 400,
+   "order": 43,
+   "required": 2110
+  },
+  {
+   "id": 32,
+   "name": "Largest Copper Ore Printer Sample",
+   "info": "filler",
+   "scale": 9,
+   "curve": 1,
+   "points": 400,
+   "order": 44,
+   "required": 2155
+  },
+  {
+   "id": 33,
+   "name": "Largest Spore Cap Printer Sample",
+   "info": "filler",
+   "scale": 9,
+   "curve": 1,
+   "points": 300,
+   "order": 45,
+   "required": 2200
+  },
+  {
+   "id": 34,
+   "name": "Largest Goldfish Printer Sample",
+   "info": "filler",
+   "scale": 9,
+   "curve": 1,
+   "points": 300,
+   "order": 46,
+   "required": 2245
+  },
+  {
+   "id": 35,
+   "name": "Largest Fly Printer Sample",
+   "info": "filler",
+   "scale": 9,
+   "curve": 1,
+   "points": 300,
+   "order": 47,
+   "required": 2290
+  },
+  {
+   "id": 37,
+   "name": "Total Best Wave in Worship",
+   "info": "filler",
+   "scale": 1000,
+   "curve": 0,
+   "points": 300,
+   "order": 48,
+   "required": 2335
+  },
+  {
+   "id": 36,
+   "name": "Best Non Duplicate Goblin Gorefest Wave",
+   "info": "Non Duplicate means you can only place 1 of each Wizard Type, 2 or more invalidates the attempt.",
+   "scale": 120,
+   "curve": 0,
+   "points": 200,
+   "order": 49,
+   "required": 2380
+  },
+  {
+   "id": 76,
+   "name": "Total Prayer Upgrade LV",
+   "info": "filler",
+   "scale": 673,
+   "curve": 2,
+   "points": 200,
+   "order": 50,
+   "required": 2425
+  },
+  {
+   "id": 38,
+   "name": "Total Digits of all Deathnote Kills",
+   "info": "For example, 1,520 kills would be 4 digits, and this is for all monster types.",
+   "scale": 700,
+   "curve": 0,
+   "points": 600,
+   "order": 51,
+   "required": 2470
+  },
+  {
+   "id": 54,
+   "name": "Most Giants Killed in a Single Week",
+   "info": "filler",
+   "scale": 25,
+   "curve": 0,
+   "points": 250,
+   "order": 52,
+   "required": 2515
+  },
+  {
+   "id": 40,
+   "name": "Total Refinery Rank",
+   "info": "filler",
+   "scale": 120,
+   "curve": 0,
+   "points": 450,
+   "order": 53,
+   "required": 2560
+  },
+  {
+   "id": 41,
+   "name": "Total Atom Upgrade LV",
+   "info": "filler",
+   "scale": 150,
+   "curve": 0,
+   "points": 400,
+   "order": 54,
+   "required": 2605
+  },
+  {
+   "id": 42,
+   "name": "Total Construct Buildings LV",
+   "info": "filler",
+   "scale": 4000,
+   "curve": 0,
+   "points": 900,
+   "order": 55,
+   "required": 2650
+  },
+  {
+   "id": 39,
+   "name": "Equinox Clouds Completed",
+   "info": "filler",
+   "scale": 31,
+   "curve": 2,
+   "points": 750,
+   "order": 56,
+   "required": 2695
+  },
+  {
+   "id": 44,
+   "name": "Most Greenstacks in Storage",
+   "info": "Greenstack is when you have 10,000,000 or more of a single item in your Storage Chest.",
+   "scale": 150,
+   "curve": 0,
+   "points": 600,
+   "order": 57,
+   "required": 2740
+  },
+  {
+   "id": 50,
+   "name": "Total Cooking Meals LV",
+   "info": "filler",
+   "scale": 5400,
+   "curve": 0,
+   "points": 750,
+   "order": 58,
+   "required": 2785
+  },
+  {
+   "id": 48,
+   "name": "Total Kitchen Upgrade LV",
+   "info": "filler",
+   "scale": 8000,
+   "curve": 0,
+   "points": 200,
+   "order": 59,
+   "required": 2830
+  },
+  {
+   "id": 46,
+   "name": "Highest Power Mob",
+   "info": "filler",
+   "scale": 5,
+   "curve": 1,
+   "points": 150,
+   "order": 60,
+   "required": 2875
+  },
+  {
+   "id": 47,
+   "name": "Fastest Time reaching Round 100 Arena (in Seconds)",
+   "info": "filler",
+   "scale": 50,
+   "curve": 3,
+   "points": 180,
+   "order": 61,
+   "required": 2930
+  },
+  {
+   "id": 49,
+   "name": "Total Shiny Mob LV",
+   "info": "filler",
+   "scale": 750,
+   "curve": 0,
+   "points": 250,
+   "order": 62,
+   "required": 2985
+  },
+  {
+   "id": 51,
+   "name": "Total Mob Breedability LV",
+   "info": "filler",
+   "scale": 500,
+   "curve": 2,
+   "points": 200,
+   "order": 63,
+   "required": 3040
+  },
+  {
+   "id": 52,
+   "name": "Total Lab Chips Owned",
+   "info": "filler",
+   "scale": 100,
+   "curve": 0,
+   "points": 150,
+   "order": 64,
+   "required": 3095
+  },
+  {
+   "id": 45,
+   "name": "Rift Levels Completed",
+   "info": "filler",
+   "scale": 49,
+   "curve": 2,
+   "points": 500,
+   "order": 65,
+   "required": 3150
+  },
+  {
+   "id": 55,
+   "name": "Total Onyx Statues",
+   "info": "filler",
+   "scale": 28,
+   "curve": 2,
+   "points": 450,
+   "order": 66,
+   "required": 3205
+  },
+  {
+   "id": 60,
+   "name": "Total Artifacts Found",
+   "info": "Rarer versions of an artifact count for more, so an Ancient Form Artifact counts as +2, Eldritch Form counts as +3, and so on...",
+   "scale": 185,
+   "curve": 2,
+   "points": 1000,
+   "order": 67,
+   "required": 3260
+  },
+  {
+   "id": 57,
+   "name": "Total Boat Upgrade LV",
+   "info": "filler",
+   "scale": 10000,
+   "curve": 0,
+   "points": 200,
+   "order": 68,
+   "required": 3315
+  },
+  {
+   "id": 61,
+   "name": "Gold Bar Sailing Treasure Owned",
+   "info": "filler",
+   "scale": 14,
+   "curve": 1,
+   "points": 200,
+   "order": 69,
+   "required": 3370
+  },
+  {
+   "id": 62,
+   "name": "Highest Captain LV",
+   "info": "filler",
+   "scale": 25,
+   "curve": 0,
+   "points": 150,
+   "order": 70,
+   "required": 3425
+  },
+  {
+   "id": 66,
+   "name": "Most Gaming Bits Owned",
+   "info": "filler",
+   "scale": 80,
+   "curve": 1,
+   "points": 400,
+   "order": 71,
+   "required": 3480
+  },
+  {
+   "id": 59,
+   "name": "Total Gaming Plants Evolved",
+   "info": "filler",
+   "scale": 100000,
+   "curve": 0,
+   "points": 200,
+   "order": 72,
+   "required": 3535
+  },
+  {
+   "id": 64,
+   "name": "Best Gold Nugget",
+   "info": "filler",
+   "scale": 9,
+   "curve": 1,
+   "points": 200,
+   "order": 73,
+   "required": 3590
+  },
+  {
+   "id": 63,
+   "name": "Highest Immortal Snail LV",
+   "info": "filler",
+   "scale": 50,
+   "curve": 2,
+   "points": 300,
+   "order": 74,
+   "required": 3645
+  },
+  {
+   "id": 111,
+   "name": "Rat King Crowns Reclaimed",
+   "info": "The Rat King is one of the last Import Items you buy in Gaming, and he unlocks the ROYALE sprout mutation, which, when harvested, has a chance to reclaim Crowns!",
+   "scale": 100,
+   "curve": 2,
+   "points": 400,
+   "order": 75,
+   "required": 3700
+  },
+  {
+   "id": 58,
+   "name": "God Rank in Divinity",
+   "info": "filler",
+   "scale": 10,
+   "curve": 0,
+   "points": 200,
+   "order": 76,
+   "required": 3755
+  },
+  {
+   "id": 56,
+   "name": "Fastest Time to Kill 200 Tremor Wurms (in Seconds)",
+   "info": "filler",
+   "scale": 30,
+   "curve": 3,
+   "points": 150,
+   "order": 77,
+   "required": 3810
+  },
+  {
+   "id": 93,
+   "name": "Total Opals Found",
+   "info": "filler",
+   "scale": 500,
+   "curve": 0,
+   "points": 400,
+   "order": 78,
+   "required": 3865
+  },
+  {
+   "id": 84,
+   "name": "Total LV of Cavern Villagers",
+   "info": "filler",
+   "scale": 200,
+   "curve": 0,
+   "points": 350,
+   "order": 79,
+   "required": 3920
+  },
+  {
+   "id": 83,
+   "name": "Total Digits of all Cavern Resources",
+   "info": "For example, if you had 1273 gravel and 422 gold dust, thats 7 Digits. If you then got 23 quaver notes from harp, thats another 2 digits, making your total 9 Digits.",
+   "scale": 500,
+   "curve": 0,
+   "points": 750,
+   "order": 80,
+   "required": 3975
+  },
+  {
+   "id": 92,
+   "name": "Total Resource Layers Destroyed",
+   "info": "Destroying Layers includes the following caverns... Motherlode, Eternal Hive, and Evertree Cavern, with more added later!",
+   "scale": 150,
+   "curve": 0,
+   "points": 350,
+   "order": 81,
+   "required": 4040
+  },
+  {
+   "id": 91,
+   "name": "Best Dawg Den score",
+   "info": "The Dawg Den is the 3rd Cavern in The Hole. The Hole is found in World 5.",
+   "scale": 7,
+   "curve": 1,
+   "points": 250,
+   "order": 82,
+   "required": 4105
+  },
+  {
+   "id": 87,
+   "name": "Best Bravery Monument Round",
+   "info": "Bravery Monument is the 4th Cavern in The Hole. The Hole is found in World 5.",
+   "scale": 50,
+   "curve": 0,
+   "points": 250,
+   "order": 83,
+   "required": 4170
+  },
+  {
+   "id": 88,
+   "name": "Best Justice Monument Round",
+   "info": "Justice Monument is the 10th Cavern in The Hole. 'Best Round' here means your highest Court Case reached in a run.",
+   "scale": 200,
+   "curve": 0,
+   "points": 250,
+   "order": 84,
+   "required": 4235
+  },
+  {
+   "id": 89,
+   "name": "Best Wisdom Monument Round",
+   "info": "Wisdom Monument is the 13th Cavern in The Hole.",
+   "scale": 18,
+   "curve": 2,
+   "points": 250,
+   "order": 85,
+   "required": 4300
+  },
+  {
+   "id": 82,
+   "name": "Total Gambit Time (in Seconds)",
+   "info": "Gambit is the 14th Cavern in The Hole.",
+   "scale": 3600,
+   "curve": 0,
+   "points": 400,
+   "order": 86,
+   "required": 4365
+  },
+  {
+   "id": 94,
+   "name": "Best Pure Memory Round Reached",
+   "info": "Yea nah, I aint snitchin'. This is a SECRET mode.",
+   "scale": 13,
+   "curve": 2,
+   "points": 50,
+   "order": 87,
+   "required": 4430
+  },
+  {
+   "id": 68,
+   "name": "Total Crops Discovered",
+   "info": "filler",
+   "scale": 120,
+   "curve": 2,
+   "points": 350,
+   "order": 88,
+   "required": 4495
+  },
+  {
+   "id": 69,
+   "name": "Total Golden Food Beanstacks",
+   "info": "Supersized Gold Food Beanstacks count as 2 Beanstacks!",
+   "scale": 30,
+   "curve": 2,
+   "points": 400,
+   "order": 89,
+   "required": 4560
+  },
+  {
+   "id": 67,
+   "name": "Highest Crop OG",
+   "info": "filler",
+   "scale": 6,
+   "curve": 1,
+   "points": 200,
+   "order": 90,
+   "required": 4625
+  },
+  {
+   "id": 77,
+   "name": "Total Land Rank",
+   "info": "Land Ranks are from the Farming skill, in World 6. Unlocked from the Night Market!",
+   "scale": 5000,
+   "curve": 0,
+   "points": 200,
+   "order": 91,
+   "required": 4690
+  },
+  {
+   "id": 78,
+   "name": "Largest Magic Bean Trade",
+   "info": "filler",
+   "scale": 1000,
+   "curve": 0,
+   "points": 200,
+   "order": 92,
+   "required": 4755
+  },
+  {
+   "id": 112,
+   "name": "Farming Stickers Found",
+   "info": "You need to unlock the Sticker Depot from Research in World 7, and grow some Megacrops to find Stickers!",
+   "scale": 150,
+   "curve": 0,
+   "points": 300,
+   "order": 93,
+   "required": 4820
+  },
+  {
+   "id": 72,
+   "name": "Ninja Floors Unlocked",
+   "info": "filler",
+   "scale": 12,
+   "curve": 2,
+   "points": 250,
+   "order": 94,
+   "required": 4885
+  },
+  {
+   "id": 74,
+   "name": "Jade Emporium Upgrades Purchased",
+   "info": "filler",
+   "scale": 50,
+   "curve": 2,
+   "points": 700,
+   "order": 95,
+   "required": 4950
+  },
+  {
+   "id": 99,
+   "name": "Total Ninja Knowledge Upgrades LV",
+   "info": "Ninja Knowledge is the upgrade tree accessed within Sneaking. This includes mini knowledge upgrades, but you'll unlock those later...",
+   "scale": 5000,
+   "curve": 0,
+   "points": 500,
+   "order": 96,
+   "required": 5015
+  },
+  {
+   "id": 71,
+   "name": "Total Career Summoning Wins",
+   "info": "Rack up those wins! Endless Summoning wins count for this too, of course!",
+   "scale": 160,
+   "curve": 0,
+   "points": 500,
+   "order": 97,
+   "required": 5080
+  },
+  {
+   "id": 70,
+   "name": "Total Summoning Upgrades LV",
+   "info": "filler",
+   "scale": 10000,
+   "curve": 0,
+   "points": 200,
+   "order": 98,
+   "required": 5145
+  },
+  {
+   "id": 73,
+   "name": "Familiars Owned in Summoning",
+   "info": "Measured in terms of Grey Slime, so a Vrumbi would count as 3, Bloomy as 12, and so on.",
+   "scale": 600,
+   "curve": 0,
+   "points": 150,
+   "order": 99,
+   "required": 5210
+  },
+  {
+   "id": 96,
+   "name": "Total Summoning Boss Stone victories",
+   "info": "This is the TOTAL wins you have against all Summoning Bosses combined. These are the bossfights from the stones, like the one next to Tribal Shaman NPC!",
+   "scale": 28,
+   "curve": 0,
+   "points": 300,
+   "order": 100,
+   "required": 5275
+  },
+  {
+   "id": 20,
+   "name": "Most DMG Dealt to Gravestone in a Weekly Battle",
+   "info": "Gravestone appears when you defeat all weekly bosses. This is the negative number shown after.",
+   "scale": 300000,
+   "curve": 0,
+   "points": 200,
+   "order": 101,
+   "required": 5355
+  },
+  {
+   "id": 43,
+   "name": "Most Tottoise in Storage",
+   "info": "Tottoise is the 11th Shiny Critter unlocked from the Jade Emporium in World 6",
+   "scale": 5,
+   "curve": 1,
+   "points": 150,
+   "order": 102,
+   "required": 5435
+  },
+  {
+   "id": 90,
+   "name": "Best Deathbringer Max Damage in Wraith Mode",
+   "info": "Deathbringer is the Blood Berserker's Master Class, given by Masterius NPC in World 6. You need to open your grimoire to register damage.",
+   "scale": 10,
+   "curve": 1,
+   "points": 400,
+   "order": 103,
+   "required": 5515
+  },
+  {
+   "id": 100,
+   "name": "Best Windwalker Max Damage in Tempest Mode",
+   "info": "Windwalker is the Beast Masters's Master Class, given by Masterius NPC in World 6. You need to open your Compass to register damage.",
+   "scale": 10,
+   "curve": 1,
+   "points": 400,
+   "order": 104,
+   "required": 5595
+  },
+  {
+   "id": 101,
+   "name": "Best Arcane Cultist Max Damage in Arcanist Mode",
+   "info": "Arcane Cultist is the Bubonic Conjuror's Master Class, given by Masterius NPC in World 6. You need to open your Tesseract to register damage.",
+   "scale": 10,
+   "curve": 1,
+   "points": 400,
+   "order": 105,
+   "required": 5675
+  },
+  {
+   "id": 118,
+   "name": "Total Royal Statue LV",
+   "info": "filler",
+   "scale": 100,
+   "curve": 0,
+   "points": 600,
+   "order": 106,
+   "required": 5755
+  },
+  {
+   "id": 119,
+   "name": "Royal Guardian Outposts Built",
+   "info": "filler",
+   "scale": 65,
+   "curve": 2,
+   "points": 650,
+   "order": 107,
+   "required": 5835
+  },
+  {
+   "id": 120,
+   "name": "Total Resource Grade",
+   "info": "Resource Grade refers to the Royal Guardian resource system, where you increase each resource node's Grade by collecting all its resources.",
+   "scale": 1000,
+   "curve": 0,
+   "points": 600,
+   "order": 108,
+   "required": 5915
+  },
+  {
+   "id": 95,
+   "name": "Spirited Valley Emperor Boss Kills",
+   "info": "This counts your current Showdown for the Emperor boss in World 6, not the total amount of kills.",
+   "scale": 100,
+   "curve": 2,
+   "points": 400,
+   "order": 109,
+   "required": 5995
+  },
+  {
+   "id": 97,
+   "name": "Total Coral Reef upgrades",
+   "info": "The Coral Reef is a feature in World 7 town, unlocked by rescuing Humble Hugh's missing Fishies!",
+   "scale": 37,
+   "curve": 2,
+   "points": 400,
+   "order": 110,
+   "required": 6075
+  },
+  {
+   "id": 103,
+   "name": "Total Spelunk Shop Upgrades LV",
+   "info": "filler",
+   "scale": 2000,
+   "curve": 0,
+   "points": 500,
+   "order": 111,
+   "required": 6155
+  },
+  {
+   "id": 104,
+   "name": "Total Spelunk Discoveries made",
+   "info": "A Discovery is when you destroy a rock for the first time in a cave. It's basically how many unique 'things' you've encountered while spelunking!",
+   "scale": 90,
+   "curve": 2,
+   "points": 300,
+   "order": 112,
+   "required": 6235
+  },
+  {
+   "id": 98,
+   "name": "Deepest Depth reached in a single Delve",
+   "info": "This is for the Spelunking skill, it's just the deepest you've gone in a single attempt.",
+   "scale": 100,
+   "curve": 0,
+   "points": 300,
+   "order": 113,
+   "required": 6315
+  },
+  {
+   "id": 102,
+   "name": "Biggest Haul in a single Delve",
+   "info": "This is for the Spelunking skill, it's just the most amount of Amber you've gotten in a single attempt.",
+   "scale": 25,
+   "curve": 1,
+   "points": 300,
+   "order": 114,
+   "required": 6395
+  },
+  {
+   "id": 105,
+   "name": "Highest leveled Spelunker",
+   "info": "In other words, this is the Spelunking LV of the highest leveled spelunker in your account.",
+   "scale": 200,
+   "curve": 0,
+   "points": 200,
+   "order": 115,
+   "required": 6475
+  },
+  {
+   "id": 110,
+   "name": "Minehead Opponents Defeated",
+   "info": "Haven't heard of Mr Minehead's Depth Charge game yet? It's great, you'll find it deep in World 7!",
+   "scale": 40,
+   "curve": 2,
+   "points": 600,
+   "order": 116,
+   "required": 6555
+  },
+  {
+   "id": 114,
+   "name": "Total Research Grid Upgrades",
+   "info": "Research is a World 7 skill, you need to progress past the Ballonfish Map to unlock it!",
+   "scale": 109,
+   "curve": 2,
+   "points": 750,
+   "order": 117,
+   "required": 6635
+  },
+  {
+   "id": 115,
+   "name": "Total Glimbo Trades",
+   "info": "Glimbo can be found deep in World 7, he increases your Upgrade Vault max LV's in exchange for valuable items!",
+   "scale": 1500,
+   "curve": 0,
+   "points": 400,
+   "order": 118,
+   "required": 6715
+  },
+  {
+   "id": 116,
+   "name": "Unique Sushi Created",
+   "info": "Basically, the highest Tier of Sushi you've created over at the Sushi Station in World 7!",
+   "scale": 64,
+   "curve": 2,
+   "points": 800,
+   "order": 119,
+   "required": 6795
+  },
+  {
+   "id": 117,
+   "name": "Button Presses",
+   "info": "This is referring to THE BUTTON, found in the Mantaray map in World 7! This map is the 12th map away from town, to give you an idea of where this map is.",
+   "scale": 300,
+   "curve": 0,
+   "points": 500,
+   "order": 120,
+   "required": 6875
+  },
+  {
+   "id": 121,
+   "name": "Successful Jelly Operations",
+   "info": "This is the number of obstructions you've defeated at the Jelly Operator research game in World 7!",
+   "scale": 72,
+   "curve": 2,
+   "points": 800,
+   "order": 121,
+   "required": 6955
+  },
+  {
+   "id": 122,
+   "name": "Luminous Menagerie Rank",
+   "info": "The Luminous Menagerie is a mastery mechanic found in the 15th map away from town in World 7!",
+   "scale": 50,
+   "curve": 2,
+   "points": 1200,
+   "order": 122,
+   "required": 7035
+  },
+  {
+   "id": 123,
+   "name": "Total Menagerie Boosts Upg LV",
+   "info": "This is the total number of purple BOOSTS upgrades you've bought!",
+   "scale": 700,
+   "curve": 0,
+   "points": 750,
+   "order": 123,
+   "required": 7115
+  }
+ ]
+}

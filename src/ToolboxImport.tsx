@@ -3,6 +3,7 @@ import type { Entry, Progress } from './schema';
 import { importToolbox, type ImportPreview } from './toolbox-import';
 import { Icon } from './icons';
 import { matchesAccount, sharedSnapshot, type SharedName } from './shared-profiles';
+import { readClipboardImport } from './clipboard-import';
 
 export function ToolboxImport({progress,entries,apply,account}:{progress:Progress;entries:Entry[];apply:(p:Progress)=>Promise<boolean>;account:SharedName}){
  const [json,setJson]=useState(''),[preview,setPreview]=useState<ImportPreview|null>(null);
@@ -29,19 +30,11 @@ export function ToolboxImport({progress,entries,apply,account}:{progress:Progres
  const importClipboard=async()=>{
   setPreview(null);setSource(null);setReadingClipboard(true);
   try{
-   if(!navigator.clipboard?.readText)throw new Error('unavailable');
-   const text=await navigator.clipboard.readText();
-   if(!text.trim()){setMessage('Your clipboard is empty. Copy your Toolbox JSON first.');return;}
+   const {text,result}=await readClipboardImport(progress,entries,account);
    setJson(text);
-   let value:unknown;
-   try{value=JSON.parse(text);}
-   catch{setMessage('Clipboard does not contain valid JSON. Copy the full Toolbox export and try again.');return;}
-   let result:ImportPreview;
-   try{result=importToolbox(value,progress,entries);}
-   catch(e){setMessage(e instanceof Error?e.message:'Could not read this export.');return;}
-   await applyImport(result,value);
-  }catch{
-   setMessage('Clipboard access is unavailable. Allow clipboard access in your browser or paste the JSON below.');
+   await applyImport(result,JSON.parse(text));
+  }catch(e){
+   setMessage(e instanceof Error?e.message:'Clipboard import failed.');
   }finally{setReadingClipboard(false);}
  };
  return <><div className="pagehead"><div className="eyebrow">ACCOUNT DATA</div><h1>Toolbox import</h1><p>Import into <b>{account}</b>. Select another player tab above to change the destination.</p></div>

@@ -30,6 +30,9 @@ const occupiedFixture=occupiedInventorySlots([
 assert.deepEqual([...new Set([...occupiedFixture.keys()].map(slot=>Math.floor(slot/16)))],[0,3]);
 import { goldenFoodStacks, importGoldenFood } from '../src/import/golden-food';
 import { importCharacters } from '../src/import/characters';
+import { importWorldTrackers } from '../src/import/world-trackers';
+import { skullProgress, tomeScore, worldCatalog } from '../src/world-trackers';
+import { navigation, navigationGroups } from '../src/navigation';
 const equippedFixture=importCharacters({
  Lv0_0:[1],EquipOrder_0:[[],[],['FoodG1','FoodG2']],EquipQTY_0:[[],[],[123,456]]
 },['Tester'],[0],progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:''}),new Map(),[]);
@@ -269,4 +272,21 @@ const petCounts=emptyCollections();
 importPets({}, {companion:{l:['1,1,0,0,0','1,1,0,0,0','1,1,0,0,0','1,0,0,0,0']}},petCounts);
 assert.equal(petCounts.pets['1'],4);
 assert.equal(petCounts.petTradable['1'],3);
+const worldFixture=progressSchema.parse({version:1,characters:[],levels:{},milestones:{},checks:{},notes:''});
+const green=worldCatalog.death.find(m=>m.id==='mushG')!;
+const red=worldCatalog.death.find(m=>m.id==='mushR')!;
+const kla:unknown[]=[];kla[green.map]=[green.goal-10];kla[red.map]=[-25];
+assert.equal(importWorldTrackers({Lv0_0:[100,5,6],KLA_0:kla,StampLv:[[2,3]],CauldronInfo:[[1],[2],[3],[4],[5]],OptLacc:[...Array(196).fill(0),1,0]},[0],worldFixture),2);
+assert.equal(worldFixture.worldTrackers?.deathKills.mushG,10);
+assert.equal(worldFixture.worldTrackers?.deathKills.mushR,25);
+assert.equal(worldFixture.accountLevel,100);
+assert.equal(worldFixture.worldTrackers?.tomeQuantities['0'],5);
+assert.equal(worldFixture.worldTrackers?.tomeQuantities['22'],10);
+assert.equal(worldFixture.worldTrackers?.tomePages.second,true);
+assert.deepEqual(skullProgress(25000,false).next,{kills:100000,rank:2,remaining:75000});
+assert.equal(skullProgress(1000000001,true).rank,20);
+assert.equal(skullProgress(1000000001,false).rank,10);
+assert.equal(tomeScore({...worldCatalog.tome[0],curve:2,scale:100,points:100},50).points,50);
+assert.equal(new Set(navigationGroups.flatMap(g=>g.pages)).size,navigation.length);
+assert.equal(worldCatalog.tome.length,124);
 console.log('Data, parser, calculator, backup and planner checks passed.');

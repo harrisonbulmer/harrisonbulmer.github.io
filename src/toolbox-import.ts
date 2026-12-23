@@ -8,6 +8,7 @@ import { importStorage } from './import/storage';
 import { importGoldenFood } from './import/golden-food';
 import { list, record, normalize as norm, level, readEnvelope } from './import/values';
 import { importStampsAndStatues, importAlchemy, importAccountCollections } from './import/collections';
+import { importWorldTrackers } from './import/world-trackers';
 
 const rawItemsByName=new Map(Object.entries(index.itemNames).map(([raw,name])=>[norm(name),raw]));
 const cardsByRaw=new Map(Object.values(index.cardIndex).map(c=>[c.raw,c]));
@@ -82,11 +83,12 @@ export function importToolbox(input:unknown,current:Progress,entries:Entry[],now
  progress.systems=systems;
  const account=importAccountCollections(raw,envelope,alchemyCollections);
  progress.collections=alchemyCollections;
+ const deathNoteCount=importWorldTrackers(raw,charSlots,progress);
  if(charCount&&!names.length)warnings.push('This export has no character names. Copy the complete Toolbox support export to include them.');
  if(!account.hasPets)warnings.push(account.unrecognizedPets
   ?'Companion records were found but their format was not recognized. Existing pets were kept.'
   :'No companion data was found. Raw Game JSON usually omits pets. Use Toolbox’s Copy for Support export. Existing pets were kept.');
  else if(account.unrecognizedPets)warnings.push('Some companion records were not recognized. Review your pet collection after importing.');
- const summary=[charCount+' characters',stampCount+' stamps',statueCount+' statue levels',bubbleCount+' bubbles',vialCount+' vials',alchemy.upgrades+' alchemy upgrades',account.vault+' vault levels',account.fund+' resource fund entries',account.munchers.ranks+' muncher ranks',account.munchers.upgrades+' muncher upgrades',account.sets+' armour sets',account.pets+' pets',buildingCount+' buildings',cardCount+' cards',printCount+' active prints',(storage?.items.length||0)+' storage stacks'].filter(s=>!s.startsWith('0 '));
+ const summary=[charCount+' characters',stampCount+' stamps',statueCount+' statue levels',bubbleCount+' bubbles',vialCount+' vials',alchemy.upgrades+' alchemy upgrades',account.vault+' vault levels',account.fund+' resource fund entries',account.munchers.ranks+' muncher ranks',account.munchers.upgrades+' muncher upgrades',account.sets+' armour sets',account.pets+' pets',buildingCount+' buildings',cardCount+' cards',deathNoteCount+' Death Note entries',printCount+' active prints',(storage?.items.length||0)+' storage stacks'].filter(s=>!s.startsWith('0 '));
  return {progress,summary,warnings:[...new Set(warnings)],petStatus:{found:account.hasPets,copies:account.pets}};
 }

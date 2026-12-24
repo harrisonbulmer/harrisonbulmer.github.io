@@ -82,11 +82,12 @@ export function analyzeGathering(p:Progress,c:Character,s:GatherSkill):GatherAna
   if(!linear&&!decay)continue;
   const value=(l:number)=>l<=0?0:linear?Number(linear[1])+Number(linear[2])*l:
    Number(decay![1])*l/(Number(decay![2])+l);
-  const active=!!state.activeBubbles[c.id]?.[b.id];
-  add(b.id,b.name,'Alchemy bubble',value(level),'percent',active,'Enable if equipped or made passive for this character.');
+  const sheepieOwned=(p.collections?.pets?.['4']||0)>0;
+  const active=sheepieOwned||!!state.activeBubbles[c.id]?.[b.id];
+  add(b.id,b.name,'Alchemy bubble',value(level),'percent',active,sheepieOwned?'Counted active by the owned Sheepie pet.':'Enable if equipped or made passive for this character.');
   const next=value(level+1)-value(level);
   recommend({id:b.id,name:b.name,category:'Alchemy bubble',unit:'percent',next,projected:value(level+10)-value(level),
-   note:active?'Active on selected character':'Requires activation on selected character'});
+   note:sheepieOwned?'Active via Sheepie':active?'Active on selected character':'Requires activation on selected character'});
  }
  const loadouts=c.cardLoadouts||[];
  const selected=loadouts[Math.min(state.cardLoadouts[c.id]||0,Math.max(0,loadouts.length-1))];

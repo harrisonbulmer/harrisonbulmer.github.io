@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { analyzeGathering, formatBonus, gatheringData, gatheringSkills, gatheringSnapshotDate, hasEfficiency, skillLevel, sortRecommendations, toolboxBreakdownTotal, type BonusUnit, type GatherSkill, type GatherSort, type Recommendation } from '../gathering-engine';
 import { emptyGathering, type Progress, type GatheringProgress } from '../schema';
 import { CompactNumberField } from '../CompactNumberField';
@@ -16,12 +16,14 @@ export function GatheringPage({skill,progress,update}:Props){
  const [query,setQuery]=useState('');
  const [sort,setSort]=useState<GatherSort>('value');
  const [category,setCategory]=useState('All');
- const [recommendationSkill,setRecommendationSkill]=useState<'All'|GatherSkill>('All');
+ const [recommendationSkill,setRecommendationSkill]=useState<'All'|GatherSkill>(skill);
  const [recommendationWorld,setRecommendationWorld]=useState('All');
  const [reachableOnly,setReachableOnly]=useState(false);
  const [sourceName,setSourceName]=useState('');
  const [sourceAmount,setSourceAmount]=useState(0);
  const [sourceUnit,setSourceUnit]=useState<BonusUnit>('percent');
+ const sheepieOwned=(progress.collections?.pets?.['4']||0)>0;
+ useEffect(()=>setRecommendationSkill(skill),[skill]);
  const character=progress.characters.find(c=>c.id===characterId)||progress.characters[0];
  const data=gatheringData(skill);
  const state=progress.gathering||emptyGathering();
@@ -164,16 +166,14 @@ export function GatheringPage({skill,progress,update}:Props){
      {breakdown?.base===undefined&&<small className="efficiency-hint">Add the base value and top-level groups from Toolbox above to show the full calculation here.</small>}
      {breakdown?.base!==undefined&&<small className="efficiency-hint">Combined multiplier: ×{fmt(factorProduct)}. Each group is shown once, so enter parent totals rather than nested children.</small>}
     </div>
-    <div className="efficiency-source-heading"><div><h3>Tracked source notes</h3><small>Grouped by system · values are reference bonuses</small></div><span>{sourceGroups.reduce((n,[,items])=>n+items.length,0)} sources</span></div>
+    <div className="efficiency-source-heading"><div><h3>Tracked source notes</h3><small>Individual bonuses from each system · not shares of the total efficiency</small></div><span>{sourceGroups.reduce((n,[,items])=>n+items.length,0)} sources</span></div>
     <div className="efficiency-source-groups">{sourceGroups.map(([group,sources])=><details className="efficiency-source-group" key={group} open>
      <summary><span>{group}</span><small>{sources.length} {sources.length===1?'source':'sources'}</small></summary>
      <div className="efficiency-source-list">{sources.map(source=>{
-      const max=Math.max(1,...sources.filter(item=>item.unit===source.unit).map(item=>item.amount));
       return <div className={'efficiency-source '+(!source.active?'inactive':'')} key={source.id}>
        <div className="efficiency-source-main"><div><b>{source.name}</b><small>{source.note||source.category}</small></div>
         <strong>{formatBonus(source.amount,source.unit)}<small>{source.unit==='flat'?' base':source.unit==='multiplier'?' multiplier':''}</small></strong></div>
-       <i className="efficiency-source-track"><em style={{width:Math.max(3,source.amount/max*100)+'%'}}/></i>
-       <div className="efficiency-source-foot"><small>{source.active?'Tracked':'Inactive'}</small>{source.category==='Alchemy bubble'&&<label><input type="checkbox" checked={source.active} onChange={e=>{const checked=e.target.checked;change(v=>({...v,activeBubbles:{...v.activeBubbles,[character.id]:{...v.activeBubbles[character.id],[source.id]:checked}}}));}}/> Active for this character</label>}</div>
+       <div className="efficiency-source-foot"><small>{source.active?(source.category==='Alchemy bubble'&&sheepieOwned?'Active via Sheepie':'Tracked and active'):'Inactive'}</small>{source.category==='Alchemy bubble'&&<label><input type="checkbox" checked={sheepieOwned||source.active} disabled={sheepieOwned} onChange={e=>{const checked=e.target.checked;change(v=>({...v,activeBubbles:{...v.activeBubbles,[character.id]:{...v.activeBubbles[character.id],[source.id]:checked}}}));}}/> {sheepieOwned?'Active via Sheepie':'Active for this character'}</label>}</div>
       </div>;
      })}</div>
     </details>)}</div>

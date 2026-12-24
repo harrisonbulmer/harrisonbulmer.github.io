@@ -5,11 +5,13 @@ import { CompactNumberField } from '../CompactNumberField';
 import { compactNumber } from '../compact-number';
 import { withGatheringDifficulty } from '../gathering-difficulty';
 import { itemSprite } from '../item-sprites';
+import talentCatalog from '../data/talent-catalog.json';
 import './gathering.css';
 
 type Props={skill:GatherSkill;progress:Progress;update:(fn:(p:Progress)=>Progress)=>void};
 type GatherCandidate=Recommendation&{guideSkill:GatherSkill;world:number};
 const fmt=(n:number|null|undefined)=>n==null?'—':compactNumber(n);
+const talentByName=new Map(Object.values(talentCatalog).map(talent=>[talent.name,talent]));
 const sortLabels:Record<GatherSort,string>={value:'Best value for cost',overall:'Most over next 10 levels',gains:'Largest estimated gains',cheap:'Cheapest attainable',difficulty:'Easiest to gather'};
 export function GatheringPage({skill,progress,update}:Props){
  const [characterId,setCharacterId]=useState('');
@@ -28,6 +30,19 @@ export function GatheringPage({skill,progress,update}:Props){
  const data=gatheringData(skill);
  const state=progress.gathering||emptyGathering();
  const analysis=useMemo(()=>character?analyzeGathering(progress,character,skill):undefined,[progress,character,skill]);
+ const importedTalentInputs=useMemo(()=>{
+  if(!character)return [];
+  const terms=skill==='Choppin'?'choppin|chopping':skill.toLowerCase();
+  const target=new RegExp(terms,'i');
+  return Object.entries(character.talentPresets?.[0]?.levels||{}).flatMap(([name,level])=>{
+   const talent=talentByName.get(name);
+   if(!talent||level<=0)return [];
+   const description=talent.description||'';
+   const broad=/all skill efficiency|efficiency of all specialized skills|skill efficiency/i.test(description);
+   const specific=target.test(description)&&/efficien/i.test(description);
+   return broad||specific?[{name,level,group:talent.group,description}]:[];
+  });
+ },[character,skill]);
  const current=analysis?.current;
  const measured=character?state.efficiencies[character.id]?.[skill]:undefined;
  const breakdown=character?state.breakdowns[character.id]?.[skill]:undefined;
@@ -166,6 +181,7 @@ export function GatheringPage({skill,progress,update}:Props){
      {breakdown?.base===undefined&&<small className="efficiency-hint">Add the base value and top-level groups from Toolbox above to show the full calculation here.</small>}
      {breakdown?.base!==undefined&&<small className="efficiency-hint">Combined multiplier: ×{fmt(factorProduct)}. Each group is shown once, so enter parent totals rather than nested children.</small>}
     </div>
+    {analysis?.core&&<div className="efficiency-input-strip"><div><small>Imported skill level</small><b>{analysis.core.level}</b></div><div><small>{analysis.core.statName}</small><b>{fmt(analysis.core.stat)}</b></div><div><small>Skill power</small><b>{fmt(analysis.core.power)}</b></div><div className="estimate"><small>Partial core estimate</small><b>{fmt(analysis.estimated)}</b></div></div>}
     <div className="efficiency-source-heading"><div><h3>Tracked source notes</h3><small>Individual bonuses from each system · not shares of the total efficiency</small></div><span>{sourceGroups.reduce((n,[,items])=>n+items.length,0)} sources</span></div>
     <div className="efficiency-source-groups">{sourceGroups.map(([group,sources])=><details className="efficiency-source-group" key={group} open>
      <summary><span>{group}</span><small>{sources.length} {sources.length===1?'source':'sources'}</small></summary>
@@ -178,6 +194,13 @@ export function GatheringPage({skill,progress,update}:Props){
      })}</div>
     </details>)}</div>
     {!sourceGroups.length&&<p className="muted">No tracked source notes found yet for this character and skill.</p>}
+    {importedTalentInputs.length>0&&<details className="efficiency-source-group imported-talent-group" open>
+     <summary><span>Toolbox talent inputs</span><small>{importedTalentInputs.length} active {importedTalentInputs.length===1?'talent':'talents'}</small></summary>
+     <div className="efficiency-source-list">{importedTalentInputs.map(talent=><div className="efficiency-source talent-input" key={talent.name}>
+      <div className="efficiency-source-main"><div><b>{talent.name}</b><small>{talent.group} · current imported preset</small></div><strong>Lv {talent.level}</strong></div>
+      <p>{talent.description}</p><small className="talent-input-note">Source and level found in Toolbox data; effect value is not calculated here.</small>
+     </div>)}</div>
+    </details>}
     <h3>Additional sources</h3>
     <p className="muted">Record other bonuses such as cards, gear, talents or prayers here. These are displayed for reference and excluded from the partial estimate.</p>
     {(state.sources[character.id]?.[skill]||[]).map(s=><div className="gathermanual" key={s.id}><span>{s.name} · {formatBonus(s.amount,s.unit)} {s.unit}</span>

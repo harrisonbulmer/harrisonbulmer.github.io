@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { analyzeGathering, formatBonus, gatheringData, gatheringSnapshotDate, hasEfficiency, skillLevel, sortRecommendations, toolboxBreakdownTotal, type BonusUnit, type GatherSkill, type GatherSort } from '../gathering-engine';
+import { analyzeGathering, formatBonus, gatheringData, gatheringSkills, gatheringSnapshotDate, hasEfficiency, skillLevel, sortRecommendations, toolboxBreakdownTotal, type BonusUnit, type GatherSkill, type GatherSort, type Recommendation } from '../gathering-engine';
 import { emptyGathering, type Progress, type GatheringProgress } from '../schema';
 import { CompactNumberField } from '../CompactNumberField';
 import { compactNumber } from '../compact-number';
@@ -8,6 +8,7 @@ import { itemSprite } from '../item-sprites';
 import './gathering.css';
 
 type Props={skill:GatherSkill;progress:Progress;update:(fn:(p:Progress)=>Progress)=>void};
+type GatherCandidate=Recommendation&{guideSkill:GatherSkill;world:number};
 const fmt=(n:number|null|undefined)=>n==null?'—':compactNumber(n);
 const sortLabels:Record<GatherSort,string>={value:'Best value for cost',overall:'Most over next 10 levels',gains:'Largest estimated gains',cheap:'Cheapest attainable',difficulty:'Easiest to gather'};
 export function GatheringPage({skill,progress,update}:Props){
@@ -15,6 +16,9 @@ export function GatheringPage({skill,progress,update}:Props){
  const [query,setQuery]=useState('');
  const [sort,setSort]=useState<GatherSort>('value');
  const [category,setCategory]=useState('All');
+ const [recommendationSkill,setRecommendationSkill]=useState<'All'|GatherSkill>('All');
+ const [recommendationWorld,setRecommendationWorld]=useState('All');
+ const [reachableOnly,setReachableOnly]=useState(false);
  const [sourceName,setSourceName]=useState('');
  const [sourceAmount,setSourceAmount]=useState(0);
  const [sourceUnit,setSourceUnit]=useState<BonusUnit>('percent');
@@ -26,11 +30,27 @@ export function GatheringPage({skill,progress,update}:Props){
  const measured=character?state.efficiencies[character.id]?.[skill]:undefined;
  const breakdown=character?state.breakdowns[character.id]?.[skill]:undefined;
  const calculated=character?toolboxBreakdownTotal(state,character.id,skill):undefined;
+ const factorProduct=(breakdown?.multipliers||[]).reduce((value,factor)=>value*factor.value,1);
+ const sourceGroups=useMemo(()=>{
+  const groups=new Map<string,NonNullable<typeof analysis>['sources']>();
+  for(const source of analysis?.sources.filter(item=>item.amount>0||item.category==='Alchemy bubble')||[]){
+   groups.set(source.category,[...(groups.get(source.category)||[]),source]);
+  }
+  return [...groups.entries()];
+ },[analysis]);
  const rows=data.rows.filter(r=>(r.name+' '+r.node+' '+r.area).toLowerCase().includes(query.toLowerCase().trim()));
  const [miningView,setMiningView]=useState<'cards'|'table'>('cards');
- const assessed=useMemo(()=>withGatheringDifficulty(analysis?.recommendations||[],progress),[analysis,progress]);
+ const assessed=useMemo(()=>character?withGatheringDifficulty(gatheringSkills.flatMap(guideSkill=>{
+  const guide=analyzeGathering(progress,character,guideSkill);
+  return guide.recommendations.map(item=>({...item,guideSkill,world:gatheringData(guideSkill).world}));
+ }),progress) as GatherCandidate[]:[],[progress,character]);
  const categories=[...new Set(assessed.map(r=>r.category))];
- const recommendations=sortRecommendations(assessed.filter(r=>category==='All'||r.category===category),sort);
+ const worlds=[...new Set(assessed.map(r=>r.world))].sort((a,b)=>a-b);
+ const filtered=assessed.filter(r=>(recommendationSkill==='All'||r.guideSkill===recommendationSkill)&&
+  (recommendationWorld==='All'||String(r.world)===recommendationWorld)&&
+  (category==='All'||r.category===category)&&(!reachableOnly||(r.difficulty?.rank??3)<=2));
+ const recommendations=sortRecommendations(filtered,sort) as GatherCandidate[];
+ const recommendationsByWorld=worlds.filter(world=>recommendations.some(r=>r.world===world)).map(world=>({world,items:recommendations.filter(r=>r.world===world)}));
  function change(fn:(s:GatheringProgress)=>GatheringProgress){
   update(p=>({...p,gathering:fn(p.gathering||emptyGathering())}));
  }
@@ -135,13 +155,29 @@ export function GatheringPage({skill,progress,update}:Props){
    </details>
    <details className="gatherdetails" open>
     <summary>Where efficiency comes from</summary>
-    <p className="muted">Known bonuses from tracked stamps, Resource Fund, vials, selected cards, gear and family levels. Activate conditional bubbles below when equipped or passive. Bonuses belong to different calculation groups.</p>
-    <div className="gathertablewrap"><table className="gathertable"><thead><tr><th>Source</th><th>Bonus</th><th>Status</th></tr></thead>
-     <tbody>{analysis?.sources.filter(s=>s.amount>0||s.category==='Alchemy bubble').map(s=><tr key={s.id}>
-      <td><b>{s.name}</b><small>{s.category}{s.note?' · '+s.note:''}</small></td><td>{formatBonus(s.amount,s.unit)} {s.unit==='flat'?'base':s.unit==='multiplier'?'multiplier bonus':''}</td>
-      <td>{s.category==='Alchemy bubble'?<label><input type="checkbox" checked={s.active} onChange={e=>{const checked=e.target.checked;change(v=>({...v,activeBubbles:{...v.activeBubbles,[character.id]:{...v.activeBubbles[character.id],[s.id]:checked}}}));}}/> Active</label>:s.active?'Included':'Inactive'}</td>
-     </tr>)}</tbody></table></div>
-    {!analysis?.sources.length&&<p className="muted">No tracked bonuses found yet.</p>}
+    <p className="muted">The calculation below uses your Toolbox base and top-level multipliers. Compass also lists tracked bonuses as helpful context; these source notes are not a complete reconstruction of the game’s multiplier tree.</p>
+    <div className="efficiency-ledger">
+     <div className="efficiency-ledger-head"><div><span>Toolbox calculation</span><small>Base × top-level groups</small></div><strong>{fmt(calculated??measured??current)}</strong></div>
+     <div className="efficiency-equation"><div><small>Base efficiency</small><b>{fmt(breakdown?.base)}</b></div><span>×</span>
+      {(breakdown?.multipliers||[]).length?(breakdown?.multipliers||[]).map(f=><div className="efficiency-factor" key={f.id}><small>{f.name||'Multiplier group'}</small><b>×{fmt(f.value)}</b></div>):<div className="efficiency-factor empty"><small>Multiplier groups</small><b>None entered</b></div>}
+      <span>=</span><div className="efficiency-result"><small>Total</small><b>{fmt(calculated??measured??current)}</b></div></div>
+     {breakdown?.base===undefined&&<small className="efficiency-hint">Add the base value and top-level groups from Toolbox above to show the full calculation here.</small>}
+     {breakdown?.base!==undefined&&<small className="efficiency-hint">Combined multiplier: ×{fmt(factorProduct)}. Each group is shown once, so enter parent totals rather than nested children.</small>}
+    </div>
+    <div className="efficiency-source-heading"><div><h3>Tracked source notes</h3><small>Grouped by system · values are reference bonuses</small></div><span>{sourceGroups.reduce((n,[,items])=>n+items.length,0)} sources</span></div>
+    <div className="efficiency-source-groups">{sourceGroups.map(([group,sources])=><details className="efficiency-source-group" key={group} open>
+     <summary><span>{group}</span><small>{sources.length} {sources.length===1?'source':'sources'}</small></summary>
+     <div className="efficiency-source-list">{sources.map(source=>{
+      const max=Math.max(1,...sources.filter(item=>item.unit===source.unit).map(item=>item.amount));
+      return <div className={'efficiency-source '+(!source.active?'inactive':'')} key={source.id}>
+       <div className="efficiency-source-main"><div><b>{source.name}</b><small>{source.note||source.category}</small></div>
+        <strong>{formatBonus(source.amount,source.unit)}<small>{source.unit==='flat'?' base':source.unit==='multiplier'?' multiplier':''}</small></strong></div>
+       <i className="efficiency-source-track"><em style={{width:Math.max(3,source.amount/max*100)+'%'}}/></i>
+       <div className="efficiency-source-foot"><small>{source.active?'Tracked':'Inactive'}</small>{source.category==='Alchemy bubble'&&<label><input type="checkbox" checked={source.active} onChange={e=>{const checked=e.target.checked;change(v=>({...v,activeBubbles:{...v.activeBubbles,[character.id]:{...v.activeBubbles[character.id],[source.id]:checked}}}));}}/> Active for this character</label>}</div>
+      </div>;
+     })}</div>
+    </details>)}</div>
+    {!sourceGroups.length&&<p className="muted">No tracked source notes found yet for this character and skill.</p>}
     <h3>Additional sources</h3>
     <p className="muted">Record other bonuses such as cards, gear, talents or prayers here. These are displayed for reference and excluded from the partial estimate.</p>
     {(state.sources[character.id]?.[skill]||[]).map(s=><div className="gathermanual" key={s.id}><span>{s.name} · {formatBonus(s.amount,s.unit)} {s.unit}</span>
@@ -194,20 +230,40 @@ export function GatheringPage({skill,progress,update}:Props){
    {!rows.length&&<p>No matching resources.</p>}
    <p className="muted">{current===undefined?'Add an in-game total or Toolbox breakdown to show your efficiency against these targets.':'Efficiency progress compares your total with each target. It is not the actual chance.'} Values are from the linked wiki tables.</p>
   </section>
-  {hasEfficiency(skill)&&<section className="panel gatherpanel">
-   <h2>Upgrade recommendations</h2>
-   <p className="muted">Best value compares estimated gain with cost and gathering difficulty. Largest gains ranks the bonus alone. Projections use 10 additional levels for repeatable upgrades and one purchase for Resource Fund.</p>
-   <div className="gatherfields"><label>Sort <select value={sort} onChange={e=>setSort(e.target.value as GatherSort)}>{Object.entries(sortLabels).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
-    <label>Source type <select value={categories.includes(category)?category:'All'} onChange={e=>setCategory(e.target.value)}><option>All</option>{categories.map(c=><option key={c}>{c}</option>)}</select></label></div>
-   <div className="gathertablewrap"><table className="gathertable"><thead><tr><th>Upgrade</th><th>Next bonus</th><th>Projected bonus</th><th>Cost / difficulty</th></tr></thead>
-    <tbody>{recommendations.map(r=><tr key={r.id}><td><b>{r.name}</b><small>{r.category} · {r.note}</small></td>
-     <td>{formatBonus(r.next,r.unit)} {r.unit==='flat'?'base':''}</td><td>{formatBonus(r.projected,r.unit)} {r.unit==='flat'?'base':''}</td>
-     <td>{r.cost!==undefined?<><b>{r.estimatedCost?'~':''}{fmt(r.cost)} {r.material}</b><small>{r.estimatedCost?'Base material cost · ':''}{r.difficulty?.label}</small>
-      {r.difficulty?.character&&<small>{r.difficulty.character} · {r.difficulty.skill} · {fmt(r.difficulty.current)} / {fmt(r.difficulty.threshold)}</small>}</>:<><b>{current!==undefined?'~'+fmt(r.gain)+' efficiency':'Unknown cost'}</b><small>{current!==undefined?'Estimated next gain':'Check in game'}</small></>}</td>
-    </tr>)}</tbody></table></div>
-   {!recommendations.length&&<p>No matching tracked upgrades.</p>}
-   <p className="muted">Difficulty uses the best recorded character for each material and its gathering threshold. Best value penalizes materials below the 100% threshold and places unknown or unreachable costs last. Stamp estimates exclude coins and discounts. Gathering time and unlock requirements can vary.</p>
-   <p className="muted">The full efficiency total uses the Toolbox base and top-level multipliers you enter above. Source bonuses detected by Compass remain a separate reference list because they do not include every game multiplier.</p>
+  {hasEfficiency(skill)&&<section className="panel gatherpanel recommendation-panel">
+   <div className="recommendation-heading"><div><span className="recommendation-kicker">NEXT UP · {character?.name||'CHARACTER'}</span><h2>What to do next</h2>
+    <p className="muted">Suggestions are grouped by world and ranked using upgrade value, material availability and the best recorded gathering threshold.</p></div>
+    <span className="recommendation-total">{recommendations.length} suggestions</span></div>
+   <div className="recommendation-filters">
+    <label>World <select value={recommendationWorld} onChange={e=>setRecommendationWorld(e.target.value)}><option value="All">All worlds</option>{worlds.map(w=><option value={String(w)} key={w}>World {w}</option>)}</select></label>
+    <label>Skill <select value={recommendationSkill} onChange={e=>setRecommendationSkill(e.target.value as 'All'|GatherSkill)}><option value="All">All skills</option>{gatheringSkills.map(s=><option key={s} value={s}>{s}</option>)}</select></label>
+    <label>Upgrade source <select value={categories.includes(category)?category:'All'} onChange={e=>setCategory(e.target.value)}><option value="All">All sources</option>{categories.map(c=><option key={c}>{c}</option>)}</select></label>
+    <label>Sort by <select value={sort} onChange={e=>setSort(e.target.value as GatherSort)}>{Object.entries(sortLabels).map(([k,v])=><option key={k} value={k}>{v}</option>)}</select></label>
+    <label className="recommendation-reachable"><input type="checkbox" checked={reachableOnly} onChange={e=>setReachableOnly(e.target.checked)}/><span>Reachable now</span></label>
+   </div>
+   {recommendationsByWorld.map(group=><section className="recommendation-world" key={group.world}>
+    <div className="recommendation-world-head"><h3>World {group.world}</h3><span>{group.items.length} {group.items.length===1?'upgrade':'upgrades'}</span></div>
+    <div className="recommendation-grid">{group.items.map((r,index)=>{
+     const sprite=r.material?itemSprite(r.material):undefined;
+     const rank=r.difficulty?.rank??3;
+     const readiness=rank===0?'In storage':rank===1?'Threshold met':rank===2?'Within reach':rank===4?'Needs more efficiency':'Check requirements';
+     const gain=r.gain>0?fmt(r.gain):'—';
+     return <article className={'recommendation-card '+(index===0&&group===recommendationsByWorld[0]?'best':'')} key={r.id+'-'+r.guideSkill}>
+      <div className="recommendation-card-top"><div className="recommendation-item-art">{sprite?<img src={sprite} alt=""/>:<span>✦</span>}</div>
+       <div className="recommendation-title"><h4>{r.name}</h4><span>{r.guideSkill} · {r.category}</span></div>
+       {index===0&&group===recommendationsByWorld[0]&&<span className="recommendation-best">Best match</span>}
+      </div>
+      <div className="recommendation-gains"><div><small>Next step</small><b>{formatBonus(r.next,r.unit)}{r.unit==='flat'?' base':''}</b></div>
+       <div><small>Next 10 levels</small><b>{formatBonus(r.projected,r.unit)}{r.unit==='flat'?' base':''}</b></div>
+       <div><small>Est. efficiency gain</small><b>{gain}</b></div></div>
+      <div className={'recommendation-readiness rank-'+rank}><span>{readiness}</span><b>{r.difficulty?.character||'No character reading'}</b></div>
+      {r.material&&<div className="recommendation-cost"><span>Material</span><b>{r.estimatedCost?'~':''}{fmt(r.cost)} {r.material}</b></div>}
+      <p className="recommendation-reason">{r.difficulty?.label||r.note||'Check the upgrade requirements in game.'}{r.difficulty?.skill&&r.difficulty.current!==undefined&&<> · {r.difficulty.skill} {fmt(r.difficulty.current)} / {fmt(r.difficulty.threshold)}</>}</p>
+     </article>;
+    })}</div>
+   </section>)}
+   {!recommendations.length&&<div className="recommendation-empty"><b>No suggestions match these filters.</b><span>Try another world or skill, or turn off “Reachable now”.</span></div>}
+   <p className="muted recommendation-footnote">“Reachable now” includes materials in storage or above their first chance threshold. Thresholds and costs are estimates: unlock conditions, coins and discounts can change the actual requirement.</p>
   </section>}
  </>;
 }

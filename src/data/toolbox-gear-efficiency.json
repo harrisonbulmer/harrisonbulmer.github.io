@@ -1,0 +1,406 @@
+{
+  "sourceUrl": "https://raw.githubusercontent.com/Morta1/IdleonToolbox/main/data/website-data/items.json",
+  "fetchedAt": "2026-12-24T12:13:07.3676881Z",
+  "items": [
+    {
+      "id": "EquipmentHats4Choppin",
+      "name": "Stump Prop",
+      "type": "HELMET",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentHats76",
+      "name": "Funny Hat",
+      "type": "PREMIUM_HELMET",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 6.0
+      }
+    },
+    {
+      "id": "TestObj13",
+      "name": "Viking Cap",
+      "type": "HELMET",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 10.0
+      }
+    },
+    {
+      "id": "EquipmentHats26",
+      "name": "Witch Hat",
+      "type": "HELMET",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 10.0
+      }
+    },
+    {
+      "id": "EquipmentShirts40",
+      "name": "Mining Overalls",
+      "type": "SHIRT",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 20.0
+      }
+    },
+    {
+      "id": "EquipmentShirts22",
+      "name": "Furled Robes",
+      "type": "SHIRT",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 20.0
+      }
+    },
+    {
+      "id": "EquipmentPants15",
+      "name": "Bleached Designer Wode Patch Pants",
+      "type": "PANTS",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentPants18",
+      "name": "Dirty Coal Miner Baggy Soot Pants",
+      "type": "PANTS",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentShoes16",
+      "name": "Cavern Trekkers",
+      "type": "SHOES",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 20.0
+      }
+    },
+    {
+      "id": "EquipmentShoes17",
+      "name": "Logger Heels",
+      "type": "SHOES",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 20.0
+      }
+    },
+    {
+      "id": "EquipmentShoes26",
+      "name": "Rough Rockers",
+      "type": "SHOES",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 35.0
+      }
+    },
+    {
+      "id": "EquipmentShoes27",
+      "name": "Fiberous Footings",
+      "type": "SHOES",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 35.0
+      }
+    },
+    {
+      "id": "EquipmentPendant35",
+      "name": "Bramble of the Emperor",
+      "type": "PENDANT",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 25.0
+      }
+    },
+    {
+      "id": "EquipmentRings20",
+      "name": "Rex Ring",
+      "type": "RING",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentRings26",
+      "name": "Serrated Rex Ring",
+      "type": "RING",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 8.0
+      }
+    },
+    {
+      "id": "EquipmentRings29",
+      "name": "Dawn Stopwatch",
+      "type": "RING",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 1.0
+      }
+    },
+    {
+      "id": "EquipmentRings35",
+      "name": "Zero Point Stopwatch",
+      "type": "RING",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentCape4",
+      "name": "Gilded Efaunt Dislodged Tusks",
+      "type": "CAPE",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 10.0
+      }
+    },
+    {
+      "id": "ObolPlatinumMining",
+      "name": "Platinum Obol of Dwarven Delving",
+      "type": "HEXAGON_OBOL",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 2.0
+      }
+    },
+    {
+      "id": "ObolPinkMining",
+      "name": "Dementia Obol of Magisterial Metals",
+      "type": "SPARKLE_OBOL",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 8.0
+      }
+    },
+    {
+      "id": "ObolPlatinumChoppin",
+      "name": "Platinum Obol of Lumby Loggo",
+      "type": "HEXAGON_OBOL",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 2.0
+      }
+    },
+    {
+      "id": "ObolPinkChoppin",
+      "name": "Dementia Obol of WOWOWOWWO",
+      "type": "SPARKLE_OBOL",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 8.0
+      }
+    },
+    {
+      "id": "ObolSlush",
+      "name": "Slushy Obol of Much Dilapidation",
+      "type": "HEXAGON_OBOL",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 3.0
+      }
+    },
+    {
+      "id": "ObolEmp",
+      "name": "Gilded Obol of the Emperor",
+      "type": "SPARKLE_OBOL",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 10.0
+      }
+    },
+    {
+      "id": "EquipmentTools6",
+      "name": "Platinum Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 1.0
+      }
+    },
+    {
+      "id": "EquipmentTools7",
+      "name": "Dementia Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 2.0
+      }
+    },
+    {
+      "id": "EquipmentTools11",
+      "name": "Void Imperium Pik",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 8.0
+      }
+    },
+    {
+      "id": "EquipmentTools8",
+      "name": "Lustre Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 12.0
+      }
+    },
+    {
+      "id": "EquipmentTools12",
+      "name": "Starfire Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 16.0
+      }
+    },
+    {
+      "id": "EquipmentTools9",
+      "name": "Dreadlo Pickolo",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 20.0
+      }
+    },
+    {
+      "id": "EquipmentTools14",
+      "name": "Marbiglass Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 25.0
+      }
+    },
+    {
+      "id": "EquipmentTools15",
+      "name": "Destroyer of the Mollo Gomme",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 35.0
+      }
+    },
+    {
+      "id": "EquipmentTools16",
+      "name": "Prehistoric Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 50.0
+      }
+    },
+    {
+      "id": "EquipmentTools17",
+      "name": "Brimstone Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 75.0
+      }
+    },
+    {
+      "id": "EquipmentTools10",
+      "name": "Poopy Pickaxe",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 2.0
+      }
+    },
+    {
+      "id": "EquipmentTools13",
+      "name": "Skewered Snek",
+      "type": "PICKAXE",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentToolsHatchet12",
+      "name": "Marbiglass Hatchet",
+      "type": "HATCHET",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentToolsHatchet10",
+      "name": "Annihilator of the Yggdrasil",
+      "type": "HATCHET",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 12.0
+      }
+    },
+    {
+      "id": "EquipmentToolsHatchet11",
+      "name": "Grumbie the Hatchet Hammer",
+      "type": "HATCHET",
+      "bonuses": {
+        "%_MINING_EFFICINCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentToolsHatchet13",
+      "name": "Prehistoric Choppah",
+      "type": "HATCHET",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 25.0
+      }
+    },
+    {
+      "id": "EquipmentToolsHatchet14",
+      "name": "Brimstone Choppah",
+      "type": "HATCHET",
+      "bonuses": {
+        "%_CHOP_EFFICIENCY": 50.0
+      }
+    },
+    {
+      "id": "Trophy16",
+      "name": "Idle Skiller",
+      "type": "TROPHY",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 15.0
+      }
+    },
+    {
+      "id": "TrophyReplica16",
+      "name": "Idle Skiller",
+      "type": "REPLICA_TROPHY",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 15.0
+      }
+    },
+    {
+      "id": "EquipmentNametag45",
+      "name": "Evermine Nametag",
+      "type": "NAMETAG",
+      "bonuses": {
+        "%_MINING_EFF_MULTI": 400.0
+      }
+    },
+    {
+      "id": "EquipmentNametagReplica45",
+      "name": "Evermine Nametag",
+      "type": "REPLICA_NAMETAG",
+      "bonuses": {
+        "%_MINING_EFF_MULTI": 400.0
+      }
+    },
+    {
+      "id": "EquipmentHats31",
+      "name": "Smitty's Bubble Blowing Hat",
+      "type": "PREMIUM_HELMET",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 3.0
+      }
+    },
+    {
+      "id": "EquipmentHats37",
+      "name": "Hotdog Hero",
+      "type": "PREMIUM_HELMET",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentHats48",
+      "name": "Dairy Dunk",
+      "type": "PREMIUM_HELMET",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentHats91",
+      "name": "Wig Bandana",
+      "type": "PREMIUM_HELMET",
+      "bonuses": {
+        "%_SKILL_EFFICIENCY": 5.0
+      }
+    },
+    {
+      "id": "EquipmentHats152",
+      "name": "Diggy Diggy Hat",
+      "type": "PREMIUM_HELMET",
+      "bonuses": {
+        "%_EXTRA_MINING_EFF": 400.0
+      }
+    }
+  ]
+}

@@ -50,7 +50,7 @@ export function GatheringPage({skill,progress,update}:Props){
  const factorProduct=(breakdown?.multipliers||[]).reduce((value,factor)=>value*factor.value,1);
  const sourceGroups=useMemo(()=>{
   const groups=new Map<string,NonNullable<typeof analysis>['sources']>();
-  for(const source of analysis?.sources.filter(item=>item.amount>0||item.category==='Alchemy bubble')||[]){
+  for(const source of analysis?.sources.filter(item=>item.amount>0||item.category==='Alchemy bubble'||item.category==='Equipment'||item.category==='Mining multiplier')||[]){
    groups.set(source.category,[...(groups.get(source.category)||[]),source]);
   }
   return [...groups.entries()];

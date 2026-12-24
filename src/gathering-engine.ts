@@ -2,6 +2,7 @@ import gathering from './data/gathering.json';
 import snapshot from './data/wiki.snapshot.json';
 import alchemy from './data/alchemy-construction.json';
 import gear from './data/gear-items.json';
+import toolboxGearEfficiency from './data/toolbox-gear-efficiency.json';
 import stampCurves from './data/gathering-stamps.json';
 import { catalog } from './planning-engine';
 import { craftStorageLookup } from './craft-storage';
@@ -107,11 +108,37 @@ export function analyzeGathering(p:Progress,c:Character,s:GatherSkill):GatherAna
  const gearIndex=gear as Record<string,typeof gear[keyof typeof gear]>;
  const equipment=[...(c.equipment?.armor||[]),...(c.equipment?.tools||[])];
  const normalize=(n:string)=>n.toLowerCase().replace(/[^a-z0-9]/g,'');
+ const toolboxGearIndex=new Map(toolboxGearEfficiency.items.map(item=>[normalize(item.name),item]));
+ const gearBonuses=(name:string)=>{
+  const local=gearIndex[normalize(name)]?.bonuses||[];
+  const remote=(toolboxGearIndex.get(normalize(name))?.bonuses||{}) as Record<string,number>;
+  const merged=new Map<string,number>();
+  for(const bonus of local)merged.set(bonus.label,bonus.value);
+  for(const [label,value] of Object.entries(remote))merged.set(label,Math.max(merged.get(label)||0,value));
+  return [...merged.entries()];
+ };
+ const specificLabel=s==='Mining'?'%_MINING_EFFICINCY':s==='Choppin'?'%_CHOP_EFFICIENCY':undefined;
  for(const [slot,name] of equipment.entries()){
-  const item=gearIndex[normalize(name)];
-  if(!item)continue;
-  const amount=item.bonuses.filter(b=>b.label==='%_SKILL_EFFICIENCY'||(s==='Choppin'&&b.label==='%_CHOP_EFFICIENCY')).reduce((n,b)=>n+b.value,0);
-  if(amount>0)add('gear-'+slot,name,'Equipment',amount,'percent',true,'Listed item bonus before upgrade modifiers');
+  if(!name)continue;
+  const bonuses=gearBonuses(name);
+  const amount=bonuses.filter(([label])=>label==='%_SKILL_EFFICIENCY'||label===specificLabel).reduce((n,[,value])=>n+value,0);
+  if(amount>0)add('gear-'+slot,name,'Equipment',amount,'percent',true,'Equipped item bonus · '+bonuses.filter(([label])=>label==='%_SKILL_EFFICIENCY'||label===specificLabel).map(([label,value])=>label.replace('%_','').replaceAll('_',' ').toLowerCase()+' +'+value+'%').join(' · '));
+ }
+ if(s==='Mining'){
+  const sumLabel=(label:string)=>equipment.filter(Boolean).reduce((total,name)=>total+(gearBonuses(name).find(([key])=>key===label)?.[1]||0),0);
+  const miningEfficiency=sumLabel('%_MINING_EFFICINCY');
+  const miningMulti=sumLabel('%_MINING_EFF_MULTI');
+  const extraMining=sumLabel('%_EXTRA_MINING_EFF');
+  const gearNames=(label:string)=>equipment.filter(Boolean).flatMap(name=>{
+   const value=gearBonuses(name).find(([key])=>key===label)?.[1]||0;
+   return value>0?[name+' +'+value+'%']:[];
+  });
+  add('gear-mining-efficiency','Mining efficiency from gear','Equipment',miningEfficiency,'percent',true,
+   gearNames('%_MINING_EFFICINCY').join(' · ')||'No equipped item has a direct mining efficiency bonus in the Toolbox item data. Main stat and pickaxe power still affect base mining efficiency.');
+  add('gear-mining-multi','Gear (Mining Eff multi)','Mining multiplier',miningMulti,'multiplier',true,
+   gearNames('%_MINING_EFF_MULTI').join(' · ')||'No equipped item has a Mining Eff multi bonus in the Toolbox item data.');
+  add('gear-mining-extra','Gear (Extra Mining Eff)','Mining multiplier',extraMining,'multiplier',true,
+   gearNames('%_EXTRA_MINING_EFF').join(' · ')||'No equipped item has an Extra Mining Eff bonus in the Toolbox item data.');
  }
  // Hunter family bonus, before The Family Guy and other character-specific modifiers.
  const hunterClasses=['Hunter','Beast Master'];

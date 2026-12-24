@@ -27,6 +27,7 @@ export function GatheringPage({skill,progress,update}:Props){
  const breakdown=character?state.breakdowns[character.id]?.[skill]:undefined;
  const calculated=character?toolboxBreakdownTotal(state,character.id,skill):undefined;
  const rows=data.rows.filter(r=>(r.name+' '+r.node+' '+r.area).toLowerCase().includes(query.toLowerCase().trim()));
+ const [miningView,setMiningView]=useState<'cards'|'table'>('cards');
  const assessed=useMemo(()=>withGatheringDifficulty(analysis?.recommendations||[],progress),[analysis,progress]);
  const categories=[...new Set(assessed.map(r=>r.category))];
  const recommendations=sortRecommendations(assessed.filter(r=>category==='All'||r.category===category),sort);
@@ -82,15 +83,24 @@ export function GatheringPage({skill,progress,update}:Props){
    [skill]:(s.sources[character.id]?.[skill]||[]).filter(x=>x.id!==id)}}}));
  }
  return <>
-  <div className="pagehead"><div className="eyebrow">GATHERING GUIDE · WORLD {data.world}</div><h1>{skill}</h1>
+  {skill==='Mining'?<div className="mininghero">
+   <div className="mininghero-copy"><div className="eyebrow">WORLD 1 · GATHERING</div><h1>Mining</h1>
+    <p>Choose an ore, check its efficiency target and see how close your character is to mining it at full chance.</p>
+    <small>Wiki snapshot · {new Date(gatheringSnapshotDate).toLocaleDateString()}</small></div>
+   <div className="mininghero-stats">
+    <div className="mininghero-stat"><span>Character</span><strong>{character?.name||'No character selected'}</strong><small>Mining level {character?skillLevel(character,'Mining'):'—'}</small></div>
+    <div className="mininghero-stat"><span>Current total</span><strong>{fmt(current)}</strong><small>{calculated!==undefined?'Toolbox breakdown':measured!==undefined?'In-game total':'Add a Toolbox breakdown'}</small></div>
+    <div className="mininghero-stat"><span>Ore types</span><strong>{data.rows.length}</strong><small>Across the mining progression</small></div>
+   </div>
+  </div>:<div className="pagehead"><div className="eyebrow">GATHERING GUIDE · WORLD {data.world}</div><h1>{skill}</h1>
    <p>Explore {skill.toLowerCase()} rewards, track efficiency and plan upgrades for your characters.</p>
-   <small className="muted">Data snapshot · {new Date(gatheringSnapshotDate).toLocaleDateString()}</small></div>
-  <section className="panel gathercontrols">
+   <small className="muted">Data snapshot · {new Date(gatheringSnapshotDate).toLocaleDateString()}</small></div>}
+  <section className={'panel gathercontrols '+(skill==='Mining'?'mining-character-bar':'')}>
    <label>Character <select value={character?.id||''} onChange={e=>setCharacterId(e.target.value)}>
     {!character&&<option value="">No characters</option>}{progress.characters.map(c=><option key={c.id} value={c.id}>{c.name} · {c.className}</option>)}
    </select></label>
    <div><small>Skill level</small><strong>{character?skillLevel(character,skill):'—'}</strong></div>
-   {hasEfficiency(skill)&&<div><small>Current efficiency</small><strong>{fmt(current)}</strong><small>{calculated!==undefined?'Calculated from Toolbox base and multipliers':measured!==undefined?'In-game reading':'Add a Toolbox breakdown or in-game total'}</small></div>}
+   {hasEfficiency(skill)&&skill!=='Mining'&&<div><small>Current efficiency</small><strong>{fmt(current)}</strong><small>{calculated!==undefined?'Calculated from Toolbox base and multipliers':measured!==undefined?'In-game reading':'Add a Toolbox breakdown or in-game total'}</small></div>}
   </section>
   {hasEfficiency(skill)&&character&&<section className="panel gatherpanel">
    <h2>Toolbox efficiency breakdown</h2>
@@ -145,14 +155,31 @@ export function GatheringPage({skill,progress,update}:Props){
    </details>
   </section>}
   <section className="panel gatherpanel">
-   <div className="gatherheading"><div><h2>{skill==='Farming'?'Crops':skill==='Worship'?'Souls':skill==='Spelunking'?'Chapters':'Resources'}</h2><p className="muted">{data.rows.length} entries · <a href={data.source} target="_blank" rel="noreferrer">Idleon Wiki ↗</a></p></div>
+   <div className="gatherheading"><div><h2>{skill==='Farming'?'Crops':skill==='Worship'?'Souls':skill==='Spelunking'?'Chapters':skill==='Mining'?'Ore progression':'Resources'}</h2><p className="muted">{data.rows.length} entries · <a href={data.source} target="_blank" rel="noreferrer">Idleon Wiki ↗</a></p></div>
     <input aria-label="Filter resources" placeholder="Filter resources…" value={query} onChange={e=>setQuery(e.target.value)}/></div>
+   {skill==='Mining'&&<div className="mining-view-switch" role="group" aria-label="Mining resource layout">
+    <button className={miningView==='cards'?'active':''} aria-pressed={miningView==='cards'} onClick={()=>setMiningView('cards')}>Ore cards</button>
+    <button className={miningView==='table'?'active':''} aria-pressed={miningView==='table'} onClick={()=>setMiningView('table')}>Table</button>
+   </div>}
    {skill==='Fishing'&&<p className="muted">Minimum efficiency depends on the fishing depth. Fish selection also depends on the pool and depth.</p>}
    {skill==='Trapping'&&<p className="muted">The threshold shown is for bonus critters. Trap type and collection time also affect rewards.</p>}
    {skill==='Worship'&&<p className="muted">Soul rewards depend on charge and tower defense progress. The table shows level and charge requirements.</p>}
    {skill==='Farming'&&<p className="muted">Crops use growing time and evolution chances. Farming has no comparable gathering efficiency threshold.</p>}
    {skill==='Spelunking'&&<p className="muted">Thresholds describe chapter discovery. Character efficiency can be entered from the game.</p>}
-   <div className="gathertablewrap"><table className="gathertable"><thead><tr><th>{skill==='Farming'?'Crop':'Resource / location'}</th>
+   {skill==='Mining'&&miningView==='cards'?<div className="mining-ore-grid">{rows.map((r,i)=>{
+    const sprite=r.id?itemSprite(r.id):undefined,full=r.full??0,first=r.first??0;
+    const pct=current!==undefined&&full>0?Math.min(100,current/full*100):undefined;
+    const status=current===undefined?'Add current efficiency':current>=full?'Full chance target met':current>=first?'First chance reached':'Below first chance';
+    const statusClass=current===undefined?'unknown':current>=full?'complete':current>=first?'partial':'blocked';
+    return <article className={'mining-ore-card '+statusClass} key={r.name+'-'+i}>
+     <div className="mining-ore-top"><div className="mining-ore-art">{sprite?<img src={sprite} alt=""/>:<span>⛏</span>}</div>
+      <div className="mining-ore-title"><h3>{r.name}</h3><span>{r.node}{r.area?' · '+r.area:''}</span></div>
+      <span className="mining-ore-tier">ORE {String(i+1).padStart(2,'0')}</span></div>
+     <div className="mining-ore-values"><div><span>First chance</span><b>{fmt(first)}</b></div><div><span>100% target</span><b>{fmt(full)}</b></div><div><span>Base XP</span><b>{fmt(r.xp)}</b></div></div>
+     <div className="mining-ore-progress"><div><span>{status}</span><b>{pct===undefined?'—':fmt(pct)+'%'}</b></div><i><em style={{width:(pct??0)+'%'}}/></i></div>
+     {current!==undefined&&current<first&&<small className="mining-ore-gap">{fmt(first-current)} efficiency to first chance</small>}
+    </article>;
+   })}</div>:<div className="gathertablewrap"><table className="gathertable"><thead><tr><th>{skill==='Farming'?'Crop':'Resource / location'}</th>
     {skill==='Farming'?<th>Grow time</th>:skill==='Worship'?<><th>Level</th><th>Charge</th></>:skill==='Fishing'||skill==='Trapping'?<th>Minimum efficiency</th>:<><th>Base / first chance</th><th>100% rate</th></>}
     <th>Base XP</th>{hasEfficiency(skill)&&skill!=='Worship'&&<th>Efficiency progress</th>}</tr></thead>
     <tbody>{rows.map((r,i)=>{
@@ -163,9 +190,9 @@ export function GatheringPage({skill,progress,update}:Props){
       {skill==='Farming'?<td>{r.type.replace('Time ','')}</td>:skill==='Worship'?<><td>{fmt(r.skillLevel)}</td><td>{fmt(r.charge)}</td></>:skill==='Fishing'||skill==='Trapping'?<td>{fmt(r.minimum)}</td>:<><td>{fmt(r.first)}</td><td>{fmt(r.full)}</td></>}
       <td>{fmt(r.xp)}</td>{hasEfficiency(skill)&&skill!=='Worship'&&<td>{pct===undefined?'—':<div className="gatherbarcell"><div className="gatherbar"><i style={{width:pct+'%'}}/></div><small>{fmt(pct)}%</small></div>}</td>}
      </tr>;
-    })}</tbody></table></div>
+    })}</tbody></table></div>}
    {!rows.length&&<p>No matching resources.</p>}
-   <p className="muted">Progress compares current efficiency with the listed threshold. It is not the actual drop chance. Values are from the linked wiki tables.</p>
+   <p className="muted">{current===undefined?'Add an in-game total or Toolbox breakdown to show your efficiency against these targets.':'Efficiency progress compares your total with each target. It is not the actual chance.'} Values are from the linked wiki tables.</p>
   </section>
   {hasEfficiency(skill)&&<section className="panel gatherpanel">
    <h2>Upgrade recommendations</h2>

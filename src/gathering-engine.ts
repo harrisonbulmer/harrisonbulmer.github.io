@@ -147,12 +147,12 @@ export function analyzeGathering(p:Progress,c:Character,s:GatherSkill):GatherAna
   estimated=base+(Math.pow(power,1.3)+Math.pow(adjusted,.6)+flat)*(1+level/(s==='Trapping'?100:200))*
    (1+Math.pow(stat/100,.35))*(1+power/100)*multiplier;
  }
- const current=state.efficiencies[c.id]?.[s]??estimated;
+ const current=toolboxBreakdownTotal(state,c.id,s)??state.efficiencies[c.id]?.[s];
  // Normalize different bonus units against their known group. This is a comparison estimate.
  for(const r of recommendations){
   const group=sources.filter(x=>x.active&&x.unit===r.unit).reduce((a,x)=>a+x.amount,0);
   const denom=r.unit==='flat'?Math.max(1,group):100+group;
-  r.gain=(current||1)*r.next/denom;
+  r.gain=(current??0)*r.next/denom;
  }
  return {sources,recommendations,current,estimated,core:estimated===undefined||stat===undefined||power===undefined?undefined:{statName,stat,power,level}};
 }
@@ -180,3 +180,8 @@ export function sortRecommendations(items:Recommendation[],sort:GatherSort){
  });
 }
 export type GatherState=GatheringProgress;
+export function toolboxBreakdownTotal(state:GatheringProgress,characterId:string,skill:GatherSkill):number|undefined{
+ const breakdown=state.breakdowns[characterId]?.[skill];
+ if(breakdown?.base===undefined)return undefined;
+ return breakdown.base*breakdown.multipliers.reduce((value,factor)=>value*factor.value,1);
+}

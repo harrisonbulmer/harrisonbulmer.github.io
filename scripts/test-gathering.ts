@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { analyzeGathering, gatheringData, gatheringSkills, sortRecommendations } from '../src/gathering-engine';
+import { analyzeGathering, gatheringData, gatheringSkills, sortRecommendations, toolboxBreakdownTotal } from '../src/gathering-engine';
 import { progressSchema } from '../src/schema';
 import { navigation, navigationGroups } from '../src/navigation';
 import { compactNumber, parseCompactNumber } from '../src/compact-number';
@@ -47,4 +47,12 @@ assert.equal(sortRecommendations(assessed,'value')[0].id,'value');
 assert.equal(sortRecommendations(assessed,'gains')[0].id,'gain');
 assert.ok(navigationGroups.find(g=>g.label==='World 1')?.pages.includes('Mining'));
 assert.ok(navigationGroups.find(g=>g.label==='World 2')?.pages.includes('Catching'));
+const toolboxBreakdown=progressSchema.parse({...progress,gathering:{
+ breakdowns:{c:{Mining:{base:543802.16,multipliers:[{id:'group-1',name:'Group 1.1',value:604246.37}]}}}
+}});
+assert.equal(toolboxBreakdownTotal(toolboxBreakdown.gathering!,'c','Mining'),543802.16*604246.37);
+assert.equal(analyzeGathering(toolboxBreakdown,toolboxBreakdown.characters[0],'Mining').current,543802.16*604246.37);
+const partialOnly=progressSchema.parse({...progress,gathering:{powers:{c:{Mining:16}}}});
+assert.equal(analyzeGathering(partialOnly,partialOnly.characters[0],'Mining').current,undefined);
+assert.ok(analyzeGathering(partialOnly,partialOnly.characters[0],'Mining').estimated!==undefined);
 console.log('Gathering data and efficiency checks passed.');

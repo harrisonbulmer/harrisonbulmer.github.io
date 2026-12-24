@@ -202,9 +202,14 @@ Fishing uses depth thresholds, trapping uses bonus-critter thresholds, worship
 uses charge and tower defense, and farming uses growth times. Missing wiki
 values are shown as a dash.
 
-Efficiency readings can be entered from the game per character. When a matching
-main stat and tool are available, Compass also calculates a partial estimate.
-The estimate excludes many game modifiers and is not an exact in-game total.
+For an exact efficiency total, enter the base efficiency and top-level
+multipliers shown in Toolbox. Compass multiplies those factors and saves the
+breakdown per character. A manual in-game total is also available. If neither
+is provided, the partial estimate is shown separately and is not used as the
+current total.
+Recognized stamps, cards, vials, gear and other bonuses appear in a separate
+reference list because the current import does not contain every game
+multiplier.
 Select the active card loadout and mark equipped or passive bubbles to include
 their known bonuses. Additional bonuses can be recorded manually for reference.
 Upgrade projections cover ten levels for repeatable sources and one purchase for

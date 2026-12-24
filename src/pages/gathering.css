@@ -21,3 +21,5 @@
 .gatherbar i{display:block;height:100%;background:#46a77c;border-radius:8px}
 .gathermanual{justify-content:space-between;align-items:center;padding:.4rem 0}
 .gatherfields button{min-height:36px}
+.gatherbreakdowntotal{display:grid;gap:.25rem;min-width:180px;flex:1}
+.gatherbreakdowntotal strong{font-size:1.45rem;overflow-wrap:anywhere}

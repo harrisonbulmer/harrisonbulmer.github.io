@@ -91,6 +91,10 @@ export type WorldTrackers=z.infer<typeof worldTrackersSchema>;
 export const gatheringProgressSchema=z.object({
  efficiencies:z.record(z.record(amountSchema)).default({}),
  powers:z.record(z.record(amountSchema)).default({}),
+ breakdowns:z.record(z.record(z.object({
+  base:amountSchema.optional(),
+  multipliers:z.array(z.object({id:z.string(),name:z.string().max(120),value:amountSchema.min(0.000001)})).max(100).default([])
+ }))).default({}),
  cardLoadouts:z.record(z.number().int().nonnegative()).default({}),
  sources:z.record(z.record(z.array(z.object({id:z.string(),name:z.string().max(120),amount:amountSchema,unit:z.enum(['flat','percent','multiplier'])})).max(100))).default({}),
  activeBubbles:z.record(z.record(z.boolean())).default({})

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { analyzeGathering, formatBonus, gatheringData, gatheringSnapshotDate, hasEfficiency, skillLevel, sortRecommendations, type BonusUnit, type GatherSkill, type GatherSort } from '../gathering-engine';
+import { analyzeGathering, formatBonus, gatheringData, gatheringSnapshotDate, hasEfficiency, skillLevel, sortRecommendations, toolboxBreakdownTotal, type BonusUnit, type GatherSkill, type GatherSort } from '../gathering-engine';
 import { emptyGathering, type Progress, type GatheringProgress } from '../schema';
 import { CompactNumberField } from '../CompactNumberField';
 import { compactNumber } from '../compact-number';
@@ -24,6 +24,8 @@ export function GatheringPage({skill,progress,update}:Props){
  const analysis=useMemo(()=>character?analyzeGathering(progress,character,skill):undefined,[progress,character,skill]);
  const current=analysis?.current;
  const measured=character?state.efficiencies[character.id]?.[skill]:undefined;
+ const breakdown=character?state.breakdowns[character.id]?.[skill]:undefined;
+ const calculated=character?toolboxBreakdownTotal(state,character.id,skill):undefined;
  const rows=data.rows.filter(r=>(r.name+' '+r.node+' '+r.area).toLowerCase().includes(query.toLowerCase().trim()));
  const assessed=useMemo(()=>withGatheringDifficulty(analysis?.recommendations||[],progress),[analysis,progress]);
  const categories=[...new Set(assessed.map(r=>r.category))];
@@ -38,6 +40,34 @@ export function GatheringPage({skill,progress,update}:Props){
    if(n===undefined)delete values[skill];else values[skill]=n;
    return {...s,[field]:{...s[field],[character.id]:values}};
   });
+ }
+ function setBreakdownBase(n:number|undefined){
+  if(!character)return;
+  change(s=>({...s,breakdowns:{...s.breakdowns,[character.id]:{
+   ...s.breakdowns[character.id],[skill]:{base:n,multipliers:s.breakdowns[character.id]?.[skill]?.multipliers||[]}
+  }}}));
+ }
+ function setMultiplier(id:string,patch:Partial<{name:string;value:number}>){
+  if(!character)return;
+  change(s=>({...s,breakdowns:{...s.breakdowns,[character.id]:{...s.breakdowns[character.id],[skill]:{
+   base:s.breakdowns[character.id]?.[skill]?.base,
+   multipliers:(s.breakdowns[character.id]?.[skill]?.multipliers||[]).map(f=>f.id===id?{...f,...patch}:f)
+  }}}}));
+ }
+ function addMultiplier(){
+  if(!character)return;
+  const id=globalThis.crypto?.randomUUID?.()||String(Date.now())+Math.random();
+  change(s=>({...s,breakdowns:{...s.breakdowns,[character.id]:{...s.breakdowns[character.id],[skill]:{
+   base:s.breakdowns[character.id]?.[skill]?.base,
+   multipliers:[...(s.breakdowns[character.id]?.[skill]?.multipliers||[]),{id,name:'Toolbox multiplier',value:1}]
+  }}}}));
+ }
+ function removeMultiplier(id:string){
+  if(!character)return;
+  change(s=>({...s,breakdowns:{...s.breakdowns,[character.id]:{...s.breakdowns[character.id],[skill]:{
+   base:s.breakdowns[character.id]?.[skill]?.base,
+   multipliers:(s.breakdowns[character.id]?.[skill]?.multipliers||[]).filter(f=>f.id!==id)
+  }}}}));
  }
  function addSource(){
   if(!character||!sourceName.trim())return;
@@ -60,19 +90,39 @@ export function GatheringPage({skill,progress,update}:Props){
     {!character&&<option value="">No characters</option>}{progress.characters.map(c=><option key={c.id} value={c.id}>{c.name} · {c.className}</option>)}
    </select></label>
    <div><small>Skill level</small><strong>{character?skillLevel(character,skill):'—'}</strong></div>
-   {hasEfficiency(skill)&&<div><small>Current efficiency</small><strong>{fmt(current)}</strong><small>{measured!==undefined?'In-game reading':current!==undefined?'Partial estimate':'Enter a reading or power to estimate'}</small></div>}
+   {hasEfficiency(skill)&&<div><small>Current efficiency</small><strong>{fmt(current)}</strong><small>{calculated!==undefined?'Calculated from Toolbox base and multipliers':measured!==undefined?'In-game reading':'Add a Toolbox breakdown or in-game total'}</small></div>}
   </section>
   {hasEfficiency(skill)&&character&&<section className="panel gatherpanel">
-   <h2>Gathering efficiency</h2>
+   <h2>Toolbox efficiency breakdown</h2>
+   <p className="muted">Enter the base efficiency and each top-level multiplier shown by Toolbox. The total is base × the multipliers below. Only add top-level factors so nested details are not counted twice.</p>
    <div className="gatherfields">
-    <label>In-game efficiency <CompactNumberField value={measured} placeholder="Unknown" onValue={n=>setReading('efficiencies',n)} onClear={()=>setReading('efficiencies',undefined)}/></label>
+    <label>Base {skill.toLowerCase()} efficiency <CompactNumberField value={breakdown?.base} placeholder="From Toolbox" onValue={setBreakdownBase} onClear={()=>setBreakdownBase(undefined)}/></label>
+    <div className="gatherbreakdowntotal"><small>Total after multipliers</small><strong>{fmt(calculated)}</strong></div>
+   </div>
+   <div className="gathertablewrap"><table className="gathertable"><thead><tr><th>Multiplier source / group</th><th>Multiplier (×)</th><th/></tr></thead><tbody>
+    {(breakdown?.multipliers||[]).map(f=><tr key={f.id}><td><input aria-label="Multiplier source name" value={f.name} onChange={e=>setMultiplier(f.id,{name:e.target.value.slice(0,120)})}/></td>
+     <td><CompactNumberField aria-label={f.name+' multiplier'} value={f.value} onValue={value=>setMultiplier(f.id,{value})}/></td>
+     <td><button className="secondary" onClick={()=>removeMultiplier(f.id)}>Remove</button></td></tr>)}
+   </tbody></table></div>
+   <button className="secondary" onClick={addMultiplier}>Add Toolbox multiplier</button>
+   <p className="muted">You can record individual top-level values such as an overall group multiplier. Leave nested child values out when the parent group already includes them.</p>
+   <h3>In-game total override</h3>
+   <div className="gatherfields">
+    <label>Efficiency shown in game <CompactNumberField value={measured} placeholder="Optional" onValue={n=>setReading('efficiencies',n)} onClear={()=>setReading('efficiencies',undefined)}/></label>
+   </div>
+   <p className="muted">This exact total takes precedence when entered. Character stats and tool power can provide a partial core estimate below, but they do not include the full game multiplier tree.</p>
+   {analysis?.estimated!==undefined&&<p className="muted">Partial core estimate · {fmt(analysis.estimated)} · not a total-efficiency value</p>}
+   <details className="gatherdetails">
+    <summary>Partial estimate inputs</summary>
+   <div className="gatherfields">
     {skill!=='Spelunking'&&<label>Override total skill power <CompactNumberField value={state.powers[character.id]?.[skill]} placeholder={analysis?.core?fmt(analysis.core.power):'Optional'} onValue={n=>setReading('powers',n)} onClear={()=>setReading('powers',undefined)}/></label>}
     {!!character.cardLoadouts?.length&&<label>Card loadout <select value={Math.min(state.cardLoadouts[character.id]||0,character.cardLoadouts.length-1)}
      onChange={e=>{const index=Number(e.target.value);change(s=>({...s,cardLoadouts:{...s.cardLoadouts,[character.id]:index}}));}}>
      {character.cardLoadouts.map((l,i)=><option value={i} key={i}>{l.name}</option>)}</select></label>}
    </div>
-   <p className="muted">Enter the efficiency shown in game for the selected character. A partial estimate uses the saved main stat and recognized tool, or an optional power override. Other modifiers can change the result. Update the in-game reading after upgrades.</p>
+   <p className="muted">The estimate uses the saved main stat and recognized tool or an optional power override. Other game modifiers are omitted.</p>
    {analysis?.core&&<p className="muted">Estimate inputs · {analysis.core.statName} {fmt(analysis.core.stat)} · skill level {analysis.core.level} · total power {fmt(analysis.core.power)}</p>}
+   </details>
    <details className="gatherdetails" open>
     <summary>Where efficiency comes from</summary>
     <p className="muted">Known bonuses from tracked stamps, Resource Fund, vials, selected cards, gear and family levels. Activate conditional bubbles below when equipped or passive. Bonuses belong to different calculation groups.</p>
@@ -130,6 +180,7 @@ export function GatheringPage({skill,progress,update}:Props){
     </tr>)}</tbody></table></div>
    {!recommendations.length&&<p>No matching tracked upgrades.</p>}
    <p className="muted">Difficulty uses the best recorded character for each material and its gathering threshold. Best value penalizes materials below the 100% threshold and places unknown or unreachable costs last. Stamp estimates exclude coins and discounts. Gathering time and unlock requirements can vary.</p>
+   <p className="muted">The full efficiency total uses the Toolbox base and top-level multipliers you enter above. Source bonuses detected by Compass remain a separate reference list because they do not include every game multiplier.</p>
   </section>}
  </>;
 }
